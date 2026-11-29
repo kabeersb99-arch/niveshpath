@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-29T10:58:35.958Z",
+  "updatedAt": "2026-11-29T16:56:02.710Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-11-29T10:58:35.958Z",
+      "fetchedAt": "2026-11-29T16:56:02.710Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-11-29T10:58:35.958Z",
+      "lastTriedAt": "2026-11-29T16:56:02.710Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-11-29T10:58:35.958Z",
+      "fetchedAt": "2026-11-29T16:56:02.710Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 153275
         }
       },
-      "lastTriedAt": "2026-11-29T10:58:35.958Z",
+      "lastTriedAt": "2026-11-29T16:56:02.710Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-11-29T10:58:35.958Z",
+      "fetchedAt": "2026-11-29T16:56:02.710Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -1033,8 +1033,8 @@
             "option": "GROWTH",
             "amc": "Aditya Birla Sun Life Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 464.8845,
-            "date": "2026-11-27"
+            "nav": 465.0637,
+            "date": "2026-11-29"
           },
           {
             "code": "154589",
@@ -1323,8 +1323,8 @@
             "option": "Growth",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3036.3283,
-            "date": "2026-11-27"
+            "nav": 3036.9109,
+            "date": "2026-11-28"
           },
           {
             "code": "118701",
@@ -1463,8 +1463,8 @@
             "option": "Growth Option",
             "amc": "Union Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2774.8179,
-            "date": "2026-11-27"
+            "nav": 2775.3567,
+            "date": "2026-11-28"
           },
           {
             "code": "120304",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-11-29T10:58:35.958Z",
+      "lastTriedAt": "2026-11-29T16:56:02.710Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,8 +2042,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-11-29T10:58:35.958Z",
-      "fetchedAt": "2026-11-29T10:58:35.958Z",
+      "lastTriedAt": "2026-11-29T16:56:02.710Z",
+      "fetchedAt": "2026-11-29T16:56:02.710Z",
       "data": {
         "date": "2026-11-27",
         "curve": [
@@ -2189,8 +2189,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-11-29T10:58:35.958Z",
-      "fetchedAt": "2026-11-29T10:58:35.958Z",
+      "lastTriedAt": "2026-11-29T16:56:02.710Z",
+      "fetchedAt": "2026-11-29T16:56:02.710Z",
       "data": {
         "date": "2026-11-27",
         "usdinr": 93
@@ -2205,8 +2205,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-11-29T10:58:35.958Z",
-      "fetchedAt": "2026-11-29T10:58:35.958Z",
+      "lastTriedAt": "2026-11-29T16:56:02.710Z",
+      "fetchedAt": "2026-11-29T16:56:02.710Z",
       "data": {
         "drafts": [
           {
@@ -2473,10 +2473,70 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-11-29T10:58:35.958Z",
-      "fetchedAt": "2026-11-29T10:58:35.958Z",
+      "lastTriedAt": "2026-11-29T16:56:02.710Z",
+      "fetchedAt": "2026-11-29T16:56:02.710Z",
       "data": {
         "items": [
+          {
+            "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say",
+            "url": "https://www.livemint.com/money/gold-price-prediction-will-it-fall-below-1-lakh-per-10-grams-in-the-next-six-months-heres-what-experts-say-11795961630032.html",
+            "at": "2026-11-29T15:04:53.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold prices in Chandigarh today: 24K gold at ₹12,801 per gram, 22K at ₹11,734; check 18k price",
+            "url": "https://www.livemint.com/money/gold-prices-in-chandigarh-today-24k-gold-at-12-801-per-gram-22k-at-11-734-check-18k-price-11795961178820.html",
+            "at": "2026-11-29T14:34:46.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold rate today in Jaipur, November 29: 24K at ₹12,801/g, 22K at ₹11,735; check 18K price",
+            "url": "https://www.livemint.com/money/gold-rate-today-in-jaipur-november-29-24k-at-12-801-g-22k-at-11-735-check-18k-price-11795957289771.html",
+            "at": "2026-11-29T13:41:07.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold rate today in Nagpur, 29 November: How much do 24K, 22K and 18K gold cost across different weights",
+            "url": "https://www.livemint.com/money/gold-rate-today-in-nagpur-29-november-how-much-do-24k-22k-and-18k-gold-cost-across-different-weights-11795957335867.html",
+            "at": "2026-11-29T13:24:51.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Trading gold and silver? SEBI’s December 1 rule could change how much money you need",
+            "url": "https://www.livemint.com/money/trading-gold-and-silver-sebi-s-december-1-rule-could-change-how-much-money-you-need-11795953986469.html",
+            "at": "2026-11-29T12:43:49.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold rate today in Lucknow, 29 Nov: Check 24K, 22K, 20K and 18K prices per 10 grams in ‘City of Nawabs’",
+            "url": "https://www.livemint.com/money/gold-rate-today-in-lucknow-29-nov-check-24k-22k-20k-and-18k-prices-per-10-grams-in-city-of-nawabs-11795954656452.html",
+            "at": "2026-11-29T12:43:34.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold rate today in Surat, November 29: 24K at ₹12,791/g; check 22K and 18K prices per gram",
+            "url": "https://www.livemint.com/money/gold-rate-today-in-surat-november-29-24k-at-12-791-g-check-22k-and-18k-prices-per-gram-11795949840723.html",
+            "at": "2026-11-29T12:27:06.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "SEBI weighs separate trading platform for pre-IPO shares",
+            "url": "https://www.thehindubusinessline.com/markets/sebi-weighs-separate-trading-platform-for-pre-ipo-shares/article71757396.ece",
+            "at": "2026-11-29T12:01:13.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Gold rate today in Visakhapatnam, 29 Nov: Check 24K, 22K, 20K and 18K prices per 10 grams in your city",
+            "url": "https://www.livemint.com/money/gold-rate-today-in-visakhapatnam-29-nov-check-24k-22k-20k-and-18k-prices-per-10-grams-in-your-city-11795952429219.html",
+            "at": "2026-11-29T11:57:54.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold rate today in Coimbatore, November 29: 24K gold at ₹12,786/g; check 22K, 18K prices per gram and 10 grams",
+            "url": "https://www.livemint.com/money/gold-rate-today-in-coimbatore-november-29-24k-gold-at-12-786-g-check-22k-18k-prices-per-gram-and-10-grams-11795950279366.html",
+            "at": "2026-11-29T11:17:46.000Z",
+            "src": "Mint Money"
+          },
           {
             "title": "SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income",
             "url": "https://www.livemint.com/money/personal-finance/scss-vs-bank-fd-compare-8-2-returns-with-hdfc-icici-and-axis-bank-senior-citizen-fd-rates-for-retirement-income-11795945585212.html",
@@ -2550,34 +2610,10 @@
             "src": "Mint Money"
           },
           {
-            "title": "Bank holidays next week: SBI, HDFC branches will be closed these three days from 30 Nov-6 Dec. Check RBI calendar",
-            "url": "https://www.livemint.com/money/bank-holidays-next-week-sbi-hdfc-branch-will-be-closed-three-days-30-nov-6-dec-itanagar-kohima-panaji-check-rbi-calendar-11795916600203.html",
-            "at": "2026-11-29T02:09:15.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Man sells family gold to buy house, faces ₹60 lakh tax dispute: Why did ITAT allow him to appeal the case?",
-            "url": "https://www.livemint.com/money/man-sells-family-gold-to-buy-house-faces-rs-60-lakh-tax-dispute-why-did-itat-allow-him-to-appeal-the-case-11795883912187.html",
-            "at": "2026-11-28T17:12:32.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "How much salary hike do you need to beat inflation in India? What it means for your savings, MF SIPs, financial goals",
-            "url": "https://www.livemint.com/money/personal-finance/how-much-salary-hike-do-you-need-to-beat-inflation-in-india-what-it-means-for-your-savings-mf-sips-financial-goals-11795877535546.html",
-            "at": "2026-11-28T16:10:00.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Index Outlook: Nifty 50, Sensex can see some more dip before a rebound",
             "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/index-outlook-some-more-dip-before-a-rebound/article71753770.ece",
             "at": "2026-11-28T16:06:35.000Z",
             "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Gold price forecast: Analyst spots a major bottom after 104-day cycle, sees prices hitting $10,000 by 2030",
-            "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-analyst-spots-a-major-bottom-after-104-day-cycle-sees-prices-hitting-10-000-by-2030-11795873403964.html",
-            "at": "2026-11-28T13:50:13.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Bond market to stay cautious ahead of RBI policy: Equirus",
@@ -2674,18 +2710,6 @@
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64055",
             "at": "2026-11-27T14:10:00.000Z",
             "src": "RBI"
-          },
-          {
-            "title": "Nifty snaps four-week winning streak as crude nears $97, rupee weakens",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-sheds-989-points-as-crude-rupee-end-four-week-nifty-rally/article71750532.ece",
-            "at": "2026-11-27T13:59:51.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "SEBI allows FPIs to trade in physically settled commodity derivatives from June 2027",
-            "url": "https://www.thehindubusinessline.com/markets/commodities/sebi-allows-fpis-to-trade-in-physically-settled-commodity-derivatives-from-june-2027/article71751009.ece",
-            "at": "2026-11-27T13:53:28.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "Rupee nosedives 60 paise to settle at 92.98 against U.S. dollar",
@@ -2900,7 +2924,7 @@
     }
   ],
   "health": {
-    "at": "2026-11-29T10:58:35.958Z",
+    "at": "2026-11-29T16:56:02.710Z",
     "ok": 7,
     "failing": []
   }

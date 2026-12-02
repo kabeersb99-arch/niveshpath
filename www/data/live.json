@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T05:45:51.301Z",
+  "updatedAt": "2026-12-02T15:08:07.549Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:45:51.301Z",
+      "fetchedAt": "2026-12-02T15:08:07.549Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,46 +54,51 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-02T05:45:51.301Z",
+      "lastTriedAt": "2026-12-02T15:08:07.549Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:45:51.301Z",
+      "fetchedAt": "2026-12-02T15:08:07.549Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
       "url": "https://ibjarates.com/",
       "data": {
-        "date": "2026-12-01",
-        "gold999": 125271,
-        "gold995": 124769,
-        "gold916": 114748,
-        "gold750": 93953,
-        "gold585": 73284,
-        "silver999": 153350,
+        "date": "2026-12-02",
+        "gold999": 124933,
+        "gold995": 124433,
+        "gold916": 114439,
+        "gold750": 93700,
+        "gold585": 73086,
+        "silver999": 152062,
         "session": "PM",
         "am": {
-          "gold999": 124006,
-          "silver999": 150616
+          "gold999": 123996,
+          "silver999": 150271
+        },
+        "prev": {
+          "date": "2026-12-01",
+          "gold999": 125271,
+          "silver999": 153350
         }
       },
-      "lastTriedAt": "2026-12-02T05:45:51.301Z",
+      "lastTriedAt": "2026-12-02T15:08:07.549Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-02T05:45:51.301Z",
+      "fetchedAt": "2026-12-02T15:08:07.549Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
       "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
       "data": {
-        "asOf": "2026-12-01",
+        "asOf": "2026-12-02",
         "count": 192,
         "funds": [
           {
@@ -253,8 +258,8 @@
             "option": "",
             "amc": "LIC Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 111.9983,
-            "date": "2026-12-01"
+            "nav": 111.7834,
+            "date": "2026-12-02"
           },
           {
             "code": "151416",
@@ -2031,7 +2036,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-02T05:45:51.301Z",
+      "lastTriedAt": "2026-12-02T15:08:07.549Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,95 +2047,95 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-02T05:45:51.301Z",
-      "fetchedAt": "2026-12-02T05:45:51.301Z",
+      "lastTriedAt": "2026-12-02T15:08:07.549Z",
+      "fetchedAt": "2026-12-02T15:08:07.549Z",
       "data": {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "curve": [
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "91D",
-            "security": "91 DTB (25/02/2027)",
-            "ytm": 5.8846,
+            "security": "91 DTB (04/03/2027)",
+            "ytm": 6.1081,
             "years": 0.25
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "182D",
-            "security": "182 DTB (27/05/2027)",
-            "ytm": 6.5288,
+            "security": "182 DTB (03/06/2027)",
+            "ytm": 6.6413,
             "years": 0.5
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "364D",
-            "security": "364 DTB (25/11/2027)",
-            "ytm": 6.6387,
+            "security": "364 DTB (02/12/2027)",
+            "ytm": 6.745,
             "years": 1
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "1Y-2Y",
-            "security": "7.06% GS 2028",
-            "ytm": 6.7769,
+            "security": "7.37% GS 2028",
+            "ytm": 6.9041,
             "years": 2
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "4Y-5Y",
             "security": "6.53% GS 2031",
-            "ytm": 7.1721,
+            "ytm": 7.1888,
             "years": 5
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "9Y-10Y",
             "security": "6.94% GS 2036",
-            "ytm": 7.3007,
+            "ytm": 7.315,
             "years": 10
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "13Y-15Y",
             "security": "7.06% GS 2041",
-            "ytm": 7.4923,
+            "ytm": 7.5071,
             "years": 15
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "28Y-30Y",
             "security": "7.63% GS 2056",
-            "ytm": 7.793,
+            "ytm": 7.8016,
             "years": 30
           }
         ],
         "sdl": [
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "5Y",
             "security": "7.09% MAHARASHTRA SGS 2031",
             "ytm": 7.7625,
             "years": 5
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "10Y",
             "security": "7.51% ANDHRA PRADESH SGS 2036",
             "ytm": 8.0497,
             "years": 10
           },
           {
-            "date": "2026-12-01",
+            "date": "2026-12-02",
             "tenor": "15Y",
             "security": "7.91% PUNJAB SGS 2041",
             "ytm": 8.1304,
             "years": 15
           }
         ],
-        "tbill91": 5.8846,
-        "tbill182": 6.5288,
-        "tbill364": 6.6387,
-        "gsec10": 7.3007
+        "tbill91": 6.1081,
+        "tbill182": 6.6413,
+        "tbill364": 6.745,
+        "gsec10": 7.315
       },
       "history": [
         {
@@ -2187,6 +2192,11 @@
           "date": "2026-12-01",
           "gsec10": 7.3007,
           "tbill91": 5.8846
+        },
+        {
+          "date": "2026-12-02",
+          "gsec10": 7.315,
+          "tbill91": 6.1081
         }
       ],
       "failCount": 0
@@ -2199,11 +2209,11 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-02T05:45:51.301Z",
-      "fetchedAt": "2026-12-02T05:45:51.301Z",
+      "lastTriedAt": "2026-12-02T15:08:07.549Z",
+      "fetchedAt": "2026-12-02T15:08:07.549Z",
       "data": {
-        "date": "2026-12-01",
-        "usdinr": 92.5
+        "date": "2026-12-02",
+        "usdinr": 92.99
       },
       "failCount": 0
     },
@@ -2215,10 +2225,15 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-02T05:45:51.301Z",
-      "fetchedAt": "2026-12-02T05:45:51.301Z",
+      "lastTriedAt": "2026-12-02T15:08:07.549Z",
+      "fetchedAt": "2026-12-02T15:08:07.549Z",
       "data": {
         "drafts": [
+          {
+            "date": "2026-12-02",
+            "title": "Meganet Technologies Global Limited – Draft Abridged Prospectus",
+            "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html"
+          },
           {
             "date": "2026-11-27",
             "title": "Swaraj Green Power and Fuel Limited - Draft Abridged Prospectus",
@@ -2338,14 +2353,19 @@
             "date": "2026-10-13",
             "title": "Soleos Energy Limited - Draft Abridged Prospectus",
             "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/soleos-energy-limited-drhp_105196.html"
-          },
-          {
-            "date": "2026-10-12",
-            "title": "OSWAL CABLES LIMITED - Addendum to DRHP",
-            "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/oswal-cables-limited-addendum-to-drhp_105234.html"
           }
         ],
         "rhp": [
+          {
+            "date": "2026-12-02",
+            "title": "Gujarat Victory Forgings Limited – Abridged Prospectus",
+            "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html"
+          },
+          {
+            "date": "2026-12-01",
+            "title": "Mehta Hitech Industries Limited- Abridged Prospectus",
+            "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html"
+          },
           {
             "date": "2026-11-30",
             "title": "TMC TRANSFORMERS (INDIA) LIMITED - Abridged Prospectus",
@@ -2460,16 +2480,6 @@
             "date": "2026-10-05",
             "title": "HD Fire Protect Limited - Abridged Prospectus",
             "url": "https://www.sebi.gov.in/filings/public-issues/oct-2026/hd-fire-protect-limited-rhp_105058.html"
-          },
-          {
-            "date": "2026-09-25",
-            "title": "Nityas Gems and Jewellery Limited - Abridged Prospectus",
-            "url": "https://www.sebi.gov.in/filings/public-issues/sep-2026/nityas-gems-and-jewellery-limited-rhp_105033.html"
-          },
-          {
-            "date": "2026-09-24",
-            "title": "Runwal Enterprises Limitedd - Abridged Prospectus",
-            "url": "https://www.sebi.gov.in/filings/public-issues/sep-2026/runwal-enterprises-limited-rhp_104683.html"
           }
         ]
       },
@@ -2483,10 +2493,136 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-02T05:45:51.301Z",
-      "fetchedAt": "2026-12-02T05:45:51.301Z",
+      "lastTriedAt": "2026-12-02T15:08:07.549Z",
+      "fetchedAt": "2026-12-02T15:08:07.549Z",
       "data": {
         "items": [
+          {
+            "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+            "at": "2026-12-02T19:55:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106",
+            "at": "2026-12-02T19:05:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+            "at": "2026-12-02T19:00:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+            "at": "2026-12-02T17:05:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Buy on rumours, sell on news: Profit-booking, weak rupee, and costly crude drag markets",
+            "url": "https://www.thehindubusinessline.com/markets/buy-on-rumours-sell-on-news-profit-booking-weak-rupee-and-costly-crude-drag-markets/article71769485.ece",
+            "at": "2026-12-02T14:51:42.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Treasury Bills: Full Auction Result",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64103",
+            "at": "2026-12-02T14:40:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Government employees' pension rights: Supreme Court penalises DDA for withholding retirement benefits for 35 years",
+            "url": "https://www.livemint.com/money/personal-finance/government-employees-pension-rights-supreme-court-penalises-dda-for-withholding-retirement-benefits-for-35-years-11796219197660.html",
+            "at": "2026-12-02T13:54:52.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64102",
+            "at": "2026-12-02T13:40:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Upcoming RBI MPC meeting: How a 25–50 bps repo rate hike could impact your home loan EMIs and fixed deposit returns",
+            "url": "https://www.livemint.com/money/personal-finance/upcoming-rbi-mpc-meeting-how-a-25-50-bps-repo-rate-hike-could-impact-your-home-loan-emis-and-fixed-deposit-returns-11796215026863.html",
+            "at": "2026-12-02T12:45:59.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Lowest home loan interest rates ahead of RBI MPC meeting on December 4: Check cheapest offers from SBI, HDFC Bank, BoB and other banks",
+            "url": "https://economictimes.indiatimes.com/wealth/borrow/lowest-home-loan-interest-rates-ahead-of-rbi-mpc-meeting-on-december-4-check-cheapest-offers-from-sbi-hdfc-bank-bob-and-other-banks/slideshow/136375224.cms",
+            "at": "2026-12-02T12:36:01.000Z",
+            "src": "ET Wealth"
+          },
+          {
+            "title": "Stock markets fall for second day; Sensex dives 852 points amid rising oil prices, RBI rate hike fears",
+            "url": "https://www.thehindu.com/business/markets/stock-markets-fall-for-second-day-sensex-dives-852-points-amid-rising-oil-prices-rbi-rate-hike-fears/article71769065.ece",
+            "at": "2026-12-02T12:20:59.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "Bag containing gold stolen from reserved train coach; here’s why consumer commission held Railways liable",
+            "url": "https://www.livemint.com/money/bag-containing-gold-stolen-from-reserved-train-coach-here-s-why-consumer-commission-held-railways-liable-11796206156863.html",
+            "at": "2026-12-02T12:05:04.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nasik – Extension of Period",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64101",
+            "at": "2026-12-02T11:55:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Why Warren Buffett avoided gold and Bitcoin: 3 investing lessons retail investors can learn from his strategy",
+            "url": "https://www.livemint.com/money/personal-finance/why-warren-buffett-avoided-gold-and-bitcoin-3-investing-lessons-retail-investors-can-learn-from-his-strategy-11796211772118.html",
+            "at": "2026-12-02T11:46:59.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on December 02, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64100",
+            "at": "2026-12-02T11:30:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Gold rate today, December 2, 2026: Check rates in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers",
+            "url": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-2-2026-check-rates-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136372024.cms",
+            "at": "2026-12-02T11:27:30.000Z",
+            "src": "ET Wealth"
+          },
+          {
+            "title": "Rupee drops 55 paise to settle at 92.97 against U.S. dollar",
+            "url": "https://www.thehindu.com/business/rupee-drops-55-paise-to-settle-at-9297-against-us-dollar/article71768820.ece",
+            "at": "2026-12-02T11:22:53.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "Rupee drops 55 paise to settle at 92.97 against US dollar",
+            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-drops-55-paise-to-settle-at-9297-against-us-dollar/article71768837.ece",
+            "at": "2026-12-02T11:00:29.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Market sell-off continues: Sensex falls 852 points, IT stocks lead losses",
+            "url": "https://www.thehindubusinessline.com/markets/market-sell-off-continues-sensex-falls-852-points-it-stocks-lead-losses/article71768795.ece",
+            "at": "2026-12-02T10:55:12.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Sensex today | Stock Market Highlights: Sensex falls 852 pts to end at 83,630, Nifty closes below 25,700; TCS, IndiGo top losers",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-2nd-december-2026/article71765417.ece",
+            "at": "2026-12-02T10:48:00.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Employer stopped your pension after retirement? Gauhati High Court ruling explains how retirees can claim unpaid dues",
+            "url": "https://www.livemint.com/money/personal-finance/employer-stopped-your-pension-after-retirement-gauhati-high-court-ruling-explains-how-retirees-can-claim-unpaid-dues-11796207022983.html",
+            "at": "2026-12-02T10:41:15.000Z",
+            "src": "Mint Money"
+          },
           {
             "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099",
@@ -2500,10 +2636,58 @@
             "src": "RBI"
           },
           {
-            "title": "Money Market Operations as on December 01, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64097",
-            "at": "2026-12-02T09:00:00.000Z",
-            "src": "RBI"
+            "title": "Union Budget 2027 expectations: Top 3 income tax changes that could benefit salaried taxpayers and boost savings",
+            "url": "https://www.livemint.com/money/personal-finance/union-budget-2027-expectations-top-3-income-tax-changes-that-could-benefit-salaried-taxpayers-and-boost-savings-11796202702337.html",
+            "at": "2026-12-02T09:50:15.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Did you know India's first cheques date back to 1770? How has cheque system evolved over centuries? RBI report reveals",
+            "url": "https://www.livemint.com/money/personal-finance/did-you-know-indias-first-cheques-date-back-to-1770-how-has-cheque-system-evolved-over-centuries-rbi-report-reveals-11796198282251.html",
+            "at": "2026-12-02T08:53:18.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates",
+            "url": "https://www.livemint.com/money/gold-price-forecast-will-prices-fall-further-or-rebound-after-recent-losses-these-factors-can-influence-rates-11796199862369.html",
+            "at": "2026-12-02T08:34:53.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Today’s Gold Rate in India December 2: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-2-2026/article71768350.ece",
+            "at": "2026-12-02T08:25:08.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Today’s Gold Rate in India December 2: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-2-2026/article71768349.ece",
+            "at": "2026-12-02T08:22:26.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Gold loan borrowers: Why lenders are auctioning pledged jewellery amid falling gold prices and what you should do now",
+            "url": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-why-lenders-are-auctioning-pledged-jewellery-amid-falling-gold-prices-and-what-you-should-do-now-11796194064368.html",
+            "at": "2026-12-02T08:18:03.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Crude oil, US yields weigh on D-Street: Sensex plunges 1,270 points",
+            "url": "https://www.thehindubusinessline.com/markets/crude-oil-us-yields-weigh-on-d-street-sensex-plunges-1270-points/article71768160.ece",
+            "at": "2026-12-02T07:22:26.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
+            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-retreats-to-near-93usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/article71768105.ece",
+            "at": "2026-12-02T07:13:08.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission dictionary: From fitment factor to arrears, 15 key terms explained in simple language",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-dictionary-from-fitment-factor-to-arrears-15-key-terms-explained-in-simple-language-11796190774932.html",
+            "at": "2026-12-02T06:45:38.000Z",
+            "src": "Mint Money"
           },
           {
             "title": "Non-residents under govt-notified schemes must file Form 173B for foreign income tax exemption: New CBDT rule",
@@ -2515,12 +2699,6 @@
             "title": "HDFC Bank shares fall 2%, trade near day’s low; CFO change, RBI policy in focus",
             "url": "https://www.thehindubusinessline.com/markets/hdfc-bank-shares-fall-2-trade-near-days-low-cfo-change-rbi-policy-in-focus/article71767929.ece",
             "at": "2026-12-02T05:32:05.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Sensex today | Stock Market Live: Sensex plunges over 1,000 points, Nifty slips to 25,602.10 as selling pressure intensifies",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-2nd-december-2026/article71765417.ece",
-            "at": "2026-12-02T05:24:16.000Z",
             "src": "BusinessLine Markets"
           },
           {
@@ -2584,12 +2762,6 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
-            "at": "2026-12-01T19:35:00.000Z",
-            "src": "RBI"
-          },
-          {
             "title": "NPS rules revised from Dec 1: Know about new scheme names, revised PoP charges, digital account exemptions and more",
             "url": "https://www.livemint.com/money/personal-finance/nps-rules-revised-from-dec-1-know-about-new-scheme-names-revised-pop-charges-digital-account-exemptions-and-more-11796149217704.html",
             "at": "2026-12-01T18:30:56.000Z",
@@ -2608,124 +2780,16 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "Sources of Variation in India’s Foreign Exchange Reserves during April-September 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64094",
-            "at": "2026-12-01T17:30:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Developments in India’s Balance of Payments during the Second Quarter (July-September) of 2026-27",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095",
-            "at": "2026-12-01T17:30:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Processing of Applications Received Under the Citizen’s Charter - Status as on November 30, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64093",
-            "at": "2026-12-01T17:25:00.000Z",
-            "src": "RBI"
-          },
-          {
             "title": "Post office savings schemes: NSC, KVP accounts can now be opened with cash up to ₹50,000; check rules and limits",
             "url": "https://www.livemint.com/money/personal-finance/post-office-savings-schemes-nsc-kvp-accounts-can-now-be-opened-with-cash-up-to-50-000-check-rules-and-limits-11796141896473.html",
             "at": "2026-12-01T17:04:30.000Z",
             "src": "Mint Money"
           },
           {
-            "title": "State Government Securities - Full Auction Result",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64092",
-            "at": "2026-12-01T16:40:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "15% fall in gold prices could trigger panic, warn lenders",
-            "url": "https://www.thehindubusinessline.com/markets/gold/15-fall-in-gold-prices-could-trigger-panic-warn-lenders/article71719017.ece",
-            "at": "2026-12-01T16:17:22.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Gold loan woes: Falling prices put family jewellery at risk as lenders issue auction notices, says report",
-            "url": "https://www.livemint.com/money/gold-loan-woes-falling-prices-put-family-jewellery-at-risk-as-lenders-issue-auction-notices-says-report-11796135977562.html",
-            "at": "2026-12-01T15:51:23.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Gold customs tariff value revised from December 1, 2026: CBIC sets rate at US$1,169 per 10 grams for specified imports",
-            "url": "https://www.livemint.com/money/gold-customs-tariff-value-revised-from-december-1-2026-cbic-sets-rate-at-us-1-169-per-10-grams-for-specified-imports-11796138765024.html",
-            "at": "2026-12-01T15:43:00.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "SEBI bans 16 entities for up to 3 years over fund diversion",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-bans-16-entities-for-up-to-3-years-over-fund-diversion/article71765983.ece",
-            "at": "2026-12-01T15:21:06.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "SEBI extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/article71766003.ece",
-            "at": "2026-12-01T15:12:51.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3",
             "url": "https://www.thehindu.com/business/sebi-eyes-faster-reit-invit-listings-to-accelerate-asset-monetisation-reduce-listing-timeline-to-t3/article71765535.ece",
             "at": "2026-12-01T15:09:04.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Gold rate today: Prices recover after morning fall, rise ₹140 per 10 grams; silver gains ₹981 per kg on December 1",
-            "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-prices-recover-after-morning-fall-rise-140-per-10-grams-silver-gains-981-per-kg-on-december-1-11796135999492.html",
-            "at": "2026-12-01T14:59:14.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Car buyers alert: How to claim a 1% TCS refund on vehicles priced above ₹10 lakh through income tax returns",
-            "url": "https://www.livemint.com/money/personal-finance/car-buyers-alert-how-to-claim-a-1-tcs-refund-on-vehicles-priced-above-10-lakh-through-income-tax-returns-11796134826495.html",
-            "at": "2026-12-01T14:52:36.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Result of Yield/Price Based Auction of State Government Securities",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64091",
-            "at": "2026-12-01T14:45:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "RBI – Digital Payments Index for March 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
-            "at": "2026-12-01T14:40:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Santosh Kumar Shukla takes charge as SEBI Executive Director",
-            "url": "https://www.thehindubusinessline.com/markets/santosh-kumar-shukla-takes-charge-as-sebi-executive-director/article71765120.ece",
-            "at": "2026-12-01T13:32:44.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Sensex, Nifty fall on expiry day as autos, rate worries weigh; Tata stocks rally on IPO nod",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-expiry-day-as-autos-rate-worries-weigh-tata-stocks-rally-on-ipo-nod/article71765150.ece",
-            "at": "2026-12-01T13:12:13.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "SEBI eyes three-day listing timeline for REITs, InvITs",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-eyes-three-day-listing-timeline-for-reits-invits/article71765139.ece",
-            "at": "2026-12-01T13:05:39.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Buying a holiday home for rental income? 74% of owners earn less than an FD, as costs and upkeep eat into income",
-            "url": "https://www.livemint.com/money/personal-finance/buying-a-holiday-home-for-rental-income-74-of-owners-earn-less-than-an-fd-as-costs-and-upkeep-eat-into-income-11796128997599.html",
-            "at": "2026-12-01T12:57:13.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Bank charges, NPS rules, GST norms and tax deadlines: Key financial changes to watch in December 2026",
-            "url": "https://www.livemint.com/money/bank-charges-nps-rules-gst-norms-and-tax-deadlines-key-financial-changes-to-watch-in-december-2026-11796125323610.html",
-            "at": "2026-12-01T12:08:00.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Rupee settles unchanged at 92.40 against U.S. dollar",
@@ -2740,22 +2804,10 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound",
-            "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-why-this-strategist-sold-gold-above-5-000-and-expects-prices-to-fall-to-3-150-after-a-rebound-11796122552670.html",
-            "at": "2026-12-01T11:41:34.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Latest news on 8th Pay Commission: JP Morgan sees 1.83 fitment factor, Rs 7.2 lakh crore payout and Rs 4 lakh crore arrears",
             "url": "https://economictimes.indiatimes.com/wealth/save/latest-news-on-8th-pay-commission-jp-morgan-sees-1-83-fitment-factor-rs-7-2-lakh-crore-payout-and-rs-4-lakh-crore-arrears/slideshow/136314912.cms",
             "at": "2026-12-01T05:18:20.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "Rupee strengthens 70 paise to 91.70 against U.S. dollar",
-            "url": "https://www.thehindu.com/business/markets/rupee-strengthens-70-paise-to-9170-against-us-dollar/article71763804.ece",
-            "at": "2026-12-01T04:32:10.000Z",
-            "src": "The Hindu Business"
           },
           {
             "title": "401(k) vs NPS for NRIs: Which retirement plan is better, and should you invest in both?",
@@ -2804,18 +2856,6 @@
             "url": "https://economictimes.indiatimes.com/wealth/tax/i-am-retired-and-live-on-rent-am-i-eligible-for-any-income-tax-deduction-or-exemption-like-hra/articleshow/136179997.cms",
             "at": "2026-11-26T06:17:20.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "Forget gold! Can solar panels become India's next generational wealth asset?",
-            "url": "https://economictimes.indiatimes.com/wealth/invest/forget-gold-can-solar-panels-become-indias-next-generational-wealth-asset/slideshow/136178169.cms",
-            "at": "2026-11-26T04:05:36.000Z",
-            "src": "ET Wealth"
-          },
-          {
-            "title": "Does customer loyalty affect gold loan interest rates?",
-            "url": "https://economictimes.indiatimes.com/wealth/borrow/loan/headline-does-customer-loyalty-affect-gold-loan-interest-rates/articleshow/136155633.cms",
-            "at": "2026-11-25T09:41:40.000Z",
-            "src": "ET Wealth"
           }
         ],
         "failed": []
@@ -2824,6 +2864,30 @@
     }
   },
   "updates": [
+    {
+      "id": "u-rbi-eD9wcmlkPTY0MTAz",
+      "date": "2026-12-02",
+      "title": "Treasury Bills: Full Auction Result",
+      "body": "RBI press release. Open the source for the figures.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64103",
+      "source": "RBI"
+    },
+    {
+      "id": "u-rhp-rhp_82713.html",
+      "date": "2026-12-01",
+      "title": "IPO document filed: Mehta Hitech Industries Limited- Abridged Prospectus",
+      "body": "A red herring prospectus usually means the issue opens within days. Check the dates, price band and lot size on the NSE or BSE IPO page.",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+      "source": "SEBI"
+    },
+    {
+      "id": "u-rhp-rhp_80600.html",
+      "date": "2026-12-02",
+      "title": "IPO document filed: Gujarat Victory Forgings Limited – Abridged Prospectus",
+      "body": "A red herring prospectus usually means the issue opens within days. Check the dates, price band and lot size on the NSE or BSE IPO page.",
+      "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+      "source": "SEBI"
+    },
     {
       "id": "u-rhp-rhp_98912.html",
       "date": "2026-11-28",
@@ -3018,7 +3082,7 @@
     }
   ],
   "health": {
-    "at": "2026-12-02T05:45:51.301Z",
+    "at": "2026-12-02T15:08:07.549Z",
     "ok": 7,
     "failing": []
   }

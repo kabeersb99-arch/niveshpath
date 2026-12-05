@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T16:57:44.868Z",
+  "updatedAt": "2026-12-05T00:58:33.458Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-04T16:57:44.868Z",
+      "fetchedAt": "2026-12-05T00:58:33.458Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-04T16:57:44.868Z",
+      "lastTriedAt": "2026-12-05T00:58:33.458Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-04T16:57:44.868Z",
+      "fetchedAt": "2026-12-05T00:58:33.458Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -78,27 +78,22 @@
         "am": {
           "gold999": 125242,
           "silver999": 150659
-        },
-        "prev": {
-          "date": "2026-12-03",
-          "gold999": 127695,
-          "silver999": 159509
         }
       },
-      "lastTriedAt": "2026-12-04T16:57:44.868Z",
+      "lastTriedAt": "2026-12-05T00:58:33.458Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-04T16:57:44.868Z",
+      "fetchedAt": "2026-12-05T00:58:33.458Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
       "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
       "data": {
-        "asOf": "2026-12-04",
+        "asOf": "2026-12-06",
         "count": 192,
         "funds": [
           {
@@ -118,8 +113,8 @@
             "option": "",
             "amc": "Aditya Birla Sun Life Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 111.376,
-            "date": "2026-12-03"
+            "nav": 109.4789,
+            "date": "2026-12-04"
           },
           {
             "code": "153826",
@@ -138,8 +133,8 @@
             "option": "",
             "amc": "Axis Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 105.4426,
-            "date": "2026-12-03"
+            "nav": 103.6553,
+            "date": "2026-12-04"
           },
           {
             "code": "153930",
@@ -148,8 +143,8 @@
             "option": "Growth",
             "amc": "Bandhan Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 126.7608,
-            "date": "2026-12-03"
+            "nav": 124.6351,
+            "date": "2026-12-04"
           },
           {
             "code": "152231",
@@ -158,8 +153,8 @@
             "option": "Growth Option",
             "amc": "Baroda BNP Paribas Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 122.6137,
-            "date": "2026-12-03"
+            "nav": 120.5326,
+            "date": "2026-12-04"
           },
           {
             "code": "153933",
@@ -178,8 +173,8 @@
             "option": "",
             "amc": "DSP Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 12.3122,
-            "date": "2026-12-03"
+            "nav": 12.1037,
+            "date": "2026-12-04"
           },
           {
             "code": "152193",
@@ -188,8 +183,8 @@
             "option": "",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 126.6714,
-            "date": "2026-12-03"
+            "nav": 124.5331,
+            "date": "2026-12-04"
           },
           {
             "code": "152957",
@@ -208,8 +203,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 108.0999,
-            "date": "2026-12-03"
+            "nav": 106.2557,
+            "date": "2026-12-04"
           },
           {
             "code": "154294",
@@ -238,8 +233,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 110.084,
-            "date": "2026-12-03"
+            "nav": 108.2126,
+            "date": "2026-12-04"
           },
           {
             "code": "106193",
@@ -268,8 +263,8 @@
             "option": "",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 123.225,
-            "date": "2026-12-03"
+            "nav": 121.1415,
+            "date": "2026-12-04"
           },
           {
             "code": "153780",
@@ -278,8 +273,8 @@
             "option": "",
             "amc": "Motilal Oswal Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 125.3883,
-            "date": "2026-12-03"
+            "nav": 123.2776,
+            "date": "2026-12-04"
           },
           {
             "code": "140088",
@@ -288,8 +283,8 @@
             "option": "",
             "amc": "Nippon India Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 104.5725,
-            "date": "2026-12-03"
+            "nav": 102.7929,
+            "date": "2026-12-04"
           },
           {
             "code": "107693",
@@ -308,8 +303,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 107.9273,
-            "date": "2026-12-03"
+            "nav": 106.0926,
+            "date": "2026-12-04"
           },
           {
             "code": "152284",
@@ -318,8 +313,8 @@
             "option": "",
             "amc": "Tata Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 12.3248,
-            "date": "2026-12-03"
+            "nav": 12.1171,
+            "date": "2026-12-04"
           },
           {
             "code": "154092",
@@ -348,8 +343,8 @@
             "option": "Growth",
             "amc": "UTI Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 106.4303,
-            "date": "2026-12-03"
+            "nav": 104.608,
+            "date": "2026-12-04"
           },
           {
             "code": "152476",
@@ -368,8 +363,8 @@
             "option": "GROWTH",
             "amc": "Aditya Birla Sun Life Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 37.7868,
-            "date": "2026-12-03"
+            "nav": 37.5059,
+            "date": "2026-12-04"
           },
           {
             "code": "153828",
@@ -398,8 +393,8 @@
             "option": "Growth option",
             "amc": "Axis Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 39.5414,
-            "date": "2026-12-03"
+            "nav": 39.1331,
+            "date": "2026-12-04"
           },
           {
             "code": "154129",
@@ -408,8 +403,8 @@
             "option": "Growth",
             "amc": "Bandhan Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.2397,
-            "date": "2026-12-03"
+            "nav": 8.144,
+            "date": "2026-12-04"
           },
           {
             "code": "154130",
@@ -418,8 +413,8 @@
             "option": "Growth",
             "amc": "Bandhan Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.2061,
-            "date": "2026-12-03"
+            "nav": 8.1107,
+            "date": "2026-12-04"
           },
           {
             "code": "153795",
@@ -428,8 +423,8 @@
             "option": "Growth Option",
             "amc": "Baroda BNP Paribas Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 12.5691,
-            "date": "2026-12-03"
+            "nav": 12.4919,
+            "date": "2026-12-04"
           },
           {
             "code": "153794",
@@ -438,8 +433,8 @@
             "option": "Growth Option",
             "amc": "Baroda BNP Paribas Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 12.5192,
-            "date": "2026-12-03"
+            "nav": 12.4421,
+            "date": "2026-12-04"
           },
           {
             "code": "152183",
@@ -448,8 +443,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.7951,
-            "date": "2026-12-03"
+            "nav": 19.5684,
+            "date": "2026-12-04"
           },
           {
             "code": "152184",
@@ -458,8 +453,8 @@
             "option": "IDCW",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.7951,
-            "date": "2026-12-03"
+            "nav": 19.5684,
+            "date": "2026-12-04"
           },
           {
             "code": "152182",
@@ -468,8 +463,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.5729,
-            "date": "2026-12-03"
+            "nav": 19.3485,
+            "date": "2026-12-04"
           },
           {
             "code": "152181",
@@ -478,8 +473,8 @@
             "option": "IDCW",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.5729,
-            "date": "2026-12-03"
+            "nav": 19.3485,
+            "date": "2026-12-04"
           },
           {
             "code": "119277",
@@ -498,8 +493,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.8015,
-            "date": "2026-12-03"
+            "nav": 7.7027,
+            "date": "2026-12-04"
           },
           {
             "code": "154209",
@@ -508,8 +503,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.7733,
-            "date": "2026-12-03"
+            "nav": 7.6748,
+            "date": "2026-12-04"
           },
           {
             "code": "152980",
@@ -558,8 +553,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 39.0864,
-            "date": "2026-12-03"
+            "nav": 38.7104,
+            "date": "2026-12-04"
           },
           {
             "code": "115934",
@@ -568,8 +563,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 37.179,
-            "date": "2026-12-03"
+            "nav": 36.8211,
+            "date": "2026-12-04"
           },
           {
             "code": "154295",
@@ -658,8 +653,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 36.7365,
-            "date": "2026-12-03"
+            "nav": 36.2216,
+            "date": "2026-12-04"
           },
           {
             "code": "120530",
@@ -668,8 +663,8 @@
             "option": "IDCW",
             "amc": "Invesco Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 36.6803,
-            "date": "2026-12-03"
+            "nav": 36.1661,
+            "date": "2026-12-04"
           },
           {
             "code": "116077",
@@ -678,8 +673,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 35.2154,
-            "date": "2026-12-03"
+            "nav": 34.7214,
+            "date": "2026-12-04"
           },
           {
             "code": "116075",
@@ -688,8 +683,8 @@
             "option": "IDCW",
             "amc": "Invesco Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 35.2192,
-            "date": "2026-12-03"
+            "nav": 34.7251,
+            "date": "2026-12-04"
           },
           {
             "code": "119781",
@@ -708,8 +703,8 @@
             "option": "Growth",
             "amc": "LIC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 34.1268,
-            "date": "2026-12-03"
+            "nav": 34.2473,
+            "date": "2026-12-04"
           },
           {
             "code": "151973",
@@ -718,8 +713,8 @@
             "option": "Growth",
             "amc": "LIC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 32.2385,
-            "date": "2026-12-03"
+            "nav": 32.3522,
+            "date": "2026-12-04"
           },
           {
             "code": "153007",
@@ -728,8 +723,8 @@
             "option": "Growth",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 15.814,
-            "date": "2026-12-03"
+            "nav": 15.705,
+            "date": "2026-12-04"
           },
           {
             "code": "153008",
@@ -738,8 +733,8 @@
             "option": "IDCW",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 15.812,
-            "date": "2026-12-03"
+            "nav": 15.703,
+            "date": "2026-12-04"
           },
           {
             "code": "153009",
@@ -748,8 +743,8 @@
             "option": "Growth",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 15.639,
-            "date": "2026-12-03"
+            "nav": 15.531,
+            "date": "2026-12-04"
           },
           {
             "code": "153010",
@@ -758,8 +753,8 @@
             "option": "IDCW",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 15.63,
-            "date": "2026-12-03"
+            "nav": 15.522,
+            "date": "2026-12-04"
           },
           {
             "code": "118663",
@@ -768,8 +763,8 @@
             "option": "Growth Option",
             "amc": "Nippon India Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 49.9369,
-            "date": "2026-12-03"
+            "nav": 49.4214,
+            "date": "2026-12-04"
           },
           {
             "code": "115132",
@@ -798,8 +793,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 38.2561,
-            "date": "2026-12-03"
+            "nav": 37.8951,
+            "date": "2026-12-04"
           },
           {
             "code": "154727",
@@ -848,8 +843,8 @@
             "option": "Growth Option",
             "amc": "Tata Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.281,
-            "date": "2026-12-03"
+            "nav": 19.1074,
+            "date": "2026-12-04"
           },
           {
             "code": "152288",
@@ -858,8 +853,8 @@
             "option": "IDCW Payout Option",
             "amc": "Tata Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.281,
-            "date": "2026-12-03"
+            "nav": 19.1074,
+            "date": "2026-12-04"
           },
           {
             "code": "152289",
@@ -868,8 +863,8 @@
             "option": "IDCW Reinvestment Option",
             "amc": "Tata Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.281,
-            "date": "2026-12-03"
+            "nav": 19.1074,
+            "date": "2026-12-04"
           },
           {
             "code": "152290",
@@ -878,8 +873,8 @@
             "option": "Growth Option",
             "amc": "Tata Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.0097,
-            "date": "2026-12-03"
+            "nav": 18.8383,
+            "date": "2026-12-04"
           },
           {
             "code": "152286",
@@ -888,8 +883,8 @@
             "option": "IDCW Payout Option",
             "amc": "Tata Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.0097,
-            "date": "2026-12-03"
+            "nav": 18.8383,
+            "date": "2026-12-04"
           },
           {
             "code": "152291",
@@ -898,8 +893,8 @@
             "option": "IDCW Reinvestment Option",
             "amc": "Tata Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.0097,
-            "date": "2026-12-03"
+            "nav": 18.8383,
+            "date": "2026-12-04"
           },
           {
             "code": "154131",
@@ -988,8 +983,8 @@
             "option": "Growth",
             "amc": "UTI Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 24.1193,
-            "date": "2026-12-03"
+            "nav": 23.8793,
+            "date": "2026-12-04"
           },
           {
             "code": "150715",
@@ -998,8 +993,8 @@
             "option": "Growth",
             "amc": "UTI Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 23.7058,
-            "date": "2026-12-03"
+            "nav": 23.4697,
+            "date": "2026-12-04"
           },
           {
             "code": "153011",
@@ -1038,8 +1033,8 @@
             "option": "GROWTH",
             "amc": "Aditya Birla Sun Life Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 465.4146,
-            "date": "2026-12-03"
+            "nav": 465.4923,
+            "date": "2026-12-04"
           },
           {
             "code": "154589",
@@ -1048,8 +1043,8 @@
             "option": "Growth",
             "amc": "ASK MUTUAL FUND",
             "cat": "Liquid fund",
-            "nav": 1016.6276,
-            "date": "2026-12-04"
+            "nav": 1017.0263,
+            "date": "2026-12-06"
           },
           {
             "code": "120389",
@@ -1058,8 +1053,8 @@
             "option": "Growth Option",
             "amc": "Axis Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3205.0827,
-            "date": "2026-12-03"
+            "nav": 3205.6454,
+            "date": "2026-12-04"
           },
           {
             "code": "151833",
@@ -1068,8 +1063,8 @@
             "option": "Growth",
             "amc": "Bajaj Finserv Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1257.1309,
-            "date": "2026-12-03"
+            "nav": 1257.3486,
+            "date": "2026-12-04"
           },
           {
             "code": "118364",
@@ -1078,8 +1073,8 @@
             "option": "Growth",
             "amc": "Bandhan Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3476.5794,
-            "date": "2026-12-03"
+            "nav": 3477.0806,
+            "date": "2026-12-04"
           },
           {
             "code": "119369",
@@ -1088,8 +1083,8 @@
             "option": "Growth",
             "amc": "Bank of India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3317.7588,
-            "date": "2026-12-04"
+            "nav": 3319.1005,
+            "date": "2026-12-06"
           },
           {
             "code": "119415",
@@ -1098,8 +1093,8 @@
             "option": "Growth Option",
             "amc": "Baroda BNP Paribas Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3318.563,
-            "date": "2026-12-03"
+            "nav": 3319.1105,
+            "date": "2026-12-04"
           },
           {
             "code": "118305",
@@ -1118,8 +1113,8 @@
             "option": "Growth",
             "amc": "Capitalmind Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1067.7178,
-            "date": "2026-12-04"
+            "nav": 1068.1177,
+            "date": "2026-12-06"
           },
           {
             "code": "154782",
@@ -1128,8 +1123,8 @@
             "option": "Growth",
             "amc": "Carnelian Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1006.8589,
-            "date": "2026-12-04"
+            "nav": 1007.0146,
+            "date": "2026-12-05"
           },
           {
             "code": "119125",
@@ -1138,8 +1133,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4119.4818,
-            "date": "2026-12-03"
+            "nav": 4120.1123,
+            "date": "2026-12-04"
           },
           {
             "code": "140196",
@@ -1148,8 +1143,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3723.6879,
-            "date": "2026-12-03"
+            "nav": 3724.2823,
+            "date": "2026-12-04"
           },
           {
             "code": "118577",
@@ -1158,8 +1153,8 @@
             "option": "Super Institutional Growth",
             "amc": "Franklin Templeton Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4331.6721,
-            "date": "2026-12-03"
+            "nav": 4332.3863,
+            "date": "2026-12-04"
           },
           {
             "code": "119135",
@@ -1178,8 +1173,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 5653.7115,
-            "date": "2026-12-03"
+            "nav": 5654.6447,
+            "date": "2026-12-04"
           },
           {
             "code": "120197",
@@ -1198,8 +1193,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3952.658,
-            "date": "2026-12-03"
+            "nav": 3953.2888,
+            "date": "2026-12-04"
           },
           {
             "code": "139390",
@@ -1209,7 +1204,7 @@
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
             "nav": 1000,
-            "date": "2026-12-03"
+            "date": "2026-12-04"
           },
           {
             "code": "139389",
@@ -1218,8 +1213,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1873.4787,
-            "date": "2026-12-03"
+            "nav": 1873.7777,
+            "date": "2026-12-04"
           },
           {
             "code": "139388",
@@ -1229,7 +1224,7 @@
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
             "nav": 1000,
-            "date": "2026-12-03"
+            "date": "2026-12-04"
           },
           {
             "code": "139387",
@@ -1238,8 +1233,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1873.0566,
-            "date": "2026-12-03"
+            "nav": 1873.3555,
+            "date": "2026-12-04"
           },
           {
             "code": "147157",
@@ -1248,8 +1243,8 @@
             "option": "Growth Option",
             "amc": "ITI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1492.8247,
-            "date": "2026-12-03"
+            "nav": 1493.065,
+            "date": "2026-12-04"
           },
           {
             "code": "153651",
@@ -1308,8 +1303,8 @@
             "option": "Growth",
             "amc": "LIC Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 5227.0426,
-            "date": "2026-12-03"
+            "nav": 5227.8169,
+            "date": "2026-12-04"
           },
           {
             "code": "139538",
@@ -1318,8 +1313,8 @@
             "option": "Growth",
             "amc": "Mahindra Manulife Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1876.5823,
-            "date": "2026-12-04"
+            "nav": 1877.3227,
+            "date": "2026-12-06"
           },
           {
             "code": "118859",
@@ -1328,8 +1323,8 @@
             "option": "Growth",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3039.711,
-            "date": "2026-12-03"
+            "nav": 3040.1928,
+            "date": "2026-12-04"
           },
           {
             "code": "118701",
@@ -1338,8 +1333,8 @@
             "option": "Growth Option",
             "amc": "Nippon India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 7052.1474,
-            "date": "2026-12-03"
+            "nav": 7053.3716,
+            "date": "2026-12-04"
           },
           {
             "code": "143269",
@@ -1348,8 +1343,8 @@
             "option": "Growth",
             "amc": "PPFAS Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1592.2438,
-            "date": "2026-12-04"
+            "nav": 1592.5553,
+            "date": "2026-12-05"
           },
           {
             "code": "138299",
@@ -1358,8 +1353,8 @@
             "option": "Direct Growth",
             "amc": "PGIM India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 375.8663,
-            "date": "2026-12-03"
+            "nav": 375.9221,
+            "date": "2026-12-04"
           },
           {
             "code": "120837",
@@ -1388,8 +1383,8 @@
             "option": "Growth Option",
             "amc": "Quantum Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 38.2148,
-            "date": "2026-12-04"
+            "nav": 38.2287,
+            "date": "2026-12-06"
           },
           {
             "code": "119800",
@@ -1398,8 +1393,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4501.3033,
-            "date": "2026-12-03"
+            "nav": 4502.0519,
+            "date": "2026-12-04"
           },
           {
             "code": "153035",
@@ -1408,8 +1403,8 @@
             "option": "Growth",
             "amc": "Shriram Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1136.7408,
-            "date": "2026-12-03"
+            "nav": 1136.8288,
+            "date": "2026-12-04"
           },
           {
             "code": "149664",
@@ -1418,8 +1413,8 @@
             "option": "GROWTH",
             "amc": "Sundaram Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2546.2126,
-            "date": "2026-12-03"
+            "nav": 2546.5644,
+            "date": "2026-12-04"
           },
           {
             "code": "119861",
@@ -1428,8 +1423,8 @@
             "option": "Growth Option",
             "amc": "Tata Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4545.6778,
-            "date": "2026-12-03"
+            "nav": 4546.3998,
+            "date": "2026-12-04"
           },
           {
             "code": "153883",
@@ -1448,8 +1443,8 @@
             "option": "Growth",
             "amc": "Trust Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1393.6618,
-            "date": "2026-12-03"
+            "nav": 1393.9086,
+            "date": "2026-12-04"
           },
           {
             "code": "153570",
@@ -1478,8 +1473,8 @@
             "option": "Growth",
             "amc": "UTI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 472.2389,
-            "date": "2026-12-03"
+            "nav": 472.3218,
+            "date": "2026-12-04"
           },
           {
             "code": "145971",
@@ -1488,8 +1483,8 @@
             "option": "Growth Option",
             "amc": "WhiteOak Capital Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1540.9798,
-            "date": "2026-12-03"
+            "nav": 1541.838,
+            "date": "2026-12-06"
           },
           {
             "code": "151165",
@@ -1508,8 +1503,8 @@
             "option": "GROWTH",
             "amc": "Aditya Birla Sun Life Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 268.1358,
-            "date": "2026-12-03"
+            "nav": 268.6611,
+            "date": "2026-12-04"
           },
           {
             "code": "153529",
@@ -1528,8 +1523,8 @@
             "option": "Growth Option",
             "amc": "Axis Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 15.6173,
-            "date": "2026-12-03"
+            "nav": 15.6479,
+            "date": "2026-12-04"
           },
           {
             "code": "153506",
@@ -1538,8 +1533,8 @@
             "option": "Growth",
             "amc": "Bajaj Finserv Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 10.4871,
-            "date": "2026-12-03"
+            "nav": 10.5076,
+            "date": "2026-12-04"
           },
           {
             "code": "118482",
@@ -1548,8 +1543,8 @@
             "option": "Growth",
             "amc": "Bandhan Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 57.504,
-            "date": "2026-12-03"
+            "nav": 57.6168,
+            "date": "2026-12-04"
           },
           {
             "code": "152329",
@@ -1558,8 +1553,8 @@
             "option": "Growth Option",
             "amc": "Baroda BNP Paribas Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 12.125,
-            "date": "2026-12-03"
+            "nav": 12.1478,
+            "date": "2026-12-04"
           },
           {
             "code": "154301",
@@ -1578,8 +1573,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 25.3575,
-            "date": "2026-12-03"
+            "nav": 25.4071,
+            "date": "2026-12-04"
           },
           {
             "code": "149250",
@@ -1588,8 +1583,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 15.2443,
-            "date": "2026-12-03"
+            "nav": 15.2743,
+            "date": "2026-12-04"
           },
           {
             "code": "118581",
@@ -1598,8 +1593,8 @@
             "option": "Growth",
             "amc": "Franklin Templeton Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 219.688,
-            "date": "2026-12-03"
+            "nav": 220.1157,
+            "date": "2026-12-04"
           },
           {
             "code": "153704",
@@ -1618,8 +1613,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 251.0904,
-            "date": "2026-12-03"
+            "nav": 251.5818,
+            "date": "2026-12-04"
           },
           {
             "code": "151157",
@@ -1658,8 +1653,8 @@
             "option": "Growth",
             "amc": "LIC Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 153.7062,
-            "date": "2026-12-03"
+            "nav": 154.0066,
+            "date": "2026-12-04"
           },
           {
             "code": "152972",
@@ -1668,8 +1663,8 @@
             "option": "Growth",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 10.7105,
-            "date": "2026-12-03"
+            "nav": 10.7317,
+            "date": "2026-12-04"
           },
           {
             "code": "147794",
@@ -1678,8 +1673,8 @@
             "option": "Growth",
             "amc": "Motilal Oswal Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 22.4072,
-            "date": "2026-12-03"
+            "nav": 22.4511,
+            "date": "2026-12-04"
           },
           {
             "code": "149039",
@@ -1718,8 +1713,8 @@
             "option": "Growth",
             "amc": "UTI Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 180.6938,
-            "date": "2026-12-03"
+            "nav": 181.0474,
+            "date": "2026-12-04"
           },
           {
             "code": "153906",
@@ -1738,8 +1733,8 @@
             "option": "Growth Option",
             "amc": "Axis Mutual Fund",
             "cat": "Sensex index fund",
-            "nav": 11.7505,
-            "date": "2026-12-03"
+            "nav": 11.811,
+            "date": "2026-12-04"
           },
           {
             "code": "119065",
@@ -1748,8 +1743,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Sensex index fund",
-            "nav": 798.4436,
-            "date": "2026-12-03"
+            "nav": 802.5539,
+            "date": "2026-12-04"
           },
           {
             "code": "154340",
@@ -1758,8 +1753,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Sensex index fund",
-            "nav": 10.9285,
-            "date": "2026-12-03"
+            "nav": 10.9843,
+            "date": "2026-12-04"
           },
           {
             "code": "153286",
@@ -1778,8 +1773,8 @@
             "option": "Growth",
             "amc": "LIC Mutual Fund",
             "cat": "Sensex index fund",
-            "nav": 168.1589,
-            "date": "2026-12-03"
+            "nav": 169.0214,
+            "date": "2026-12-04"
           },
           {
             "code": "152062",
@@ -1798,8 +1793,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Sensex index fund",
-            "nav": 13.7695,
-            "date": "2026-12-03"
+            "nav": 13.8404,
+            "date": "2026-12-04"
           },
           {
             "code": "149803",
@@ -1808,8 +1803,8 @@
             "option": "Growth",
             "amc": "UTI Mutual Fund",
             "cat": "Sensex index fund",
-            "nav": 15.0877,
-            "date": "2026-12-03"
+            "nav": 15.1654,
+            "date": "2026-12-04"
           },
           {
             "code": "153932",
@@ -1838,8 +1833,8 @@
             "option": "",
             "amc": "Aditya Birla Sun Life Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 158.245,
-            "date": "2026-12-03"
+            "nav": 150.016,
+            "date": "2026-12-04"
           },
           {
             "code": "154205",
@@ -1858,8 +1853,8 @@
             "option": "",
             "amc": "Axis Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 158.0576,
-            "date": "2026-12-03"
+            "nav": 149.924,
+            "date": "2026-12-04"
           },
           {
             "code": "153929",
@@ -1868,8 +1863,8 @@
             "option": "Growth",
             "amc": "Bandhan Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 160.3681,
-            "date": "2026-12-03"
+            "nav": 152.2534,
+            "date": "2026-12-04"
           },
           {
             "code": "150523",
@@ -1878,8 +1873,8 @@
             "option": "",
             "amc": "DSP Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 15.1992,
-            "date": "2026-12-03"
+            "nav": 14.3963,
+            "date": "2026-12-04"
           },
           {
             "code": "152212",
@@ -1888,8 +1883,8 @@
             "option": "",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 158.7828,
-            "date": "2026-12-03"
+            "nav": 150.6173,
+            "date": "2026-12-04"
           },
           {
             "code": "153524",
@@ -1908,8 +1903,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 151.833,
-            "date": "2026-12-03"
+            "nav": 143.9466,
+            "date": "2026-12-04"
           },
           {
             "code": "149464",
@@ -1928,8 +1923,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 15.9939,
-            "date": "2026-12-03"
+            "nav": 15.1699,
+            "date": "2026-12-04"
           },
           {
             "code": "150948",
@@ -1948,8 +1943,8 @@
             "option": "",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 154.7422,
-            "date": "2026-12-03"
+            "nav": 146.7753,
+            "date": "2026-12-04"
           },
           {
             "code": "153820",
@@ -1958,8 +1953,8 @@
             "option": "",
             "amc": "Motilal Oswal Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 157.3632,
-            "date": "2026-12-03"
+            "nav": 149.3116,
+            "date": "2026-12-04"
           },
           {
             "code": "149758",
@@ -1968,8 +1963,8 @@
             "option": "",
             "amc": "Nippon India Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 151.5236,
-            "date": "2026-12-03"
+            "nav": 143.6667,
+            "date": "2026-12-04"
           },
           {
             "code": "154625",
@@ -1988,8 +1983,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 155.7299,
-            "date": "2026-12-03"
+            "nav": 147.6999,
+            "date": "2026-12-04"
           },
           {
             "code": "152285",
@@ -1998,8 +1993,8 @@
             "option": "",
             "amc": "Tata Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 15.4749,
-            "date": "2026-12-03"
+            "nav": 14.6839,
+            "date": "2026-12-04"
           },
           {
             "code": "151730",
@@ -2008,8 +2003,8 @@
             "option": "Growth",
             "amc": "UTI Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 153.1256,
-            "date": "2026-12-03"
+            "nav": 145.1775,
+            "date": "2026-12-04"
           },
           {
             "code": "153413",
@@ -2036,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-04T16:57:44.868Z",
+      "lastTriedAt": "2026-12-05T00:58:33.458Z",
       "failCount": 0
     },
     "yields": {
@@ -2047,8 +2042,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-04T16:57:44.868Z",
-      "fetchedAt": "2026-12-04T16:57:44.868Z",
+      "lastTriedAt": "2026-12-05T00:58:33.458Z",
+      "fetchedAt": "2026-12-05T00:58:33.458Z",
       "data": {
         "date": "2026-12-04",
         "curve": [
@@ -2212,8 +2207,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-04T16:57:44.868Z",
-      "fetchedAt": "2026-12-04T16:57:44.868Z",
+      "lastTriedAt": "2026-12-05T00:58:33.458Z",
+      "fetchedAt": "2026-12-05T00:58:33.458Z",
       "data": {
         "date": "2026-12-04",
         "usdinr": 92.98
@@ -2228,8 +2223,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-04T16:57:44.868Z",
-      "fetchedAt": "2026-12-04T16:57:44.868Z",
+      "lastTriedAt": "2026-12-05T00:58:33.458Z",
+      "fetchedAt": "2026-12-05T00:58:33.458Z",
       "data": {
         "drafts": [
           {
@@ -2496,10 +2491,16 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-04T16:57:44.868Z",
-      "fetchedAt": "2026-12-04T16:57:44.868Z",
+      "lastTriedAt": "2026-12-05T00:58:33.458Z",
+      "fetchedAt": "2026-12-05T00:58:33.458Z",
       "data": {
         "items": [
+          {
+            "title": "Loans to turn costlier as RBI raises repo rate to 6%",
+            "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
+            "at": "2026-12-04T19:40:52.000Z",
+            "src": "The Hindu Business"
+          },
           {
             "title": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132",
@@ -2541,6 +2542,18 @@
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64125",
             "at": "2026-12-04T17:30:00.000Z",
             "src": "RBI"
+          },
+          {
+            "title": "Bajaj Finance to auction gold pledged by 8,000 loan defaulters: How yellow metal price fall puts pressure on borrowers",
+            "url": "https://www.livemint.com/money/personal-finance/bajaj-finance-to-auction-gold-pledged-by-8-000-loan-defaulters-how-yellow-metal-price-fall-adds-pressure-on-borrowers-11796399731842.html",
+            "at": "2026-12-04T17:17:23.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Sending money abroad from India? New RBI rules require banks to disclose forex charges, documents and timelines",
+            "url": "https://www.livemint.com/money/personal-finance/sending-money-abroad-from-india-new-rbi-rules-require-banks-to-disclose-forex-charges-documents-and-timelines-11796403246825.html",
+            "at": "2026-12-04T17:03:36.000Z",
+            "src": "Mint Money"
           },
           {
             "title": "RBI releases the results of Forward Looking Surveys",
@@ -2600,12 +2613,6 @@
             "title": "Nifty Bank Index surges over 1% following RBI’s 50 bps repo rate hike",
             "url": "https://www.thehindu.com/business/markets/nifty-bank-index-surges-over-1-following-rbis-50-bps-repo-rate-hike/article71776205.ece",
             "at": "2026-12-04T14:38:19.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
-            "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
-            "at": "2026-12-04T14:37:44.000Z",
             "src": "The Hindu Business"
           },
           {
@@ -2877,18 +2884,6 @@
             "url": "https://www.thehindu.com/business/rbi-revises-norms-for-small-finance-banks-seeking-universal-bank-status/article71774449.ece",
             "at": "2026-12-03T17:15:59.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Gold loan borrowers: Why are banks auctioning pledged jewellery after gold prices fall, and what can you do to avoid it?",
-            "url": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-why-are-banks-auctioning-pledged-jewellery-after-gold-prices-fall-and-what-can-you-do-to-avoid-it-11796309802793.html",
-            "at": "2026-12-03T16:06:02.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
-            "url": "https://www.livemint.com/money/personal-finance/rbi-policy-meeting-tomorrow-what-lies-ahead-for-interest-rates-bond-yields-and-debt-mutual-fund-investors-11796308982543.html",
-            "at": "2026-12-03T15:04:04.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Gold and silver rates today (December 3, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq",
@@ -3185,7 +3180,7 @@
     }
   ],
   "health": {
-    "at": "2026-12-04T16:57:44.868Z",
+    "at": "2026-12-05T00:58:33.458Z",
     "ok": 7,
     "failing": []
   }

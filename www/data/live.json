@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T17:10:55.098Z",
+  "updatedAt": "2026-12-06T00:05:50.588Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-05T17:10:55.098Z",
+      "fetchedAt": "2026-12-06T00:05:50.588Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-05T17:10:55.098Z",
+      "lastTriedAt": "2026-12-06T00:05:50.588Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-05T17:10:55.098Z",
+      "fetchedAt": "2026-12-06T00:05:50.588Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 150659
         }
       },
-      "lastTriedAt": "2026-12-05T17:10:55.098Z",
+      "lastTriedAt": "2026-12-06T00:05:50.588Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-05T17:10:55.098Z",
+      "fetchedAt": "2026-12-06T00:05:50.588Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-05T17:10:55.098Z",
+      "lastTriedAt": "2026-12-06T00:05:50.588Z",
       "failCount": 0
     },
     "yields": {
@@ -2040,9 +2040,9 @@
       "source": "CCIL tenor-wise indicative yields (indicative, not the FBIL benchmark)",
       "kind": "end of day",
       "expectedHours": 80,
-      "ok": true,
+      "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-05T17:10:55.098Z",
+      "lastTriedAt": "2026-12-06T00:05:50.588Z",
       "fetchedAt": "2026-12-05T17:10:55.098Z",
       "data": {
         "date": "2026-12-04",
@@ -2197,7 +2197,9 @@
           "tbill91": 6.1081
         }
       ],
-      "failCount": 0
+      "failCount": 1,
+      "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 503",
+      "lastGoodAt": "2026-12-05T17:10:55.098Z"
     },
     "fx": {
       "url": "https://api.frankfurter.app/latest?from=USD&to=INR",
@@ -2207,8 +2209,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-05T17:10:55.098Z",
-      "fetchedAt": "2026-12-05T17:10:55.098Z",
+      "lastTriedAt": "2026-12-06T00:05:50.588Z",
+      "fetchedAt": "2026-12-06T00:05:50.588Z",
       "data": {
         "date": "2026-12-04",
         "usdinr": 92.98
@@ -2223,8 +2225,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-05T17:10:55.098Z",
-      "fetchedAt": "2026-12-05T17:10:55.098Z",
+      "lastTriedAt": "2026-12-06T00:05:50.588Z",
+      "fetchedAt": "2026-12-06T00:05:50.588Z",
       "data": {
         "drafts": [
           {
@@ -2491,8 +2493,8 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-05T17:10:55.098Z",
-      "fetchedAt": "2026-12-05T17:10:55.098Z",
+      "lastTriedAt": "2026-12-06T00:05:50.588Z",
+      "fetchedAt": "2026-12-06T00:05:50.588Z",
       "data": {
         "items": [
           {
@@ -2802,12 +2804,6 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
-            "url": "https://www.thehindu.com/business/Economy/rbi-raises-fy27-gdp-growth-forecast-to-75-from-71-on-economic-resilience/article71776151.ece",
-            "at": "2026-12-04T06:58:31.000Z",
-            "src": "The Hindu Business"
-          },
-          {
             "title": "8th Pay Commission news: Will minimum pension rise from Rs 9,000 to Rs 45,000?",
             "url": "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-news-will-minimum-pension-rise-from-rs-9000-to-rs-45000/slideshow/136442686.cms",
             "at": "2026-12-04T06:00:20.000Z",
@@ -3114,8 +3110,15 @@
     }
   ],
   "health": {
-    "at": "2026-12-05T17:10:55.098Z",
-    "ok": 7,
-    "failing": []
+    "at": "2026-12-06T00:05:50.588Z",
+    "ok": 6,
+    "failing": [
+      {
+        "feed": "yields",
+        "since": "2026-12-05T17:10:55.098Z",
+        "runs": 1,
+        "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 503"
+      }
+    ]
   }
 }

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T10:52:41.183Z",
+  "updatedAt": "2026-12-06T17:04:57.638Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-06T10:52:41.183Z",
+      "fetchedAt": "2026-12-06T17:04:57.638Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-06T10:52:41.183Z",
+      "lastTriedAt": "2026-12-06T17:04:57.638Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-06T10:52:41.183Z",
+      "fetchedAt": "2026-12-06T17:04:57.638Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 150659
         }
       },
-      "lastTriedAt": "2026-12-06T10:52:41.183Z",
+      "lastTriedAt": "2026-12-06T17:04:57.638Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-06T10:52:41.183Z",
+      "fetchedAt": "2026-12-06T17:04:57.638Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-06T10:52:41.183Z",
+      "lastTriedAt": "2026-12-06T17:04:57.638Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,8 +2042,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-06T10:52:41.183Z",
-      "fetchedAt": "2026-12-06T10:52:41.183Z",
+      "lastTriedAt": "2026-12-06T17:04:57.638Z",
+      "fetchedAt": "2026-12-06T17:04:57.638Z",
       "data": {
         "date": "2026-12-04",
         "curve": [
@@ -2207,8 +2207,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-06T10:52:41.183Z",
-      "fetchedAt": "2026-12-06T10:52:41.183Z",
+      "lastTriedAt": "2026-12-06T17:04:57.638Z",
+      "fetchedAt": "2026-12-06T17:04:57.638Z",
       "data": {
         "date": "2026-12-04",
         "usdinr": 92.98
@@ -2223,8 +2223,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-06T10:52:41.183Z",
-      "fetchedAt": "2026-12-06T10:52:41.183Z",
+      "lastTriedAt": "2026-12-06T17:04:57.638Z",
+      "fetchedAt": "2026-12-06T17:04:57.638Z",
       "data": {
         "drafts": [
           {
@@ -2491,10 +2491,46 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-06T10:52:41.183Z",
-      "fetchedAt": "2026-12-06T10:52:41.183Z",
+      "lastTriedAt": "2026-12-06T17:04:57.638Z",
+      "fetchedAt": "2026-12-06T17:04:57.638Z",
       "data": {
         "items": [
+          {
+            "title": "₹12 lakh loan on fake gold? Karnataka banks uncover alleged appraiser-borrower nexus",
+            "url": "https://www.livemint.com/money/personal-finance/rising-gold-prices-fuel-fake-gold-loan-frauds-in-karnataka-bank-appraisers-under-scanner-11796574612995.html",
+            "at": "2026-12-06T16:42:41.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "RBI rate hike: Why home loan borrowers may face higher EMIs before FD investors benefit from higher interest rates",
+            "url": "https://www.livemint.com/money/personal-finance/rbi-rate-hike-why-home-loan-borrowers-may-face-higher-emis-before-fd-investors-benefit-from-higher-interest-rates-11796566451762.html",
+            "at": "2026-12-06T15:10:41.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know",
+            "url": "https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html",
+            "at": "2026-12-06T14:01:10.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "SEBI eases voting norms as private InvITs look to tap public markets",
+            "url": "https://www.thehindubusinessline.com/markets/sebi-eases-voting-norms-as-private-invits-look-to-tap-public-markets/article71783513.ece",
+            "at": "2026-12-06T13:31:23.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "NPS tax benefits explained: How much can you claim as deductions under the old and new income tax regimes in FY 2026-27?",
+            "url": "https://www.livemint.com/money/personal-finance/nps-tax-benefits-explained-how-much-can-you-claim-as-deductions-under-the-old-and-new-income-tax-regimes-in-fy-202627-11796560912673.html",
+            "at": "2026-12-06T13:00:01.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold price crash: No reason to worry about gold loans, says Sitharaman; borrowers should get time to reclaim jewellery",
+            "url": "https://www.livemint.com/money/personal-finance/gold-price-crash-no-reason-to-worry-about-gold-loan-market-says-nirmala-sitharaman-borrowers-should-get-time-to-recla-11796558283233.html",
+            "at": "2026-12-06T12:03:38.000Z",
+            "src": "Mint Money"
+          },
           {
             "title": "Repo rate hike: Where debt investors should put their money",
             "url": "https://www.livemint.com/money/personal-finance/repo-rate-hike-where-debt-investors-should-put-their-money-11796536677940.html",
@@ -2562,24 +2598,6 @@
             "src": "Mint Money"
           },
           {
-            "title": "Know Income tax DTAA rules as CBDT extends new tax residency checks to pending assessments for AY 2026–27, earlier years",
-            "url": "https://www.livemint.com/money/personal-finance/know-income-tax-dtaa-rules-as-cbdt-extends-new-tax-residency-checks-to-pending-assessments-for-ay-2026-27-earlier-years-11796460409903.html",
-            "at": "2026-12-05T09:39:31.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Gold and silver allocation: How much should investors hold in precious metals? Experts explain the ideal portfolio mix",
-            "url": "https://www.livemint.com/money/personal-finance/gold-and-silver-allocation-how-much-should-investors-hold-in-precious-metals-experts-explain-the-ideal-portfolio-mix-11796460615101.html",
-            "at": "2026-12-05T09:19:47.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "RBI 50 bps repo rate hike impact: ₹50 lakh home loan — Should you make one-time ₹1.76 lakh prepayment or increase EMI?",
-            "url": "https://www.livemint.com/money/personal-finance/rbi-50-bps-repo-rate-hike-impact-50-lakh-home-loan-should-you-make-one-time-1-76-lakh-prepayment-or-increase-emi-11796456119932.html",
-            "at": "2026-12-05T08:43:14.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Today’s Gold Rate: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
             "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-5-2026/article71780298.ece",
             "at": "2026-12-05T08:08:04.000Z",
@@ -2596,12 +2614,6 @@
             "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
             "at": "2026-12-05T07:27:19.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Gold price over ₹1.30 lakh: How RBI's interest rate hike impacts gold cost; check other factors affecting precious metal",
-            "url": "https://www.livemint.com/money/gold-price-1-30-lakh-india-how-rbi-interest-rate-decision-impact-gold-cost-precious-metal-other-factors-us-fed-inflation-11796450733536.html",
-            "at": "2026-12-05T06:45:43.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Loans to turn costlier as RBI raises repo rate to 6%",
@@ -2700,18 +2712,6 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Nifty Bank Index surges over 1% following RBI’s 50 bps repo rate hike",
-            "url": "https://www.thehindu.com/business/markets/nifty-bank-index-surges-over-1-following-rbis-50-bps-repo-rate-hike/article71776205.ece",
-            "at": "2026-12-04T14:38:19.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Illegal gold rush: seizures of smuggled gold jump after duty hike",
-            "url": "https://www.thehindu.com/business/illegal-gold-rush-seizures-of-smuggled-gold-jump-after-duty-hike/article71777072.ece",
-            "at": "2026-12-04T14:35:36.000Z",
-            "src": "The Hindu Business"
-          },
-          {
             "title": "Veritas Finance IPO to open on December 9, price band set at ₹333–351",
             "url": "https://www.thehindubusinessline.com/markets/veritas-finance-sets-333351-price-band-for-ipo-opening-december-9/article71777028.ece",
             "at": "2026-12-04T13:01:14.000Z",
@@ -2722,24 +2722,6 @@
             "url": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-4-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136453696.cms",
             "at": "2026-12-04T12:21:49.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776785.ece",
-            "at": "2026-12-04T11:24:26.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece",
-            "at": "2026-12-04T11:06:14.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
-            "url": "https://www.thehindubusinessline.com/companies/tata-sons-row-rbi-lays-out-virtues-of-listing-says-will-enforce-rules-as-per-laid-out-statutes/article71776432.ece",
-            "at": "2026-12-04T09:32:43.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "8th Pay Commission news: Will minimum pension rise from Rs 9,000 to Rs 45,000?",
@@ -3048,7 +3030,7 @@
     }
   ],
   "health": {
-    "at": "2026-12-06T10:52:41.183Z",
+    "at": "2026-12-06T17:04:57.638Z",
     "ok": 7,
     "failing": []
   }

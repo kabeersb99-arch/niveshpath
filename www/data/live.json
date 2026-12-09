@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T20:23:01.491Z",
+  "updatedAt": "2026-12-09T03:45:31.037Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-08T20:23:01.491Z",
+      "fetchedAt": "2026-12-09T03:45:31.037Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,20 +54,20 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-08T20:23:01.491Z",
+      "lastTriedAt": "2026-12-09T03:45:31.037Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-08T20:23:01.491Z",
+      "fetchedAt": "2026-12-09T03:45:31.037Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
       "url": "https://ibjarates.com/",
       "data": {
-        "date": "2026-12-09",
+        "date": "2026-12-08",
         "gold999": 128966,
         "gold995": 128450,
         "gold916": 118133,
@@ -78,21 +78,16 @@
         "am": {
           "gold999": 129053,
           "silver999": 157600
-        },
-        "prev": {
-          "date": "2026-12-07",
-          "gold999": 128945,
-          "silver999": 157533
         }
       },
-      "lastTriedAt": "2026-12-08T20:23:01.491Z",
+      "lastTriedAt": "2026-12-09T03:45:31.037Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-08T20:23:01.491Z",
+      "fetchedAt": "2026-12-09T03:45:31.037Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -128,8 +123,8 @@
             "option": "",
             "amc": "Angel One Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 11.9928,
-            "date": "2026-12-07"
+            "nav": 11.9675,
+            "date": "2026-12-08"
           },
           {
             "code": "113434",
@@ -358,8 +353,8 @@
             "option": "",
             "amc": "Zerodha CASE Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 20.155,
-            "date": "2026-12-07"
+            "nav": 20.1119,
+            "date": "2026-12-08"
           },
           {
             "code": "120546",
@@ -578,8 +573,8 @@
             "option": "Growth",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.7908,
-            "date": "2026-12-07"
+            "nav": 8.8278,
+            "date": "2026-12-08"
           },
           {
             "code": "154297",
@@ -588,8 +583,8 @@
             "option": "IDCW",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.7908,
-            "date": "2026-12-07"
+            "nav": 8.8278,
+            "date": "2026-12-08"
           },
           {
             "code": "154298",
@@ -598,8 +593,8 @@
             "option": "Growth",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.7677,
-            "date": "2026-12-07"
+            "nav": 8.8044,
+            "date": "2026-12-08"
           },
           {
             "code": "154296",
@@ -608,8 +603,8 @@
             "option": "IDCW",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.7676,
-            "date": "2026-12-07"
+            "nav": 8.8044,
+            "date": "2026-12-08"
           },
           {
             "code": "120685",
@@ -808,8 +803,8 @@
             "option": "Growth",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.736,
-            "date": "2026-12-07"
+            "nav": 8.7024,
+            "date": "2026-12-08"
           },
           {
             "code": "154726",
@@ -818,8 +813,8 @@
             "option": "IDCWREINVESTMENT",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.7361,
-            "date": "2026-12-07"
+            "nav": 8.7024,
+            "date": "2026-12-08"
           },
           {
             "code": "154724",
@@ -828,8 +823,8 @@
             "option": "Growth",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.7274,
-            "date": "2026-12-07"
+            "nav": 8.6937,
+            "date": "2026-12-08"
           },
           {
             "code": "154728",
@@ -838,8 +833,8 @@
             "option": "REINVESTMENT",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.7275,
-            "date": "2026-12-07"
+            "nav": 8.6937,
+            "date": "2026-12-08"
           },
           {
             "code": "152287",
@@ -1848,8 +1843,8 @@
             "option": "",
             "amc": "Angel One Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 6.0514,
-            "date": "2026-12-07"
+            "nav": 6.0313,
+            "date": "2026-12-08"
           },
           {
             "code": "150610",
@@ -2018,8 +2013,8 @@
             "option": "",
             "amc": "Zerodha CASE Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 15.8394,
-            "date": "2026-12-07"
+            "nav": 15.7874,
+            "date": "2026-12-08"
           }
         ],
         "newSchemes": [
@@ -2036,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-08T20:23:01.491Z",
+      "lastTriedAt": "2026-12-09T03:45:31.037Z",
       "failCount": 0
     },
     "yields": {
@@ -2047,8 +2042,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-08T20:23:01.491Z",
-      "fetchedAt": "2026-12-08T20:23:01.491Z",
+      "lastTriedAt": "2026-12-09T03:45:31.037Z",
+      "fetchedAt": "2026-12-09T03:45:31.037Z",
       "data": {
         "date": "2026-12-08",
         "curve": [
@@ -2229,8 +2224,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-08T20:23:01.491Z",
-      "fetchedAt": "2026-12-08T20:23:01.491Z",
+      "lastTriedAt": "2026-12-09T03:45:31.037Z",
+      "fetchedAt": "2026-12-09T03:45:31.037Z",
       "data": {
         "date": "2026-12-08",
         "usdinr": 92.54
@@ -2245,8 +2240,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-08T20:23:01.491Z",
-      "fetchedAt": "2026-12-08T20:23:01.491Z",
+      "lastTriedAt": "2026-12-09T03:45:31.037Z",
+      "fetchedAt": "2026-12-09T03:45:31.037Z",
       "data": {
         "drafts": [
           {
@@ -2513,10 +2508,52 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-08T20:23:01.491Z",
-      "fetchedAt": "2026-12-08T20:23:01.491Z",
+      "lastTriedAt": "2026-12-09T03:45:31.037Z",
+      "fetchedAt": "2026-12-09T03:45:31.037Z",
       "data": {
         "items": [
+          {
+            "title": "Money Market Operations as on December 08, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64152",
+            "at": "2026-12-09T09:00:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Loan shopping may get easier in 2027 as RBI proposes detailed interest rate disclosures by banks: 4 key points to know",
+            "url": "https://www.livemint.com/money/personal-finance/loan-shopping-may-get-easier-in-2027-as-rbi-proposes-detailed-interest-rate-disclosures-by-banks-4-key-points-to-know-11796781816785.html",
+            "at": "2026-12-09T03:37:05.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "InCred Holdings IPO opens today: Here’s all you need to know",
+            "url": "https://www.thehindubusinessline.com/markets/incred-holdings-ipo-opens-today-heres-all-you-need-to-know/article71794052.ece",
+            "at": "2026-12-09T03:27:39.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Sensex today | Stock Market Live Updates: Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-9-december-2026/article71791091.ece",
+            "at": "2026-12-09T03:25:59.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Gift Nifty points to a steady start for Indian stocks despite weak Asian markets",
+            "url": "https://www.thehindubusinessline.com/markets/gift-nifty-points-to-a-steady-start-for-indian-stocks-despite-weak-asian-markets/article71794031.ece",
+            "at": "2026-12-09T02:54:46.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission: Why pensioners want 2025 pension validation rules repealed and what the Centre says",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-pensioners-want-the-2025-validation-act-repealed-and-what-the-centre-has-clarified-so-far-11796781747855.html",
+            "at": "2026-12-09T02:16:47.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO",
+            "url": "https://www.thehindubusinessline.com/markets/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo/article71792670.ece",
+            "at": "2026-12-09T01:35:04.000Z",
+            "src": "BusinessLine Markets"
+          },
           {
             "title": "Gold vs silver investment: Is silver a better buy now as the gold-silver ratio climbs to 87? What should investors do?",
             "url": "https://www.livemint.com/money/personal-finance/gold-vs-silver-investment-is-silver-a-better-buy-now-as-the-gold-silver-ratio-climbs-to-87-what-should-investors-do-11796748896658.html",
@@ -2534,6 +2571,12 @@
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
             "at": "2026-12-08T16:30:00.000Z",
             "src": "RBI"
+          },
+          {
+            "title": "SEBI, Meta launch WhatsApp scam alerts to flag suspicious investment messages",
+            "url": "https://www.thehindubusinessline.com/markets/sebi-meta-launch-whatsapp-scam-alerts-to-flag-suspicious-investment-messages/article71790747.ece",
+            "at": "2026-12-08T16:26:56.000Z",
+            "src": "BusinessLine Markets"
           },
           {
             "title": "8th Pay Commission: Will higher salaries increase NPS contributions & CGHS deductions for central government employees?",
@@ -2644,12 +2687,6 @@
             "src": "Mint Money"
           },
           {
-            "title": "SEBI, Meta launch WhatsApp scam alerts to flag suspicious investment messages",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-meta-launch-whatsapp-scam-alerts-to-flag-suspicious-investment-messages/article71790747.ece",
-            "at": "2026-12-08T09:44:12.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "China adds 19.9 tonnes of gold in November, keeps 25-month buying streak: What central bank purchases mean for investors",
             "url": "https://www.livemint.com/money/personal-finance/china-adds-19-9-tonnes-of-gold-in-november-keeps-25-month-buying-streak-what-central-bank-purchases-mean-for-investors-11796717910693.html",
             "at": "2026-12-08T09:10:50.000Z",
@@ -2704,22 +2741,10 @@
             "src": "ET Wealth"
           },
           {
-            "title": "SEBI partners with WhatsApp on scam alerts",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-partners-with-whatsapp-on-scam-alerts/article71790263.ece",
-            "at": "2026-12-08T06:43:55.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "Gold rate today in Bengaluru: Check 24K, 22K and 18K gold prices on 8 December",
             "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-in-bengaluru-check-24k-22k-and-18k-gold-prices-on-8-december-11796708645545.html",
             "at": "2026-12-08T06:08:30.000Z",
             "src": "Mint Money"
-          },
-          {
-            "title": "Gold subdued as markets await US Fed decision",
-            "url": "https://www.thehindubusinessline.com/markets/gold/gold-subdued-as-markets-await-us-fed-decision/article71790178.ece",
-            "at": "2026-12-08T06:02:41.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "Sensex, Nifty rise for third straight day on firm Asian market cues, lower crude oil prices",
@@ -2740,22 +2765,10 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "Gold, silver prices today, 8 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-8-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796692646059.html",
-            "at": "2026-12-08T03:52:11.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "FD, Bond Ladder or Debt Fund: Which is safest for your savings?",
             "url": "https://economictimes.indiatimes.com/wealth/earn/fd-bond-ladder-or-debt-fund-which-is-safest-for-your-savings/slideshow/136546969.cms",
             "at": "2026-12-08T03:37:54.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "How much could your salary increase under 8th Pay Commission? Check revised basic pay using 6th, 7th CPC fitment factors",
-            "url": "https://www.livemint.com/money/personal-finance/how-much-could-your-salary-increase-under-8th-pay-commission-check-revised-basic-pay-using-6th-7th-cpc-fitment-factors-11796695418312.html",
-            "at": "2026-12-08T03:04:32.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
@@ -2767,12 +2780,6 @@
             "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144",
             "at": "2026-12-07T17:40:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
-            "at": "2026-12-07T17:35:00.000Z",
             "src": "RBI"
           },
           {
@@ -3110,7 +3117,7 @@
     }
   ],
   "health": {
-    "at": "2026-12-08T20:23:01.491Z",
+    "at": "2026-12-09T03:45:31.037Z",
     "ok": 7,
     "failing": []
   }

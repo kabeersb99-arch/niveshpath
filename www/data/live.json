@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T09:35:21.814Z",
+  "updatedAt": "2026-12-12T17:19:59.173Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-12T09:35:21.814Z",
+      "fetchedAt": "2026-12-12T17:19:59.173Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-12T09:35:21.814Z",
+      "lastTriedAt": "2026-12-12T17:19:59.173Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-12T09:35:21.814Z",
+      "fetchedAt": "2026-12-12T17:19:59.173Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 148788
         }
       },
-      "lastTriedAt": "2026-12-12T09:35:21.814Z",
+      "lastTriedAt": "2026-12-12T17:19:59.173Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-12T09:35:21.814Z",
+      "fetchedAt": "2026-12-12T17:19:59.173Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -123,8 +123,8 @@
             "option": "",
             "amc": "Angel One Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 11.9598,
-            "date": "2026-12-10"
+            "nav": 11.8263,
+            "date": "2026-12-11"
           },
           {
             "code": "113434",
@@ -1023,8 +1023,8 @@
             "option": "Growth",
             "amc": "Abakkus Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 106.0217,
-            "date": "2026-12-12"
+            "nav": 106.0414,
+            "date": "2026-12-13"
           },
           {
             "code": "119568",
@@ -1033,8 +1033,8 @@
             "option": "GROWTH",
             "amc": "Aditya Birla Sun Life Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 466.1384,
-            "date": "2026-12-11"
+            "nav": 466.3233,
+            "date": "2026-12-13"
           },
           {
             "code": "154589",
@@ -1053,8 +1053,8 @@
             "option": "Growth Option",
             "amc": "Axis Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3210.0459,
-            "date": "2026-12-11"
+            "nav": 3211.2952,
+            "date": "2026-12-13"
           },
           {
             "code": "151833",
@@ -1103,8 +1103,8 @@
             "option": "GROWTH OPTION",
             "amc": "Canara Robeco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3456.5913,
-            "date": "2026-12-11"
+            "nav": 3457.9023,
+            "date": "2026-12-13"
           },
           {
             "code": "154011",
@@ -1123,8 +1123,8 @@
             "option": "Growth",
             "amc": "Carnelian Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1008.1663,
-            "date": "2026-12-12"
+            "nav": 1008.3174,
+            "date": "2026-12-13"
           },
           {
             "code": "119125",
@@ -1133,8 +1133,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4125.8601,
-            "date": "2026-12-11"
+            "nav": 4127.4781,
+            "date": "2026-12-13"
           },
           {
             "code": "140196",
@@ -1143,8 +1143,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3730.229,
-            "date": "2026-12-12"
+            "nav": 3730.9637,
+            "date": "2026-12-13"
           },
           {
             "code": "118577",
@@ -1153,8 +1153,8 @@
             "option": "Super Institutional Growth",
             "amc": "Franklin Templeton Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4338.3092,
-            "date": "2026-12-11"
+            "nav": 4339.9958,
+            "date": "2026-12-13"
           },
           {
             "code": "119135",
@@ -1163,8 +1163,8 @@
             "option": "Growth",
             "amc": "Groww Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2797.1701,
-            "date": "2026-12-11"
+            "nav": 2798.2454,
+            "date": "2026-12-13"
           },
           {
             "code": "119091",
@@ -1173,8 +1173,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 5663.3201,
-            "date": "2026-12-12"
+            "nav": 5664.404,
+            "date": "2026-12-13"
           },
           {
             "code": "120197",
@@ -1183,8 +1183,8 @@
             "option": "Growth",
             "amc": "ICICI Prudential Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 426.7049,
-            "date": "2026-12-11"
+            "nav": 426.8691,
+            "date": "2026-12-13"
           },
           {
             "code": "120537",
@@ -1193,8 +1193,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3958.7797,
-            "date": "2026-12-11"
+            "nav": 3960.351,
+            "date": "2026-12-13"
           },
           {
             "code": "139390",
@@ -1204,7 +1204,7 @@
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
             "nav": 1000,
-            "date": "2026-12-11"
+            "date": "2026-12-13"
           },
           {
             "code": "139389",
@@ -1213,8 +1213,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1876.3794,
-            "date": "2026-12-11"
+            "nav": 1877.1242,
+            "date": "2026-12-13"
           },
           {
             "code": "139388",
@@ -1224,7 +1224,7 @@
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
             "nav": 1000,
-            "date": "2026-12-11"
+            "date": "2026-12-13"
           },
           {
             "code": "139387",
@@ -1233,8 +1233,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1875.9575,
-            "date": "2026-12-11"
+            "nav": 1876.7022,
+            "date": "2026-12-13"
           },
           {
             "code": "147157",
@@ -1253,8 +1253,8 @@
             "option": "Growth Option",
             "amc": "Jio BlackRock Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1094.1462,
-            "date": "2026-12-11"
+            "nav": 1094.5674,
+            "date": "2026-12-13"
           },
           {
             "code": "120406",
@@ -1293,8 +1293,8 @@
             "option": "Growth",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 5827.8452,
-            "date": "2026-12-12"
+            "nav": 5828.99,
+            "date": "2026-12-13"
           },
           {
             "code": "120249",
@@ -1323,8 +1323,8 @@
             "option": "Growth",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3044.3556,
-            "date": "2026-12-11"
+            "nav": 3045.5665,
+            "date": "2026-12-13"
           },
           {
             "code": "118701",
@@ -1353,8 +1353,8 @@
             "option": "Direct Growth",
             "amc": "PGIM India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 376.4663,
-            "date": "2026-12-11"
+            "nav": 376.6109,
+            "date": "2026-12-13"
           },
           {
             "code": "120837",
@@ -1363,8 +1363,8 @@
             "option": "Growth Option",
             "amc": "quant Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 46.1422,
-            "date": "2026-12-11"
+            "nav": 46.1598,
+            "date": "2026-12-13"
           },
           {
             "code": "148512",
@@ -1393,8 +1393,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4508.2143,
-            "date": "2026-12-11"
+            "nav": 4509.9244,
+            "date": "2026-12-13"
           },
           {
             "code": "153035",
@@ -1413,8 +1413,8 @@
             "option": "GROWTH",
             "amc": "Sundaram Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2550.0843,
-            "date": "2026-12-11"
+            "nav": 2551.0961,
+            "date": "2026-12-13"
           },
           {
             "code": "119861",
@@ -1433,8 +1433,8 @@
             "option": "Growth",
             "amc": "The Wealth Company Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1077.005,
-            "date": "2026-12-11"
+            "nav": 1077.4262,
+            "date": "2026-12-13"
           },
           {
             "code": "148841",
@@ -1453,8 +1453,8 @@
             "option": "GROWTH",
             "amc": "Unifi Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1089.4931,
-            "date": "2026-12-11"
+            "nav": 1089.8117,
+            "date": "2026-12-13"
           },
           {
             "code": "119303",
@@ -1463,8 +1463,8 @@
             "option": "Growth Option",
             "amc": "Union Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2782.7647,
-            "date": "2026-12-12"
+            "nav": 2783.3135,
+            "date": "2026-12-13"
           },
           {
             "code": "120304",
@@ -1843,8 +1843,8 @@
             "option": "",
             "amc": "Angel One Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 6.0024,
-            "date": "2026-12-10"
+            "nav": 5.8635,
+            "date": "2026-12-11"
           },
           {
             "code": "150610",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-12T09:35:21.814Z",
+      "lastTriedAt": "2026-12-12T17:19:59.173Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-12T09:35:21.814Z",
+      "lastTriedAt": "2026-12-12T17:19:59.173Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 3,
+      "failCount": 4,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-12T09:35:21.814Z",
-      "fetchedAt": "2026-12-12T09:35:21.814Z",
+      "lastTriedAt": "2026-12-12T17:19:59.173Z",
+      "fetchedAt": "2026-12-12T17:19:59.173Z",
       "data": {
         "date": "2026-12-11",
         "usdinr": 92.42
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-12T09:35:21.814Z",
-      "fetchedAt": "2026-12-12T09:35:21.814Z",
+      "lastTriedAt": "2026-12-12T17:19:59.173Z",
+      "fetchedAt": "2026-12-12T17:19:59.173Z",
       "data": {
         "drafts": [
           {
@@ -2520,10 +2520,70 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-12T09:35:21.814Z",
-      "fetchedAt": "2026-12-12T09:35:21.814Z",
+      "lastTriedAt": "2026-12-12T17:19:59.173Z",
+      "fetchedAt": "2026-12-12T17:19:59.173Z",
       "data": {
         "items": [
+          {
+            "title": "Nifty 50, gold, silver or crypto: Which asset delivered the best returns for SIP investors in 2026?",
+            "url": "https://www.livemint.com/money/personal-finance/nifty-50-gold-silver-or-crypto-which-asset-delivered-the-best-returns-for-sip-investors-in-2026-11797092958305.html",
+            "at": "2026-12-12T16:49:16.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold delivers worst return in 10 years, down 16% in 11 months of 2026, says World Gold Council",
+            "url": "https://www.thehindubusinessline.com/markets/gold/gold-delivers-worst-return-in-10-years-down-16-in-11-months-of-2026-says-world-gold-council/article71799605.ece",
+            "at": "2026-12-12T15:52:50.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Multiple UANs can put your EPF pension at risk: How PF record discrepancies can affect claims",
+            "url": "https://www.livemint.com/money/personal-finance/multiple-uans-can-put-your-epf-pension-at-risk-how-pf-record-discrepancies-can-affect-claims-11797085225347.html",
+            "at": "2026-12-12T15:51:58.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold gets lighter on wallet, heavier on brides",
+            "url": "https://www.thehindubusinessline.com/markets/gold/gold-gets-lighter-on-wallet-heavier-on-brides/article71808071.ece",
+            "at": "2026-12-12T15:27:50.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Atal Pension Yojana: How much must you invest monthly to get ₹5,000 per month pension after 60?",
+            "url": "https://www.livemint.com/money/personal-finance/atal-pension-yojana-how-much-must-you-invest-monthly-to-get-rs-5-000-per-month-pension-after-60-11797085604804.html",
+            "at": "2026-12-12T15:13:46.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Bajaj Finance hikes FD interest rates by up to 35 bps; senior citizens can earn up to 8.60%",
+            "url": "https://www.livemint.com/money/personal-finance/bajaj-finance-hikes-fd-interest-rates-by-up-to-35-bps-senior-citizens-can-earn-up-to-860-11797077488913.html",
+            "at": "2026-12-12T13:05:16.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Good news for IBA member-bank pensioners: Supreme Court orders pension revision on RBI formula — what did it say?",
+            "url": "https://www.livemint.com/money/good-news-for-iba-member-bank-pensioners-supreme-court-orders-pension-revision-on-rbi-formula-what-did-it-say-11797073659449.html",
+            "at": "2026-12-12T12:12:26.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Marriott among investors in OYO parent PRISM's ₹3,350-crore IPO: Sources",
+            "url": "https://www.thehindubusinessline.com/markets/marriott-among-investors-in-oyo-parent-prisms-3350-crore-ipo-sources/article71807477.ece",
+            "at": "2026-12-12T11:02:10.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Gold loan book triples in 3 years, but falling gold prices are threatening borrowing capacity: What lies ahead in 2027?",
+            "url": "https://www.livemint.com/money/personal-finance/gold-loan-book-triples-in-3-years-but-falling-gold-prices-are-threatening-borrowing-capacity-what-lies-ahead-in-2027-11797068173591.html",
+            "at": "2026-12-12T10:31:46.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27",
+            "url": "https://www.thehindubusinessline.com/economy/hawkish-us-fed-clouds-global-outlook-sbi-sees-rupee-at-90-92-rbi-pause-in-fy27/article71807377.ece",
+            "at": "2026-12-12T10:08:42.000Z",
+            "src": "BusinessLine Markets"
+          },
           {
             "title": "Gold loan approvals to become more difficult? Drop in gold prices, increases in defaults will weigh on lenders",
             "url": "https://www.livemint.com/money/gold-loan-approvals-to-become-more-difficult-drop-in-gold-prices-increases-in-defaults-will-weigh-on-lenders-11797065115578.html",
@@ -2645,12 +2705,6 @@
             "src": "RBI"
           },
           {
-            "title": "Retired Air Force Sergeant to get higher pension after AFT resolves 48-year-old rank discrepancy",
-            "url": "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html",
-            "at": "2026-12-11T17:38:11.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "SEBI probes SpiceJet as airline fights for survival",
             "url": "https://www.thehindu.com/business/sebi-probes-spicejet-as-airline-fights-for-survival/article71805557.ece",
             "at": "2026-12-11T17:38:08.000Z",
@@ -2693,12 +2747,6 @@
             "src": "RBI"
           },
           {
-            "title": "FD auto-renewal: Will your next fixed deposit earn more or remain at the old rate after RBI repo rate hike?",
-            "url": "https://www.livemint.com/money/personal-finance/fd-auto-renewal-will-your-next-fixed-deposit-earn-more-or-remain-at-the-old-rate-after-rbi-repo-rate-hike-11797004496308.html",
-            "at": "2026-12-11T16:43:29.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Large-caps lead recovery as falling crude lifts sentiment; Nifty, Sensex end near day’s high",
             "url": "https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece",
             "at": "2026-12-11T16:34:13.000Z",
@@ -2717,28 +2765,10 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Debt mutual funds in 2027: What higher interest rates and bond yields mean for investors and where they can invest now",
-            "url": "https://www.livemint.com/money/personal-finance/debt-mutual-funds-in-2027-what-higher-interest-rates-and-bond-yields-mean-for-investors-and-where-they-can-invest-now-11797002270234.html",
-            "at": "2026-12-11T15:54:17.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "PPF, Sukanya accounts: What income data of investors will CBDT share with DEA and why is govt reviewing it?",
-            "url": "https://www.livemint.com/money/personal-finance/ppf-sukanya-accounts-what-income-data-of-investors-will-cbdt-share-with-dea-and-why-is-govt-reviewing-it-11797000880447.html",
-            "at": "2026-12-11T15:49:25.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Ananya Birla’s Svatantra Microfinance set to raise ₹2,115 crore via IPO",
             "url": "https://www.thehindubusinessline.com/markets/ananya-birlas-svatantra-microfinance-set-to-raise-2115-crore-via-ipo/article71804447.ece",
             "at": "2026-12-11T15:41:02.000Z",
             "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Post Office MIS: Can you earn ₹10,000 every month? Check the maximum monthly income on a ₹15 lakh investment",
-            "url": "https://www.livemint.com/money/personal-finance/post-office-mis-can-you-earn-10-000-every-month-check-the-maximum-monthly-income-on-a-15-lakh-investment-11796996761266.html",
-            "at": "2026-12-11T14:01:29.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "NV Group to invest ₹400 crore in UP ethanol distillery, eyes FY28 IPO",
@@ -2751,12 +2781,6 @@
             "url": "https://www.thehindu.com/business/markets/sensex-jumps-765-points-nifty-reclaims-25900-on-lower-crude-oil-prices-auto-bank-stocks-rally/article71804104.ece",
             "at": "2026-12-11T12:53:37.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Gold price outlook 2027: Will rates rise or fall? World Gold Council sees 20% upside but warns of another 15% correction",
-            "url": "https://www.livemint.com/money/personal-finance/gold-price-outlook-2027-will-rates-rise-or-fall-world-gold-council-sees-20-upside-but-warns-of-another-15-correction-11796992267565.html",
-            "at": "2026-12-11T12:48:14.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Rupee rises by 28 paise to 92.45 against US dollar on softer crude oil prices",
@@ -2795,52 +2819,10 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Today’s Gold Rate in India December 11: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
-            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-11-2026/article71803265.ece",
-            "at": "2026-12-11T08:58:22.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Sachin Bansal-led Navi files draft papers with SEBI to raise ₹3,000 crore via IPO",
-            "url": "https://www.thehindubusinessline.com/markets/sachin-bansal-led-navi-files-draft-papers-with-sebi-to-raise-3000-crore-via-ipo/article71803011.ece",
-            "at": "2026-12-11T08:36:08.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "Gold rate today, December 11, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Malabar Gold & Diamonds and Kalyan Jewellers",
             "url": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-11-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136648424.cms",
             "at": "2026-12-11T08:22:43.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "Sensex jumps 573 points, Nifty rises to 25,870 as markets reverse early fall",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-jumps-573-points-nifty-rises-to-25870-as-markets-reverse-early-fall/article71803209.ece",
-            "at": "2026-12-11T07:51:41.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "SEBI probes SpiceJet over possible disclosure violations",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-probing-spicejet-over-possible-disclosure-violations-sources-say/article71803074.ece",
-            "at": "2026-12-11T07:17:34.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Nifty may see a gap down opening of over 200 points",
-            "url": "https://www.thehindubusinessline.com/markets/nifty-may-see-a-gap-down-opening-of-over-200-points/article71802541.ece",
-            "at": "2026-12-11T06:51:28.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Sensex, Nifty turn flat after falling in early trade",
-            "url": "https://www.thehindu.com/business/markets/sensex-nifty-turn-flat-after-falling-in-early-trade/article71802773.ece",
-            "at": "2026-12-11T05:11:35.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Rupee rises 8 paise to 92.65 against US dollar in early trade",
-            "url": "https://www.thehindu.com/business/markets/rupee-rises-8-paise-to-9265-against-us-dollar-in-early-trade/article71802755.ece",
-            "at": "2026-12-11T05:03:48.000Z",
-            "src": "The Hindu Business"
           },
           {
             "title": "74% of holiday-home owners earn less than what a FD pays: Is your rental worth it?",
@@ -3263,13 +3245,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-12T09:35:21.814Z",
+    "at": "2026-12-12T17:19:59.173Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 3,
+        "runs": 4,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

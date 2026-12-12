@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T18:41:01.056Z",
+  "updatedAt": "2026-12-12T01:29:18.369Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-11T18:41:01.056Z",
+      "fetchedAt": "2026-12-12T01:29:18.369Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,20 +54,20 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-11T18:41:01.056Z",
+      "lastTriedAt": "2026-12-12T01:29:18.369Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-11T18:41:01.056Z",
+      "fetchedAt": "2026-12-12T01:29:18.369Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
       "url": "https://ibjarates.com/",
       "data": {
-        "date": "2026-12-12",
+        "date": "2026-12-11",
         "gold999": 127241,
         "gold995": 126732,
         "gold916": 116553,
@@ -78,27 +78,22 @@
         "am": {
           "gold999": 125145,
           "silver999": 148788
-        },
-        "prev": {
-          "date": "2026-12-10",
-          "gold999": 129157,
-          "silver999": 157405
         }
       },
-      "lastTriedAt": "2026-12-11T18:41:01.056Z",
+      "lastTriedAt": "2026-12-12T01:29:18.369Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-11T18:41:01.056Z",
+      "fetchedAt": "2026-12-12T01:29:18.369Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
       "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
       "data": {
-        "asOf": "2026-12-12",
+        "asOf": "2026-12-13",
         "count": 192,
         "funds": [
           {
@@ -1018,8 +1013,8 @@
             "option": "GROWTH Option",
             "amc": "360 ONE Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2205.5938,
-            "date": "2026-12-11"
+            "nav": 2206.4092,
+            "date": "2026-12-13"
           },
           {
             "code": "154051",
@@ -1048,8 +1043,8 @@
             "option": "Growth",
             "amc": "ASK MUTUAL FUND",
             "cat": "Liquid fund",
-            "nav": 1018.0399,
-            "date": "2026-12-11"
+            "nav": 1018.4369,
+            "date": "2026-12-13"
           },
           {
             "code": "120389",
@@ -1088,8 +1083,8 @@
             "option": "Growth",
             "amc": "Bank of India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3323.0376,
-            "date": "2026-12-12"
+            "nav": 3323.6945,
+            "date": "2026-12-13"
           },
           {
             "code": "119415",
@@ -1098,8 +1093,8 @@
             "option": "Growth Option",
             "amc": "Baroda BNP Paribas Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3323.7301,
-            "date": "2026-12-11"
+            "nav": 3325.0218,
+            "date": "2026-12-13"
           },
           {
             "code": "118305",
@@ -1248,8 +1243,8 @@
             "option": "Growth Option",
             "amc": "ITI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1494.9425,
-            "date": "2026-12-11"
+            "nav": 1495.4803,
+            "date": "2026-12-13"
           },
           {
             "code": "153651",
@@ -1318,8 +1313,8 @@
             "option": "Growth",
             "amc": "Mahindra Manulife Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1879.6306,
-            "date": "2026-12-12"
+            "nav": 1879.9941,
+            "date": "2026-12-13"
           },
           {
             "code": "118859",
@@ -1348,8 +1343,8 @@
             "option": "Growth",
             "amc": "PPFAS Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1594.5072,
-            "date": "2026-12-11"
+            "nav": 1594.8123,
+            "date": "2026-12-12"
           },
           {
             "code": "138299",
@@ -1388,8 +1383,8 @@
             "option": "Growth Option",
             "amc": "Quantum Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 38.2621,
-            "date": "2026-12-11"
+            "nav": 38.2693,
+            "date": "2026-12-12"
           },
           {
             "code": "119800",
@@ -1488,8 +1483,8 @@
             "option": "Growth Option",
             "amc": "WhiteOak Capital Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1543.3556,
-            "date": "2026-12-11"
+            "nav": 1543.9587,
+            "date": "2026-12-13"
           },
           {
             "code": "151165",
@@ -2036,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-11T18:41:01.056Z",
+      "lastTriedAt": "2026-12-12T01:29:18.369Z",
       "failCount": 0
     },
     "yields": {
@@ -2047,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-11T18:41:01.056Z",
+      "lastTriedAt": "2026-12-12T01:29:18.369Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2229,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 1,
+      "failCount": 2,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2241,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-11T18:41:01.056Z",
-      "fetchedAt": "2026-12-11T18:41:01.056Z",
+      "lastTriedAt": "2026-12-12T01:29:18.369Z",
+      "fetchedAt": "2026-12-12T01:29:18.369Z",
       "data": {
         "date": "2026-12-11",
         "usdinr": 92.42
@@ -2257,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-11T18:41:01.056Z",
-      "fetchedAt": "2026-12-11T18:41:01.056Z",
+      "lastTriedAt": "2026-12-12T01:29:18.369Z",
+      "fetchedAt": "2026-12-12T01:29:18.369Z",
       "data": {
         "drafts": [
           {
@@ -2525,10 +2520,22 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-11T18:41:01.056Z",
-      "fetchedAt": "2026-12-11T18:41:01.056Z",
+      "lastTriedAt": "2026-12-12T01:29:18.369Z",
+      "fetchedAt": "2026-12-12T01:29:18.369Z",
       "data": {
         "items": [
+          {
+            "title": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-12-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797036409313.html",
+            "at": "2026-12-12T01:19:35.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "In Bihar, everyone feels the pinch of inflation",
+            "url": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece",
+            "at": "2026-12-11T17:42:30.000Z",
+            "src": "The Hindu Business"
+          },
           {
             "title": "Retired Air Force Sergeant to get higher pension after AFT resolves 48-year-old rank discrepancy",
             "url": "https://www.livemint.com/money/retired-air-force-sergeant-to-get-higher-pension-after-aft-resolves-48-year-old-rank-discrepancy-11797008783798.html",
@@ -2590,12 +2597,6 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Government Stock - Full Auction Results",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179",
-            "at": "2026-12-11T14:20:00.000Z",
-            "src": "RBI"
-          },
-          {
             "title": "Post Office MIS: Can you earn ₹10,000 every month? Check the maximum monthly income on a ₹15 lakh investment",
             "url": "https://www.livemint.com/money/personal-finance/post-office-mis-can-you-earn-10-000-every-month-check-the-maximum-monthly-income-on-a-15-lakh-investment-11796996761266.html",
             "at": "2026-12-11T14:01:29.000Z",
@@ -2606,12 +2607,6 @@
             "url": "https://www.thehindu.com/business/Industry/nv-group-to-invest-400-crore-in-up-ethanol-distillery-eyes-fy28-ipo/article71804183.ece",
             "at": "2026-12-11T13:35:51.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Government Stock - Auction Results: Cut-off",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
-            "at": "2026-12-11T13:25:00.000Z",
-            "src": "RBI"
           },
           {
             "title": "Sensex jumps 765 points, Nifty reclaims 25,900 on lower crude oil prices; auto, bank stocks rally",
@@ -2656,12 +2651,6 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal. Niphad, Dist. Nashik – Exten",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
-            "at": "2026-12-11T11:00:00.000Z",
-            "src": "RBI"
-          },
-          {
             "title": "High FD interest rate: Top NBFC offers 8.40% returns to senior citizens | Check calculator",
             "url": "https://www.livemint.com/money/personal-finance/high-fd-interest-rate-top-nbfc-offers-8-40-returns-to-senior-citizens-check-calculator-11796985120389.html",
             "at": "2026-12-11T10:41:36.000Z",
@@ -2680,12 +2669,6 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Result of Underwriting Auction conducted on December 11, 2026",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
-            "at": "2026-12-11T09:45:00.000Z",
-            "src": "RBI"
-          },
-          {
             "title": "DA hike: Calcutta HC seeks report from West Bengal govt on payment of dearness allowance arrears to teachers",
             "url": "https://www.livemint.com/money/da-hike-calcutta-hc-seeks-report-from-west-bengal-govt-on-payment-of-dearness-allowance-arrears-to-teachers-11796980798576.html",
             "at": "2026-12-11T09:38:14.000Z",
@@ -2702,12 +2685,6 @@
             "url": "https://www.livemint.com/money/new-nfo-alert-dsp-mutual-fund-launches-dsp-contra-fund-check-offer-period-minimum-investment-benchmark-other-details-11796976309840.html",
             "at": "2026-12-11T09:18:45.000Z",
             "src": "Mint Money"
-          },
-          {
-            "title": "Money Market Operations as on December 10, 2026",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
-            "at": "2026-12-11T09:00:00.000Z",
-            "src": "RBI"
           },
           {
             "title": "Today’s Gold Rate in India December 11: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
@@ -2788,46 +2765,10 @@
             "src": "Mint Money"
           },
           {
-            "title": "Gold, silver prices today, 11 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
-            "url": "https://www.livemint.com/money/gold-silver-prices-today-11-december-check-retail-rates-of-24k-22k-18k-gold-999-fine-silver-chennai-mumbai-delhi-11796957668337.html",
-            "at": "2026-12-11T03:33:45.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "In Assam, alleged mafia payments, hiked land revenue rates hurt families already facing high inflation",
             "url": "https://www.thehindu.com/news/national/assam/in-assam-alleged-mafia-payments-hiked-land-revenue-rates-hurt-families-already-facing-high-inflation/article71800437.ece",
             "at": "2026-12-11T01:46:16.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
-            "at": "2026-12-10T18:25:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Final Directions on Concentration Norms of RCBs",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
-            "at": "2026-12-10T18:00:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Developments in India’s Balance of Payments for the Month of October 2026",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
-            "at": "2026-12-10T17:30:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
-            "at": "2026-12-10T17:15:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
-            "at": "2026-12-10T15:40:00.000Z",
-            "src": "RBI"
           },
           {
             "title": "Gold and silver rate today (December 10, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq",
@@ -2882,6 +2823,66 @@
             "url": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-4-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136453696.cms",
             "at": "2026-12-04T12:21:49.000Z",
             "src": "ET Wealth"
+          },
+          {
+            "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on November 25, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
+            "at": "2026-11-23T18:10:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Auction of Government of India Dated Securities",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
+            "at": "2026-11-23T17:45:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Reserve Bank (Securitisation Transactions) Amendment Directions, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+            "at": "2026-11-23T17:00:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "State Government Securities - Full Auction Result",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027",
+            "at": "2026-11-23T16:50:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "RBI issues Draft Amendment Directions for ‘Preventive Safeguards for Electronic Banking Transactions (EBTs)’",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
+            "at": "2026-11-23T16:35:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "RBI releases 2026 list of Domestic Systemically Important Banks (D-SIBs)",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
+            "at": "2026-11-23T16:30:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Result of Yield/Price Based Auction of State Government Securities",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
+            "at": "2026-11-23T15:05:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Money Market Operations as on November 22, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
+            "at": "2026-11-23T11:45:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Money Market Operations as on November 21, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64022",
+            "at": "2026-11-23T11:40:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Result of the 2-day Variable Rate Repo (VRR) auction held on November 23, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
+            "at": "2026-11-23T11:35:00.000Z",
+            "src": "RBI"
           }
         ],
         "failed": []
@@ -3244,13 +3245,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-11T18:41:01.056Z",
+    "at": "2026-12-12T01:29:18.369Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 1,
+        "runs": 2,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

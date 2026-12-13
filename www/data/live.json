@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T16:39:55.353Z",
+  "updatedAt": "2026-12-13T23:45:34.034Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-13T16:39:55.353Z",
+      "fetchedAt": "2026-12-13T23:45:34.034Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-13T16:39:55.353Z",
+      "lastTriedAt": "2026-12-13T23:45:34.034Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-13T16:39:55.353Z",
+      "fetchedAt": "2026-12-13T23:45:34.034Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 148788
         }
       },
-      "lastTriedAt": "2026-12-13T16:39:55.353Z",
+      "lastTriedAt": "2026-12-13T23:45:34.034Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-13T16:39:55.353Z",
+      "fetchedAt": "2026-12-13T23:45:34.034Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-13T16:39:55.353Z",
+      "lastTriedAt": "2026-12-13T23:45:34.034Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-13T16:39:55.353Z",
+      "lastTriedAt": "2026-12-13T23:45:34.034Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 7,
+      "failCount": 8,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-13T16:39:55.353Z",
-      "fetchedAt": "2026-12-13T16:39:55.353Z",
+      "lastTriedAt": "2026-12-13T23:45:34.034Z",
+      "fetchedAt": "2026-12-13T23:45:34.034Z",
       "data": {
         "date": "2026-12-11",
         "usdinr": 92.42
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-13T16:39:55.353Z",
-      "fetchedAt": "2026-12-13T16:39:55.353Z",
+      "lastTriedAt": "2026-12-13T23:45:34.034Z",
+      "fetchedAt": "2026-12-13T23:45:34.034Z",
       "data": {
         "drafts": [
           {
@@ -2520,8 +2520,8 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-13T16:39:55.353Z",
-      "fetchedAt": "2026-12-13T16:39:55.353Z",
+      "lastTriedAt": "2026-12-13T23:45:34.034Z",
+      "fetchedAt": "2026-12-13T23:45:34.034Z",
       "data": {
         "items": [
           {
@@ -2624,30 +2624,6 @@
             "title": "Gold bullion on track for worst performance since 2013, price fell 31%, another 15% dip likely—What should investors do?",
             "url": "https://www.livemint.com/money/gold-bullion-prices-fell-31-pc-from-peak-in-year-wgc-warn-15-pc-correction-worst-performance-2013-what-investors-outlook-11797135006517.html",
             "at": "2026-12-13T06:40:51.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "8th Pay Commission: Why central government employees could get 18 months of salary arrears, triple the 7th CPC period",
-            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-central-government-employees-could-get-18-months-of-salary-arrears-triple-the-7th-cpc-period-11797087639660.html",
-            "at": "2026-12-13T05:35:21.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Centre reviews PPF, Sukanya investors' income profiles: What information will be analysed and what remains unchanged?",
-            "url": "https://www.livemint.com/money/personal-finance/centre-reviews-ppf-sukanya-investors-income-profiles-what-information-will-be-analysed-and-what-remains-unchanged-11797133958169.html",
-            "at": "2026-12-13T04:23:53.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "DA news: Home Ministry allocated ₹4,942 crore to CRPF for dearness and travel allowances from 2022-26 — Check details",
-            "url": "https://www.livemint.com/money/da-news-home-ministry-allocat-rs-4942-crore-crpf-dearness-allowance-travel-expenses-5-years-2022-2026-funds-army-details-11797128589709.html",
-            "at": "2026-12-13T04:01:21.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Gold, silver prices today, 13 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-            "url": "https://www.livemint.com/money/gold-silver-prices-today-13-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797068624166.html",
-            "at": "2026-12-13T02:35:43.000Z",
             "src": "Mint Money"
           },
           {
@@ -2798,12 +2774,6 @@
             "title": "NV Group to invest ₹400 crore in UP ethanol distillery, eyes FY28 IPO",
             "url": "https://www.thehindu.com/business/Industry/nv-group-to-invest-400-crore-in-up-ethanol-distillery-eyes-fy28-ipo/article71804183.ece",
             "at": "2026-12-11T13:35:51.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Sensex jumps 765 points, Nifty reclaims 25,900 on lower crude oil prices; auto, bank stocks rally",
-            "url": "https://www.thehindu.com/business/markets/sensex-jumps-765-points-nifty-reclaims-25900-on-lower-crude-oil-prices-auto-bank-stocks-rally/article71804104.ece",
-            "at": "2026-12-11T12:53:37.000Z",
             "src": "The Hindu Business"
           },
           {
@@ -3233,13 +3203,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-13T16:39:55.353Z",
+    "at": "2026-12-13T23:45:34.034Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 7,
+        "runs": 8,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

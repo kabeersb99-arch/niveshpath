@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T17:19:59.173Z",
+  "updatedAt": "2026-12-13T00:02:42.138Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-12T17:19:59.173Z",
+      "fetchedAt": "2026-12-13T00:02:42.138Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-12T17:19:59.173Z",
+      "lastTriedAt": "2026-12-13T00:02:42.138Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-12T17:19:59.173Z",
+      "fetchedAt": "2026-12-13T00:02:42.138Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 148788
         }
       },
-      "lastTriedAt": "2026-12-12T17:19:59.173Z",
+      "lastTriedAt": "2026-12-13T00:02:42.138Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-12T17:19:59.173Z",
+      "fetchedAt": "2026-12-13T00:02:42.138Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-12T17:19:59.173Z",
+      "lastTriedAt": "2026-12-13T00:02:42.138Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-12T17:19:59.173Z",
+      "lastTriedAt": "2026-12-13T00:02:42.138Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 4,
+      "failCount": 5,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-12T17:19:59.173Z",
-      "fetchedAt": "2026-12-12T17:19:59.173Z",
+      "lastTriedAt": "2026-12-13T00:02:42.138Z",
+      "fetchedAt": "2026-12-13T00:02:42.138Z",
       "data": {
         "date": "2026-12-11",
         "usdinr": 92.42
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-12T17:19:59.173Z",
-      "fetchedAt": "2026-12-12T17:19:59.173Z",
+      "lastTriedAt": "2026-12-13T00:02:42.138Z",
+      "fetchedAt": "2026-12-13T00:02:42.138Z",
       "data": {
         "drafts": [
           {
@@ -2520,8 +2520,8 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-12T17:19:59.173Z",
-      "fetchedAt": "2026-12-12T17:19:59.173Z",
+      "lastTriedAt": "2026-12-13T00:02:42.138Z",
+      "fetchedAt": "2026-12-13T00:02:42.138Z",
       "data": {
         "items": [
           {
@@ -2663,88 +2663,16 @@
             "src": "Mint Money"
           },
           {
-            "title": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
-            "url": "https://www.livemint.com/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html",
-            "at": "2026-12-12T02:12:12.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-12-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797036409313.html",
-            "at": "2026-12-12T01:19:35.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
-            "at": "2026-12-11T19:10:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Auction of State Government Securities",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
-            "at": "2026-12-11T18:40:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
-            "at": "2026-12-11T17:55:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "27 NBFCs surrender their Certificate of Registration to the RBI",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
-            "at": "2026-12-11T17:40:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "RBI cancels Certificate of Registration of 36 NBFCs",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
-            "at": "2026-12-11T17:40:00.000Z",
-            "src": "RBI"
-          },
-          {
             "title": "SEBI probes SpiceJet as airline fights for survival",
             "url": "https://www.thehindu.com/business/sebi-probes-spicejet-as-airline-fights-for-survival/article71805557.ece",
             "at": "2026-12-11T17:38:08.000Z",
             "src": "The Hindu Business"
           },
           {
-            "title": "Reserve Bank of India imposes monetary penalty on Consolidated Finvest and Holdings Limited",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
-            "at": "2026-12-11T17:35:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Reserve Bank of India imposes monetary penalty on SRG Housing Finance Limited",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
-            "at": "2026-12-11T17:35:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Reserve Bank of India imposes monetary penalty on Globe Fincap Limited",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
-            "at": "2026-12-11T17:35:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
-            "at": "2026-12-11T17:30:00.000Z",
-            "src": "RBI"
-          },
-          {
             "title": "RBI tightens grip on NBFC ownership, puts Trust structures under scanner",
             "url": "https://www.thehindu.com/business/rbi-tightens-grip-on-nbfc-ownership-puts-trust-structures-under-scanner/article71804979.ece",
             "at": "2026-12-11T17:29:08.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-            "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
-            "at": "2026-12-11T17:00:00.000Z",
-            "src": "RBI"
           },
           {
             "title": "Large-caps lead recovery as falling crude lifts sentiment; Nifty, Sensex end near day’s high",
@@ -2883,6 +2811,66 @@
             "url": "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-4-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/slideshow/136453696.cms",
             "at": "2026-12-04T12:21:49.000Z",
             "src": "ET Wealth"
+          },
+          {
+            "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on November 25, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
+            "at": "2026-11-23T18:10:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Auction of Government of India Dated Securities",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
+            "at": "2026-11-23T17:45:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Reserve Bank (Securitisation Transactions) Amendment Directions, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+            "at": "2026-11-23T17:00:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "State Government Securities - Full Auction Result",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027",
+            "at": "2026-11-23T16:50:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "RBI issues Draft Amendment Directions for ‘Preventive Safeguards for Electronic Banking Transactions (EBTs)’",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
+            "at": "2026-11-23T16:35:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "RBI releases 2026 list of Domestic Systemically Important Banks (D-SIBs)",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
+            "at": "2026-11-23T16:30:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Result of Yield/Price Based Auction of State Government Securities",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
+            "at": "2026-11-23T15:05:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Money Market Operations as on November 22, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
+            "at": "2026-11-23T11:45:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Money Market Operations as on November 21, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64022",
+            "at": "2026-11-23T11:40:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Result of the 2-day Variable Rate Repo (VRR) auction held on November 23, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
+            "at": "2026-11-23T11:35:00.000Z",
+            "src": "RBI"
           }
         ],
         "failed": []
@@ -3245,13 +3233,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-12T17:19:59.173Z",
+    "at": "2026-12-13T00:02:42.138Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 4,
+        "runs": 5,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

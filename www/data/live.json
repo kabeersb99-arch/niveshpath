@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T22:08:34.285Z",
+  "updatedAt": "2026-12-16T03:42:45.055Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-15T22:08:34.285Z",
+      "fetchedAt": "2026-12-16T03:42:45.055Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,20 +54,20 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-15T22:08:34.285Z",
+      "lastTriedAt": "2026-12-16T03:42:45.055Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-15T22:08:34.285Z",
+      "fetchedAt": "2026-12-16T03:42:45.055Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
       "url": "https://ibjarates.com/",
       "data": {
-        "date": "2026-12-16",
+        "date": "2026-12-15",
         "gold999": 125691,
         "gold995": 125188,
         "gold916": 115133,
@@ -78,21 +78,16 @@
         "am": {
           "gold999": 125956,
           "silver999": 148001
-        },
-        "prev": {
-          "date": "2026-12-14",
-          "gold999": 125780,
-          "silver999": 148282
         }
       },
-      "lastTriedAt": "2026-12-15T22:08:34.285Z",
+      "lastTriedAt": "2026-12-16T03:42:45.055Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-15T22:08:34.285Z",
+      "fetchedAt": "2026-12-16T03:42:45.055Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -128,8 +123,8 @@
             "option": "",
             "amc": "Angel One Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 11.6972,
-            "date": "2026-12-14"
+            "nav": 11.7214,
+            "date": "2026-12-15"
           },
           {
             "code": "113434",
@@ -358,8 +353,8 @@
             "option": "",
             "amc": "Zerodha CASE Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 19.6496,
-            "date": "2026-12-14"
+            "nav": 19.6915,
+            "date": "2026-12-15"
           },
           {
             "code": "120546",
@@ -488,8 +483,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 53.0695,
-            "date": "2026-12-14"
+            "nav": 53.2205,
+            "date": "2026-12-15"
           },
           {
             "code": "154208",
@@ -578,8 +573,8 @@
             "option": "Growth",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.6462,
-            "date": "2026-12-14"
+            "nav": 8.6509,
+            "date": "2026-12-15"
           },
           {
             "code": "154297",
@@ -588,8 +583,8 @@
             "option": "IDCW",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.6462,
-            "date": "2026-12-14"
+            "nav": 8.6509,
+            "date": "2026-12-15"
           },
           {
             "code": "154298",
@@ -598,8 +593,8 @@
             "option": "Growth",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.6228,
-            "date": "2026-12-14"
+            "nav": 8.6274,
+            "date": "2026-12-15"
           },
           {
             "code": "154296",
@@ -608,8 +603,8 @@
             "option": "IDCW",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.6228,
-            "date": "2026-12-14"
+            "nav": 8.6274,
+            "date": "2026-12-15"
           },
           {
             "code": "120685",
@@ -808,8 +803,8 @@
             "option": "Growth",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.5053,
-            "date": "2026-12-14"
+            "nav": 8.5149,
+            "date": "2026-12-15"
           },
           {
             "code": "154726",
@@ -818,8 +813,8 @@
             "option": "IDCWREINVESTMENT",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.5054,
-            "date": "2026-12-14"
+            "nav": 8.515,
+            "date": "2026-12-15"
           },
           {
             "code": "154724",
@@ -828,8 +823,8 @@
             "option": "Growth",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.4961,
-            "date": "2026-12-14"
+            "nav": 8.5056,
+            "date": "2026-12-15"
           },
           {
             "code": "154728",
@@ -838,8 +833,8 @@
             "option": "REINVESTMENT",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.4962,
-            "date": "2026-12-14"
+            "nav": 8.5057,
+            "date": "2026-12-15"
           },
           {
             "code": "152287",
@@ -1848,8 +1843,8 @@
             "option": "",
             "amc": "Angel One Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 5.7223,
-            "date": "2026-12-14"
+            "nav": 5.7067,
+            "date": "2026-12-15"
           },
           {
             "code": "150610",
@@ -2018,8 +2013,8 @@
             "option": "",
             "amc": "Zerodha CASE Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 14.9554,
-            "date": "2026-12-14"
+            "nav": 14.9211,
+            "date": "2026-12-15"
           }
         ],
         "newSchemes": [
@@ -2036,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-15T22:08:34.285Z",
+      "lastTriedAt": "2026-12-16T03:42:45.055Z",
       "failCount": 0
     },
     "yields": {
@@ -2047,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-15T22:08:34.285Z",
+      "lastTriedAt": "2026-12-16T03:42:45.055Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2229,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 13,
+      "failCount": 14,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2241,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-15T22:08:34.285Z",
-      "fetchedAt": "2026-12-15T22:08:34.285Z",
+      "lastTriedAt": "2026-12-16T03:42:45.055Z",
+      "fetchedAt": "2026-12-16T03:42:45.055Z",
       "data": {
         "date": "2026-12-15",
         "usdinr": 92
@@ -2257,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-15T22:08:34.285Z",
-      "fetchedAt": "2026-12-15T22:08:34.285Z",
+      "lastTriedAt": "2026-12-16T03:42:45.055Z",
+      "fetchedAt": "2026-12-16T03:42:45.055Z",
       "data": {
         "drafts": [
           {
@@ -2525,10 +2520,52 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-15T22:08:34.285Z",
-      "fetchedAt": "2026-12-15T22:08:34.285Z",
+      "lastTriedAt": "2026-12-16T03:42:45.055Z",
+      "fetchedAt": "2026-12-16T03:42:45.055Z",
       "data": {
         "items": [
+          {
+            "title": "Money Market Operations as on December 15, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+            "at": "2026-12-16T09:00:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Svatantra Microfin, Sillverton Industries IPO LIVE: IPOs open for public subscription",
+            "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-gmp-live-updates-dec-16/article71817597.ece",
+            "at": "2026-12-16T03:37:33.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Sensex today | Stock Market Live Updates: Stock to buy today: Bharat Forge (₹1,981.60)",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-16-december-2026/article71818164.ece",
+            "at": "2026-12-16T03:22:35.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Multi-asset allocation mutual funds: How gold, debt and equity shape returns amid interest rate volatility; top schemes",
+            "url": "https://www.livemint.com/money/personal-finance/multiasset-allocation-mutual-funds-how-gold-debt-and-equity-shape-returns-amid-interest-rate-volatility-top-schemes-11797385482926.html",
+            "at": "2026-12-16T02:58:13.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "SGB 2020-21 Series III: Gold bond investors to gain up to 173% as RBI announces premature redemption",
+            "url": "https://www.livemint.com/money/personal-finance/sgb-2020-21-series-iii-gold-bond-investors-to-gain-up-to-173-as-rbi-announces-premature-redemption-11797381060586.html",
+            "at": "2026-12-16T01:36:39.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Mutual fund SIP after investor’s death: What happens to future instalments and existing investments? Expert explains",
+            "url": "https://www.livemint.com/money/personal-finance/mutual-fund-sip-after-investor-s-death-what-happens-to-future-instalments-and-existing-investments-expert-explains-11797345699767.html",
+            "at": "2026-12-16T01:04:23.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Ananya Birla-led Svatantra Microfin raises ₹631 crore from anchor investors ahead of IPO",
+            "url": "https://www.thehindubusinessline.com/markets/ananya-birla-led-svatantra-microfin-raises-631-crore-from-anchor-investors-ahead-of-ipo/article71820049.ece",
+            "at": "2026-12-15T23:57:39.000Z",
+            "src": "BusinessLine Markets"
+          },
           {
             "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
@@ -2704,46 +2741,16 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Today’s Gold Rate in India December 15: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
-            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-15-2026/article71817150.ece",
-            "at": "2026-12-15T08:06:13.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "India has explored only 30% of gold potential: WGC",
-            "url": "https://www.thehindubusinessline.com/markets/gold/india-has-explored-only-30-of-gold-potential-wgc/article71816991.ece",
-            "at": "2026-12-15T07:54:55.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Gold imports may shift to unofficial channels despite 40% fall in official imports: Kotak report",
-            "url": "https://www.thehindubusinessline.com/markets/gold/gold-imports-may-shift-to-unofficial-channels-despite-40-fall-in-official-imports-kotak-report/article71817011.ece",
-            "at": "2026-12-15T07:44:57.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "8th Pay Commission news: 5 salary and pension components that may change at 2.1, 2.25 and 2.57 fitment factors",
             "url": "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-news-5-salary-and-pension-components-that-may-change-at-2-1-2-25-and-2-57-fitment-factors/slideshow/136749360.cms",
             "at": "2026-12-15T06:54:48.000Z",
             "src": "ET Wealth"
           },
           {
-            "title": "SoftBank-backed Indian hotel chain Oyo's $360 million IPO fully booked on final day",
-            "url": "https://www.thehindubusinessline.com/markets/softbank-backed-indian-hotel-chain-oyos-360-million-ipo-fully-booked-on-final-day/article71816754.ece",
-            "at": "2026-12-15T06:51:38.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "How can an SIP calculator help you plan your mutual fund investments?",
             "url": "https://economictimes.indiatimes.com/wealth/invest/how-can-an-sip-calculator-help-you-plan-your-mutual-fund-investments/articleshow/136748728.cms",
             "at": "2026-12-15T06:43:33.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "Rupee reclaims 92 mark, bond yields ease on US trade deal optimism",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-reclaims-92-mark-bond-yields-ease-on-us-trade-deal-optimism/article71816573.ece",
-            "at": "2026-12-15T06:10:20.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "8th Pay Commission: Will employees get 18 months of arrears and up to 40% salary hike? 6 things ICRA estimates",
@@ -2756,12 +2763,6 @@
             "url": "https://www.livemint.com/money/personal-finance/havent-used-demat-account-for-years-know-when-your-dormant-account-could-be-frozen-or-closed-under-sebis-new-proposal-11797307205300.html",
             "at": "2026-12-15T05:25:37.000Z",
             "src": "Mint Money"
-          },
-          {
-            "title": "SEBI proposes freezing debit transactions in demat accounts inactive for five years",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-freezing-debit-transactions-in-demat-accounts-inactive-for-five-years/article71816529.ece",
-            "at": "2026-12-15T05:08:26.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends",
@@ -2782,12 +2783,6 @@
             "src": "Mint Money"
           },
           {
-            "title": "Gold, silver prices today, 15 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-15-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797271725120.html",
-            "at": "2026-12-15T03:52:24.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
             "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
             "at": "2026-12-15T02:48:06.000Z",
@@ -2803,12 +2798,6 @@
             "title": "Money Market Operations as on December 13, 2026",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64193",
             "at": "2026-12-14T11:45:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Money Market Operations as on December 12, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64192",
-            "at": "2026-12-14T11:40:00.000Z",
             "src": "RBI"
           },
           {
@@ -3274,13 +3263,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-15T22:08:34.285Z",
+    "at": "2026-12-16T03:42:45.055Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 13,
+        "runs": 14,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

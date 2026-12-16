@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T08:34:36.375Z",
+  "updatedAt": "2026-12-16T13:44:18.425Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-16T08:34:36.375Z",
+      "fetchedAt": "2026-12-16T13:44:18.425Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,27 +54,27 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-16T08:34:36.375Z",
+      "lastTriedAt": "2026-12-16T13:44:18.425Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-16T08:34:36.375Z",
+      "fetchedAt": "2026-12-16T13:44:18.425Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
       "url": "https://ibjarates.com/",
       "data": {
         "date": "2026-12-16",
-        "gold999": 125211,
-        "gold995": 124710,
-        "gold916": 114693,
-        "gold750": 93908,
-        "gold585": 73248,
-        "silver999": 146767,
-        "session": "AM",
+        "gold999": 124896,
+        "gold995": 124396,
+        "gold916": 114405,
+        "gold750": 93672,
+        "gold585": 73064,
+        "silver999": 145902,
+        "session": "PM",
         "am": {
           "gold999": 125211,
           "silver999": 146767
@@ -85,14 +85,14 @@
           "silver999": 148246
         }
       },
-      "lastTriedAt": "2026-12-16T08:34:36.375Z",
+      "lastTriedAt": "2026-12-16T13:44:18.425Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-16T08:34:36.375Z",
+      "fetchedAt": "2026-12-16T13:44:18.425Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -2036,7 +2036,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-16T08:34:36.375Z",
+      "lastTriedAt": "2026-12-16T13:44:18.425Z",
       "failCount": 0
     },
     "yields": {
@@ -2047,7 +2047,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-16T08:34:36.375Z",
+      "lastTriedAt": "2026-12-16T13:44:18.425Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2229,7 +2229,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 15,
+      "failCount": 16,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2241,8 +2241,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-16T08:34:36.375Z",
-      "fetchedAt": "2026-12-16T08:34:36.375Z",
+      "lastTriedAt": "2026-12-16T13:44:18.425Z",
+      "fetchedAt": "2026-12-16T13:44:18.425Z",
       "data": {
         "date": "2026-12-15",
         "usdinr": 92
@@ -2257,8 +2257,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-16T08:34:36.375Z",
-      "fetchedAt": "2026-12-16T08:34:36.375Z",
+      "lastTriedAt": "2026-12-16T13:44:18.425Z",
+      "fetchedAt": "2026-12-16T13:44:18.425Z",
       "data": {
         "drafts": [
           {
@@ -2525,15 +2525,81 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-16T08:34:36.375Z",
-      "fetchedAt": "2026-12-16T08:34:36.375Z",
+      "lastTriedAt": "2026-12-16T13:44:18.425Z",
+      "fetchedAt": "2026-12-16T13:44:18.425Z",
       "data": {
         "items": [
+          {
+            "title": "Conversion/Switch of Government of India Dated Securities",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
+            "at": "2026-12-16T17:40:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Treasury Bills: Full Auction Result",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
+            "at": "2026-12-16T14:35:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Drought fears, IT sell-off drag Sensex 923 points; Nifty PSU Bank index slips to one-month low",
+            "url": "https://www.thehindu.com/business/markets/drought-fears-it-sell-off-drag-sensex-923-points-nifty-psu-bank-index-slips-to-one-month-low/article71823000.ece",
+            "at": "2026-12-16T13:40:13.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "India’s IPO fundraising hits record for third straight year on mega issues, SIPs",
+            "url": "https://www.thehindu.com/business/markets/indias-ipo-fundraising-hits-record-for-third-straight-year-on-mega-issues-sips/article71822805.ece",
+            "at": "2026-12-16T13:20:41.000Z",
+            "src": "The Hindu Business"
+          },
           {
             "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
             "at": "2026-12-16T13:10:00.000Z",
             "src": "RBI"
+          },
+          {
+            "title": "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
+            "url": "https://www.livemint.com/money/personal-finance/bank-of-baroda-icici-bank-and-bajaj-finance-hike-fd-rates-after-rbi-repo-rate-increase-check-latest-returns-11797419093967.html",
+            "at": "2026-12-16T12:47:44.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Sensex crashes 923 points, Nifty below 25,700 as financials, IT stocks drag",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-crashes-923-points-nifty-below-25700-as-financials-it-stocks-drag/article71822280.ece",
+            "at": "2026-12-16T12:43:50.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Share Market Highlights 21 Aug 2023: Sensex gains 267 pts, Nifty ends at 19,393; Jio Financial Services loses 5%",
+            "url": "https://www.thehindubusinessline.com/markets/stock-market-highlights-21-aug-2023/article67217102.ece",
+            "at": "2026-12-16T12:24:49.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission arrears: Will govt employees get 18 months payout in one amount? Morgan Stanley decodes 2 scenarios",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-arrears-will-govt-employees-get-18-months-payout-in-one-amount-morgan-stanley-decodes-2-scenarios-11797421200373.html",
+            "at": "2026-12-16T11:45:42.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Sensex tanks 923 points; Nifty falls to 25,666 as IT, banking stocks drag",
+            "url": "https://www.thehindu.com/business/sensex-tanks-923-points-nifty-falls-to-25666-as-it-banking-stocks-drag/article71822295.ece",
+            "at": "2026-12-16T11:19:27.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "Rupee sheds 12 paise to settle at 92.11 against U.S. dollar",
+            "url": "https://www.thehindu.com/business/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar/article71822251.ece",
+            "at": "2026-12-16T10:56:12.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "Sensex today | Stock Market Highlights: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece",
+            "at": "2026-12-16T10:49:34.000Z",
+            "src": "BusinessLine Markets"
           },
           {
             "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
@@ -2542,15 +2608,57 @@
             "src": "RBI"
           },
           {
+            "title": "Rupee trips to 92.09 against US dollar as Fed rate hike bets lift greenback",
+            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-trips-to-9209-against-us-dollar-as-fed-rate-hike-bets-lift-greenback/article71822098.ece",
+            "at": "2026-12-16T10:20:35.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Svatantra Microfin, Sillverton Industries IPO Day 1: Sillverton IPO receives 51% subscription by mid-day, Svatantra only 4%",
+            "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-gmp-live-updates-dec-16/article71817597.ece",
+            "at": "2026-12-16T10:20:34.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission | Central Govt workforce may reach 3.62 M by FY27, salary bill could rise 40%: What ICRA reports",
+            "url": "https://www.livemint.com/money/8thpaycommissionsalary-risecentralgovernmentworkforce362millionfy2027icra-11797413732919.html",
+            "at": "2026-12-16T10:15:47.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Looking for best FD and RD rates? This fintech platform brings multiple bank and NBFC deposit options under one roof",
+            "url": "https://www.livemint.com/money/personal-finance/looking-for-best-fd-and-rd-rates-this-fintech-platform-brings-multiple-bank-and-nbfc-deposit-options-under-one-roof-11797413186968.html",
+            "at": "2026-12-16T10:07:34.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "India-US trade deal: Which equity and sectoral mutual fund categories could deliver big money gains? Experts weigh in",
+            "url": "https://www.livemint.com/money/personal-finance/indiaus-trade-deal-which-equity-and-sectoral-mutual-fund-categories-could-deliver-big-money-gains-experts-weigh-in-11797409025614.html",
+            "at": "2026-12-16T09:21:04.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Australia sells 36 tonnes of gold before price fall: Should investors worry about their gold holdings?",
+            "url": "https://www.livemint.com/money/australia-sells-36-tonnes-of-gold-before-price-fall-should-investors-worry-about-their-gold-holdings-11797411475367.html",
+            "at": "2026-12-16T09:16:53.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Ujjivan SFB raises FD rates to 8.70% for senior citizens; City Union Bank adds 333, 444 and 555-day deposits for savers",
+            "url": "https://www.livemint.com/money/personal-finance/ujjivan-sfb-raises-fd-rates-to-8-70-for-senior-citizens-city-union-bank-adds-333-444-and-555-day-deposits-for-savers-11797409778700.html",
+            "at": "2026-12-16T09:00:46.000Z",
+            "src": "Mint Money"
+          },
+          {
             "title": "Money Market Operations as on December 15, 2026",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
             "at": "2026-12-16T09:00:00.000Z",
             "src": "RBI"
           },
           {
-            "title": "Sensex today | Stock Market Live: Sensex sheds 700 pts, Nifty at 25,700 dragged by PSU banks, IT stocks",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-16-december-2026/article71818164.ece",
-            "at": "2026-12-16T08:17:52.000Z",
+            "title": "SEBI to allow private stock lending deals to aid short selling, sources say",
+            "url": "https://www.thehindubusinessline.com/markets/sebi-to-allow-private-stock-lending-deals-to-aid-short-selling-sources-say/article71821743.ece",
+            "at": "2026-12-16T08:54:48.000Z",
             "src": "BusinessLine Markets"
           },
           {
@@ -2560,8 +2668,8 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Today’s Gold Rate in India December 16: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
-            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-16-2026/article71821655.ece",
+            "title": "Today’s Gold Rate in India December 16: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-16-2026/article71821656.ece",
             "at": "2026-12-16T08:17:20.000Z",
             "src": "BusinessLine Markets"
           },
@@ -2588,12 +2696,6 @@
             "url": "https://www.livemint.com/money/personal-finance/gold-prices-struggle-to-recover-as-fed-rate-hike-risks-loom-will-they-touch-1-30-lakh-again-heres-what-experts-say-11797401224316.html",
             "at": "2026-12-16T07:27:07.000Z",
             "src": "Mint Money"
-          },
-          {
-            "title": "Svatantra Microfin, Sillverton Industries IPO LIVE: Sillverton IPO receives 51% subscription by mid-day, Svatantra only 4%",
-            "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-gmp-live-updates-dec-16/article71817597.ece",
-            "at": "2026-12-16T07:26:17.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "Sapta Nidhi-777 FD: ₹20 lakh in SBI’s new fixed deposit scheme may earn over ₹3 lakh in interest; here’s how",
@@ -2674,24 +2776,6 @@
             "src": "Mint Money"
           },
           {
-            "title": "Multi-asset allocation mutual funds: How gold, debt and equity shape returns amid interest rate volatility; top schemes",
-            "url": "https://www.livemint.com/money/personal-finance/multiasset-allocation-mutual-funds-how-gold-debt-and-equity-shape-returns-amid-interest-rate-volatility-top-schemes-11797385482926.html",
-            "at": "2026-12-16T02:58:13.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "SGB 2020-21 Series III: Gold bond investors to gain up to 173% as RBI announces premature redemption",
-            "url": "https://www.livemint.com/money/personal-finance/sgb-2020-21-series-iii-gold-bond-investors-to-gain-up-to-173-as-rbi-announces-premature-redemption-11797381060586.html",
-            "at": "2026-12-16T01:36:39.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Mutual fund SIP after investor’s death: What happens to future instalments and existing investments? Expert explains",
-            "url": "https://www.livemint.com/money/personal-finance/mutual-fund-sip-after-investor-s-death-what-happens-to-future-instalments-and-existing-investments-expert-explains-11797345699767.html",
-            "at": "2026-12-16T01:04:23.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Ananya Birla-led Svatantra Microfin raises ₹631 crore from anchor investors ahead of IPO",
             "url": "https://www.thehindubusinessline.com/markets/ananya-birla-led-svatantra-microfin-raises-631-crore-from-anchor-investors-ahead-of-ipo/article71820049.ece",
             "at": "2026-12-15T23:57:39.000Z",
@@ -2708,12 +2792,6 @@
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
             "at": "2026-12-15T19:00:00.000Z",
             "src": "RBI"
-          },
-          {
-            "title": "Ujjivan SFB raises FD rates to 8.20%, City Union Bank offers up to 7.80%: Check latest FD rates and tenures",
-            "url": "https://www.livemint.com/money/personal-finance/ujjivan-sfb-raises-fd-rates-to-8-20-city-union-bank-offers-up-to-7-80-check-latest-fd-rates-and-tenures-11797359170967.html",
-            "at": "2026-12-15T18:34:48.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026",
@@ -2734,12 +2812,6 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "Physical gold or gold ETFs: Which is a better investment option for 2027?",
-            "url": "https://www.livemint.com/money/physical-gold-or-gold-etfs-which-is-a-better-investment-option-for-2027-11797351264545.html",
-            "at": "2026-12-15T17:04:11.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "State Government Securities - Full Auction Result",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
             "at": "2026-12-15T16:45:00.000Z",
@@ -2752,51 +2824,9 @@
             "src": "RBI"
           },
           {
-            "title": "SEBI proposes freeze on dormant demat accounts after 5 years, closure after 7 years: What investors should know",
-            "url": "https://www.livemint.com/money/sebi-proposes-freeze-on-dormant-demat-accounts-after-5-years-closure-after-7-years-what-investors-should-know-11797346575218.html",
-            "at": "2026-12-15T15:22:49.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Rupee appreciates 19 paise on US interim trade deal injects optimism",
             "url": "https://www.thehindubusinessline.com/markets/forex/rupee-appreciates-19-paise-on-us-interim-trade-deal-injects-optimism/article71818660.ece",
             "at": "2026-12-15T15:17:34.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "SEBI rejigs MF pay disclosures to protect employee privacy",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-eases-executive-pay-disclosure-rules-for-amcs-and-mutual-funds/article71818511.ece",
-            "at": "2026-12-15T14:47:45.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
-            "url": "https://www.thehindubusinessline.com/markets/kotak-neo-sees-nifty-50-at-28980-by-december-2027-on-earnings-recovery/article71818405.ece",
-            "at": "2026-12-15T14:21:11.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Atomberg Technologies IPO receives stellar response on closing day",
-            "url": "https://www.thehindubusinessline.com/markets/atomberg-technologies-ipo-subscribed-90-times-so-far-on-closing-day/article71817476.ece",
-            "at": "2026-12-15T14:11:23.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "OYO IPO Day 3: Issue subscribed nearly 2X on final day",
-            "url": "https://www.thehindubusinessline.com/markets/oyo-ipo-day-3-issue-subscribed-128-times-so-far-on-final-day/article71817108.ece",
-            "at": "2026-12-15T14:01:41.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Bengaluru woman wins ₹1.12 lakh FD dues with 12% interest after society withholds money; what is the case?",
-            "url": "https://www.livemint.com/money/bengaluru-woman-gets-1-12-lakh-12-interest-after-co-op-society-withholds-fd-dues-what-is-the-case-11797337916171.html",
-            "at": "2026-12-15T13:31:07.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Nifty slips below 26,000 as inflation worries overshade US trade deal",
-            "url": "https://www.thehindubusinessline.com/markets/nifty-slips-below-26000-again-as-trade-deal-cheer-fades/article71817824.ece",
-            "at": "2026-12-15T12:39:39.000Z",
             "src": "BusinessLine Markets"
           },
           {
@@ -2810,30 +2840,6 @@
             "url": "https://www.thehindu.com/business/Industry/rupee-rises-17-paise-to-settle-at-92-against-us-dollar/article71817791.ece",
             "at": "2026-12-15T11:12:13.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "How the gold loan boom turned into auction notices. What borrowers can do about it",
-            "url": "https://www.livemint.com/money/personal-finance/gold-loan-boom-auction-notices-borrowers-11797318039671.html",
-            "at": "2026-12-15T10:52:56.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Scheduled Banks’ Statement of Position in India as on November 30, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196",
-            "at": "2026-12-15T10:10:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "How dividend-yield funds can help steady your equity portfolio",
-            "url": "https://www.livemint.com/money/personal-finance/how-dividend-yield-funds-can-help-steady-your-equity-portfolio-11797318320922.html",
-            "at": "2026-12-15T09:52:29.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Money Market Operations as on December 14, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64195",
-            "at": "2026-12-15T09:00:00.000Z",
-            "src": "RBI"
           },
           {
             "title": "8th Pay Commission news: 5 salary and pension components that may change at 2.1, 2.25 and 2.57 fitment factors",
@@ -2852,24 +2858,6 @@
             "url": "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-will-employees-get-18-months-of-arrears-and-up-to-40-salary-hike-6-things-icra-estimates/slideshow/136747801.cms",
             "at": "2026-12-15T05:48:00.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends",
-            "url": "https://www.thehindu.com/business/markets/stock-markets-india-us-trade-deal-talks-inflation-december-15-2026/article71816576.ece",
-            "at": "2026-12-15T04:56:32.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Rupee rises 15 paise to 92.02 against U.S. dollar in early trade",
-            "url": "https://www.thehindu.com/business/markets/rupee-rises-15-paise-to-9202-against-us-dollar/article71816574.ece",
-            "at": "2026-12-15T04:53:40.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
-            "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece",
-            "at": "2026-12-15T02:48:06.000Z",
-            "src": "The Hindu Business"
           },
           {
             "title": "8th Pay Commission latest news: Could Level 9 employees get over Rs 30k HRA? Check estimates for Levels 7-10",
@@ -2920,6 +2908,14 @@
     }
   },
   "updates": [
+    {
+      "id": "u-rbi-eD9wcmlkPTY0MjA1",
+      "date": "2026-12-16",
+      "title": "Treasury Bills: Full Auction Result",
+      "body": "RBI press release. Open the source for the figures.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
+      "source": "RBI"
+    },
     {
       "id": "u-rhp-hp_106294.html",
       "date": "2026-12-16",
@@ -3338,13 +3334,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-16T08:34:36.375Z",
+    "at": "2026-12-16T13:44:18.425Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 15,
+        "runs": 16,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T14:06:53.393Z",
+  "updatedAt": "2026-12-19T21:19:00.064Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-19T14:06:53.393Z",
+      "fetchedAt": "2026-12-19T21:19:00.064Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-19T14:06:53.393Z",
+      "lastTriedAt": "2026-12-19T21:19:00.064Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-19T14:06:53.393Z",
+      "fetchedAt": "2026-12-19T21:19:00.064Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 148065
         }
       },
-      "lastTriedAt": "2026-12-19T14:06:53.393Z",
+      "lastTriedAt": "2026-12-19T21:19:00.064Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-19T14:06:53.393Z",
+      "fetchedAt": "2026-12-19T21:19:00.064Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -1133,8 +1133,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4132.9038,
-            "date": "2026-12-19"
+            "nav": 4133.7239,
+            "date": "2026-12-20"
           },
           {
             "code": "140196",
@@ -1183,8 +1183,8 @@
             "option": "Growth",
             "amc": "ICICI Prudential Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 427.4238,
-            "date": "2026-12-19"
+            "nav": 427.5079,
+            "date": "2026-12-20"
           },
           {
             "code": "120537",
@@ -1323,8 +1323,8 @@
             "option": "Growth",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3049.5355,
-            "date": "2026-12-19"
+            "nav": 3050.1401,
+            "date": "2026-12-20"
           },
           {
             "code": "118701",
@@ -1363,8 +1363,8 @@
             "option": "Growth Option",
             "amc": "quant Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 46.205,
-            "date": "2026-12-18"
+            "nav": 46.2227,
+            "date": "2026-12-20"
           },
           {
             "code": "148512",
@@ -1393,8 +1393,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4515.7267,
-            "date": "2026-12-19"
+            "nav": 4516.6049,
+            "date": "2026-12-20"
           },
           {
             "code": "153035",
@@ -1423,8 +1423,8 @@
             "option": "Growth Option",
             "amc": "Tata Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4559.4451,
-            "date": "2026-12-18"
+            "nav": 4560.3412,
+            "date": "2026-12-19"
           },
           {
             "code": "153883",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-19T14:06:53.393Z",
+      "lastTriedAt": "2026-12-19T21:19:00.064Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-19T14:06:53.393Z",
+      "lastTriedAt": "2026-12-19T21:19:00.064Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 26,
+      "failCount": 27,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-19T14:06:53.393Z",
-      "fetchedAt": "2026-12-19T14:06:53.393Z",
+      "lastTriedAt": "2026-12-19T21:19:00.064Z",
+      "fetchedAt": "2026-12-19T21:19:00.064Z",
       "data": {
         "date": "2026-12-18",
         "usdinr": 92.31
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-19T14:06:53.393Z",
-      "fetchedAt": "2026-12-19T14:06:53.393Z",
+      "lastTriedAt": "2026-12-19T21:19:00.064Z",
+      "fetchedAt": "2026-12-19T21:19:00.064Z",
       "data": {
         "drafts": [
           {
@@ -2520,8 +2520,8 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-19T14:06:53.393Z",
-      "fetchedAt": "2026-12-19T14:06:53.393Z",
+      "lastTriedAt": "2026-12-19T21:19:00.064Z",
+      "fetchedAt": "2026-12-19T21:19:00.064Z",
       "data": {
         "items": [
           {
@@ -2531,10 +2531,34 @@
             "src": "RBI"
           },
           {
+            "title": "Battery Smart files draft papers for ₹1,650-crore IPO",
+            "url": "https://www.thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece",
+            "at": "2026-12-19T16:48:58.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "Year-end mutual fund portfolio review: 7 things DIY investors should check before 2027",
+            "url": "https://www.livemint.com/money/personal-finance/yearend-mutual-fund-portfolio-review-7-things-diy-investors-should-check-before-2027-11797697106129.html",
+            "at": "2026-12-19T16:39:30.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Domestically-refined gold worth ₹23,690 crore delivered through MCX",
+            "url": "https://www.thehindu.com/business/domestically-refined-gold-worth-23690-crore-delivered-through-mcx/article71835033.ece",
+            "at": "2026-12-19T14:05:15.000Z",
+            "src": "The Hindu Business"
+          },
+          {
             "title": "Battery Smart files DRHP with SEBI for ₹1,650 Crore IPO",
             "url": "https://www.thehindubusinessline.com/markets/battery-smart-files-drhp-with-sebi-for-1650-crore-ipo/article71835158.ece",
             "at": "2026-12-19T13:03:31.000Z",
             "src": "BusinessLine Markets"
+          },
+          {
+            "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+            "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+            "at": "2026-12-19T12:57:09.000Z",
+            "src": "The Hindu Business"
           },
           {
             "title": "Ranked: Switzerland leads gold investment per person in 2025, while India stands 22nd among 28 markets worldwide today",
@@ -2547,12 +2571,6 @@
             "url": "https://www.livemint.com/money/personal-finance/latest-fd-rates-after-rbi-rate-hike-earn-up-to-8-25-interest-public-private-banks-sfb-fixed-deposit-rates-compared-11797670595667.html",
             "at": "2026-12-19T10:01:49.000Z",
             "src": "Mint Money"
-          },
-          {
-            "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
-            "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
-            "at": "2026-12-19T09:50:05.000Z",
-            "src": "The Hindu Business"
           },
           {
             "title": "Indian equities, gold, real estate, debt, US markets: Which asset class delivered most consistent returns over 1–20 yrs?",
@@ -2763,18 +2781,6 @@
             "url": "https://economictimes.indiatimes.com/wealth/invest/want-up-to-7-55-on-bank-fd-compare-december-2026-rates-of-sbi-pnb-canara-bank-and-other-psu-banks/slideshow/136846728.cms",
             "at": "2026-12-18T09:16:43.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "Stock markets fall in early trade; Sensex declines 384 points",
-            "url": "https://www.thehindu.com/business/markets/stock-markets-fall-in-early-trade-sensex-declines-384-points/article71829958.ece",
-            "at": "2026-12-18T05:40:07.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Rupee rises 12 paise to 92.15 against U.S. dollar in early trade",
-            "url": "https://www.thehindu.com/business/markets/rupee-rises-12-paise-to-9215-against-us-dollar-in-early-trade/article71829862.ece",
-            "at": "2026-12-18T04:59:18.000Z",
-            "src": "The Hindu Business"
           },
           {
             "title": "Women, Gen Z, small townies: Who's pledging gold and what to check first; also why gold borrowers return",
@@ -3293,13 +3299,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-19T14:06:53.393Z",
+    "at": "2026-12-19T21:19:00.064Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 26,
+        "runs": 27,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

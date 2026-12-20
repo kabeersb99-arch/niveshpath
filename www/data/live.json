@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T08:44:15.718Z",
+  "updatedAt": "2026-12-20T14:30:15.287Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-20T08:44:15.718Z",
+      "fetchedAt": "2026-12-20T14:30:15.287Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-20T08:44:15.718Z",
+      "lastTriedAt": "2026-12-20T14:30:15.287Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-20T08:44:15.718Z",
+      "fetchedAt": "2026-12-20T14:30:15.287Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 148065
         }
       },
-      "lastTriedAt": "2026-12-20T08:44:15.718Z",
+      "lastTriedAt": "2026-12-20T14:30:15.287Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-20T08:44:15.718Z",
+      "fetchedAt": "2026-12-20T14:30:15.287Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-20T08:44:15.718Z",
+      "lastTriedAt": "2026-12-20T14:30:15.287Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-20T08:44:15.718Z",
+      "lastTriedAt": "2026-12-20T14:30:15.287Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 28,
+      "failCount": 29,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-20T08:44:15.718Z",
-      "fetchedAt": "2026-12-20T08:44:15.718Z",
+      "lastTriedAt": "2026-12-20T14:30:15.287Z",
+      "fetchedAt": "2026-12-20T14:30:15.287Z",
       "data": {
         "date": "2026-12-18",
         "usdinr": 92.31
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-20T08:44:15.718Z",
-      "fetchedAt": "2026-12-20T08:44:15.718Z",
+      "lastTriedAt": "2026-12-20T14:30:15.287Z",
+      "fetchedAt": "2026-12-20T14:30:15.287Z",
       "data": {
         "drafts": [
           {
@@ -2520,10 +2520,52 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-20T08:44:15.718Z",
-      "fetchedAt": "2026-12-20T08:44:15.718Z",
+      "lastTriedAt": "2026-12-20T14:30:15.287Z",
+      "fetchedAt": "2026-12-20T14:30:15.287Z",
       "data": {
         "items": [
+          {
+            "title": "8th Pay Commission: Fitment factor projections range from 1.83 to 3.83; how much could govt employees' salaries rise?",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-fitment-factor-projections-range-from-1-83-to-3-83-how-much-could-govt-employees-salaries-rise-11797769775084.html",
+            "at": "2026-12-20T12:53:01.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Bullion outlook hinges on US inflation data, Fed signals, crude next week",
+            "url": "https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece",
+            "at": "2026-12-20T12:51:13.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan",
+            "url": "https://www.livemint.com/money/personal-finance/senior-citizen-fd-rates-up-to-8-70-after-rbi-repo-hike-compare-top-20-banks-including-sbi-hdfc-and-ujjivan-11797767374592.html",
+            "at": "2026-12-20T12:04:07.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "FD vs Debt Mutual Funds vs Gold vs Savings Account: Where would ₹1 lakh have earned the highest returns in 2026?",
+            "url": "https://www.livemint.com/money/personal-finance/fd-vs-debt-mutual-funds-vs-gold-vs-savings-account-where-would-rs-1-lakh-have-earned-the-highest-returns-in-2026-11797763461417.html",
+            "at": "2026-12-20T11:15:28.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Suryoday Small Finance Bank FD rates: Earn up to 8.25% on 5-year deposits; Here’s how much ₹1 lakh grows to",
+            "url": "https://www.livemint.com/money/personal-finance/suryoday-small-finance-bank-fd-rates-earn-up-to-8-25-on-5-year-deposits-here-s-how-much-1-lakh-grows-to-11797763360188.html",
+            "at": "2026-12-20T10:59:50.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
+            "url": "https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece",
+            "at": "2026-12-20T09:50:22.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission: How repeating the 7th Pay Commission's 2.57 fitment factor could boost salaries further",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-repeating-the-7th-pay-commissions-2-57-fitment-factor-could-boost-salaries-further-11797756486701.html",
+            "at": "2026-12-20T09:17:23.000Z",
+            "src": "Mint Money"
+          },
           {
             "title": "Keralam govt sanctions ₹1,092 crore for December welfare pension, to start disbursals from Monday — All we know",
             "url": "https://www.livemint.com/money/keralam-govt-sanctions-rs-1092-crore-welfare-pension-start-disbursals-from-monday-21-december-incentive-dues-insurance-11797750990760.html",
@@ -2591,12 +2633,6 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "Year-end mutual fund portfolio review: 7 things DIY investors should check before 2027",
-            "url": "https://www.livemint.com/money/personal-finance/yearend-mutual-fund-portfolio-review-7-things-diy-investors-should-check-before-2027-11797697106129.html",
-            "at": "2026-12-19T16:39:30.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Domestically-refined gold worth ₹23,690 crore delivered through MCX",
             "url": "https://www.thehindu.com/business/domestically-refined-gold-worth-23690-crore-delivered-through-mcx/article71835033.ece",
             "at": "2026-12-19T14:05:15.000Z",
@@ -2615,24 +2651,6 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "Ranked: Switzerland leads gold investment per person in 2025, while India stands 22nd among 28 markets worldwide today",
-            "url": "https://www.livemint.com/money/ranked-switzerland-leads-gold-investment-per-person-in-2025-while-india-stands-22nd-among-28-markets-worldwide-today-11797673440300.html",
-            "at": "2026-12-19T10:05:38.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Latest FD rates after RBI rate hike: Earn up to 8.25% interest | Public, private banks, SFB fixed deposit rates compared",
-            "url": "https://www.livemint.com/money/personal-finance/latest-fd-rates-after-rbi-rate-hike-earn-up-to-8-25-interest-public-private-banks-sfb-fixed-deposit-rates-compared-11797670595667.html",
-            "at": "2026-12-19T10:01:49.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Indian equities, gold, real estate, debt, US markets: Which asset class delivered most consistent returns over 1–20 yrs?",
-            "url": "https://www.livemint.com/money/personal-finance/indian-equities-gold-real-estate-debt-us-markets-which-asset-class-delivered-most-consistent-returns-over-1-20-yrs-11797668417296.html",
-            "at": "2026-12-19T08:55:33.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Today’s Gold Rate: Latest gold prices in Coimbatore, Nagpur, Jaipur & other cities",
             "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-19-2026/article71834508.ece",
             "at": "2026-12-19T08:20:14.000Z",
@@ -2643,18 +2661,6 @@
             "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-19-2026/article71834507.ece",
             "at": "2026-12-19T08:18:18.000Z",
             "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Silver market is 15 times smaller than gold: IIT Madras professor explains why retail investors should avoid silver",
-            "url": "https://www.livemint.com/money/personal-finance/silver-market-is-15-times-smaller-than-gold-iit-madras-professor-explains-why-retail-investors-should-avoid-silver-11797664878887.html",
-            "at": "2026-12-19T08:14:03.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "How falling gold prices could revive India's jewellery sales after months of weak demand",
-            "url": "https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html",
-            "at": "2026-12-19T07:28:31.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Battery Smart files draft papers for ₹1,650-cr IPO",
@@ -2721,12 +2727,6 @@
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
             "at": "2026-12-18T12:40:00.000Z",
             "src": "RBI"
-          },
-          {
-            "title": "Sillverton Industries IPO subscribed over 7 times, Svatantra Microfin issue crosses 2x on final day",
-            "url": "https://www.thehindubusinessline.com/markets/sillverton-industries-ipo-subscribed-4-times-svatantra-microfin-issue-crosses-1x-on-final-day/article71830306.ece",
-            "at": "2026-12-18T12:11:44.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "Rupee falls 8 paise to close at 92.35 against U.S. dollar",
@@ -3263,13 +3263,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-20T08:44:15.718Z",
+    "at": "2026-12-20T14:30:15.287Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 28,
+        "runs": 29,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T17:53:48.774Z",
+  "updatedAt": "2026-12-22T00:36:28.733Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-21T17:53:48.774Z",
+      "fetchedAt": "2026-12-22T00:36:28.733Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-21T17:53:48.774Z",
+      "lastTriedAt": "2026-12-22T00:36:28.733Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-21T17:53:48.774Z",
+      "fetchedAt": "2026-12-22T00:36:28.733Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -78,21 +78,16 @@
         "am": {
           "gold999": 125085,
           "silver999": 148588
-        },
-        "prev": {
-          "date": "2026-12-18",
-          "gold999": 124974,
-          "silver999": 147330
         }
       },
-      "lastTriedAt": "2026-12-21T17:53:48.774Z",
+      "lastTriedAt": "2026-12-22T00:36:28.733Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-21T17:53:48.774Z",
+      "fetchedAt": "2026-12-22T00:36:28.733Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -248,8 +243,8 @@
             "option": "",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 103.5067,
-            "date": "2026-12-18"
+            "nav": 103.4672,
+            "date": "2026-12-21"
           },
           {
             "code": "151961",
@@ -498,8 +493,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.7025,
-            "date": "2026-12-18"
+            "nav": 7.6901,
+            "date": "2026-12-21"
           },
           {
             "code": "154209",
@@ -508,8 +503,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.6732,
-            "date": "2026-12-18"
+            "nav": 7.6606,
+            "date": "2026-12-21"
           },
           {
             "code": "152980",
@@ -698,8 +693,8 @@
             "option": "Growth",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 49.9963,
-            "date": "2026-12-18"
+            "nav": 50.0343,
+            "date": "2026-12-21"
           },
           {
             "code": "151974",
@@ -1148,8 +1143,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3736.6384,
-            "date": "2026-12-20"
+            "nav": 3737.3171,
+            "date": "2026-12-21"
           },
           {
             "code": "118577",
@@ -1298,8 +1293,8 @@
             "option": "Growth",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 5837.8206,
-            "date": "2026-12-20"
+            "nav": 5838.9323,
+            "date": "2026-12-21"
           },
           {
             "code": "120249",
@@ -1588,8 +1583,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 15.291,
-            "date": "2026-12-18"
+            "nav": 15.1924,
+            "date": "2026-12-21"
           },
           {
             "code": "118581",
@@ -1648,8 +1643,8 @@
             "option": "Growth",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 17.123,
-            "date": "2026-12-18"
+            "nav": 17.012,
+            "date": "2026-12-21"
           },
           {
             "code": "120307",
@@ -1768,8 +1763,8 @@
             "option": "Growth",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Sensex index fund",
-            "nav": 11.183,
-            "date": "2026-12-18"
+            "nav": 11.132,
+            "date": "2026-12-21"
           },
           {
             "code": "120308",
@@ -1938,8 +1933,8 @@
             "option": "",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 14.269,
-            "date": "2026-12-18"
+            "nav": 14.2956,
+            "date": "2026-12-21"
           },
           {
             "code": "151779",
@@ -2036,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-21T17:53:48.774Z",
+      "lastTriedAt": "2026-12-22T00:36:28.733Z",
       "failCount": 0
     },
     "yields": {
@@ -2047,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-21T17:53:48.774Z",
+      "lastTriedAt": "2026-12-22T00:36:28.733Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2229,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 32,
+      "failCount": 33,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2241,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-21T17:53:48.774Z",
-      "fetchedAt": "2026-12-21T17:53:48.774Z",
+      "lastTriedAt": "2026-12-22T00:36:28.733Z",
+      "fetchedAt": "2026-12-22T00:36:28.733Z",
       "data": {
         "date": "2026-12-21",
         "usdinr": 92.38
@@ -2257,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-21T17:53:48.774Z",
-      "fetchedAt": "2026-12-21T17:53:48.774Z",
+      "lastTriedAt": "2026-12-22T00:36:28.733Z",
+      "fetchedAt": "2026-12-22T00:36:28.733Z",
       "data": {
         "drafts": [
           {
@@ -2525,8 +2520,8 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-21T17:53:48.774Z",
-      "fetchedAt": "2026-12-21T17:53:48.774Z",
+      "lastTriedAt": "2026-12-22T00:36:28.733Z",
+      "fetchedAt": "2026-12-22T00:36:28.733Z",
       "data": {
         "items": [
           {
@@ -2534,6 +2529,12 @@
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233",
             "at": "2026-12-21T19:50:00.000Z",
             "src": "RBI"
+          },
+          {
+            "title": "PNB's 444-day FD: Who is eligible? What are withdrawal rules; check interest offered as new rates take effect",
+            "url": "https://www.livemint.com/money/personal-finance/pnbs-444-day-fd-who-is-eligible-what-are-withdrawal-rules-check-interest-offered-as-new-rates-take-effect-11797869910009.html",
+            "at": "2026-12-21T18:29:54.000Z",
+            "src": "Mint Money"
           },
           {
             "title": "Auction of Government of India Dated Securities",
@@ -3334,13 +3335,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-21T17:53:48.774Z",
+    "at": "2026-12-22T00:36:28.733Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 32,
+        "runs": 33,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

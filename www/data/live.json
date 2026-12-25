@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T15:41:46.206Z",
+  "updatedAt": "2026-12-25T22:56:04.059Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
-      "ok": false,
-      "fetchedAt": "2026-12-24T22:55:44.617Z",
+      "ok": true,
+      "fetchedAt": "2026-12-25T22:56:04.059Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,16 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-25T15:41:46.206Z",
-      "failCount": 2,
-      "error": "https://www.indiapost.gov.in/banking-services/savings: fetch failed",
-      "lastGoodAt": "2026-12-24T22:55:44.617Z"
+      "lastTriedAt": "2026-12-25T22:56:04.059Z",
+      "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-25T15:41:46.206Z",
+      "fetchedAt": "2026-12-25T22:56:04.059Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -82,14 +80,14 @@
           "silver999": 147826
         }
       },
-      "lastTriedAt": "2026-12-25T15:41:46.206Z",
+      "lastTriedAt": "2026-12-25T22:56:04.059Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-25T15:41:46.206Z",
+      "fetchedAt": "2026-12-25T22:56:04.059Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -1295,8 +1293,8 @@
             "option": "Growth",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 5843.0999,
-            "date": "2026-12-26"
+            "nav": 5844.3361,
+            "date": "2026-12-27"
           },
           {
             "code": "120249",
@@ -1395,8 +1393,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4518.8149,
-            "date": "2026-12-24"
+            "nav": 4519.7258,
+            "date": "2026-12-25"
           },
           {
             "code": "153035",
@@ -2033,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-25T15:41:46.206Z",
+      "lastTriedAt": "2026-12-25T22:56:04.059Z",
       "failCount": 0
     },
     "yields": {
@@ -2044,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-25T15:41:46.206Z",
+      "lastTriedAt": "2026-12-25T22:56:04.059Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2226,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 44,
+      "failCount": 45,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2238,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-25T15:41:46.206Z",
-      "fetchedAt": "2026-12-25T15:41:46.206Z",
+      "lastTriedAt": "2026-12-25T22:56:04.059Z",
+      "fetchedAt": "2026-12-25T22:56:04.059Z",
       "data": {
         "date": "2026-12-24",
         "usdinr": 92.89
@@ -2254,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-25T15:41:46.206Z",
-      "fetchedAt": "2026-12-25T15:41:46.206Z",
+      "lastTriedAt": "2026-12-25T22:56:04.059Z",
+      "fetchedAt": "2026-12-25T22:56:04.059Z",
       "data": {
         "drafts": [
           {
@@ -2522,10 +2520,22 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-25T15:41:46.206Z",
-      "fetchedAt": "2026-12-25T15:41:46.206Z",
+      "lastTriedAt": "2026-12-25T22:56:04.059Z",
+      "fetchedAt": "2026-12-25T22:56:04.059Z",
       "data": {
         "items": [
+          {
+            "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
+            "url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
+            "at": "2026-12-25T17:17:53.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points",
+            "url": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece",
+            "at": "2026-12-25T17:01:34.000Z",
+            "src": "The Hindu Business"
+          },
           {
             "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
@@ -2795,12 +2805,6 @@
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
             "at": "2026-12-24T09:00:00.000Z",
             "src": "RBI"
-          },
-          {
-            "title": "Rupee rises 8 paise to 92.71 against U.S. dollar in early trade",
-            "url": "https://www.thehindu.com/business/Industry/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851512.ece",
-            "at": "2026-12-24T04:45:28.000Z",
-            "src": "The Hindu Business"
           },
           {
             "title": "Inheriting family gold? 7 rules every Indian family must know to avoid legal disputes and tax surprises",
@@ -3349,19 +3353,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-25T15:41:46.206Z",
-    "ok": 5,
+    "at": "2026-12-25T22:56:04.059Z",
+    "ok": 6,
     "failing": [
-      {
-        "feed": "smallSavings",
-        "since": "2026-12-24T22:55:44.617Z",
-        "runs": 2,
-        "error": "https://www.indiapost.gov.in/banking-services/savings: fetch failed"
-      },
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 44,
+        "runs": 45,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

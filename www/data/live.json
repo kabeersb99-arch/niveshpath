@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T22:56:04.059Z",
+  "updatedAt": "2026-12-26T09:03:25.667Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-25T22:56:04.059Z",
+      "fetchedAt": "2026-12-26T09:03:25.667Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-25T22:56:04.059Z",
+      "lastTriedAt": "2026-12-26T09:03:25.667Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-25T22:56:04.059Z",
+      "fetchedAt": "2026-12-26T09:03:25.667Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 147826
         }
       },
-      "lastTriedAt": "2026-12-25T22:56:04.059Z",
+      "lastTriedAt": "2026-12-26T09:03:25.667Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-25T22:56:04.059Z",
+      "fetchedAt": "2026-12-26T09:03:25.667Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -1353,8 +1353,8 @@
             "option": "Direct Growth",
             "amc": "PGIM India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 377.4011,
-            "date": "2026-12-24"
+            "nav": 377.4785,
+            "date": "2026-12-25"
           },
           {
             "code": "120837",
@@ -1393,8 +1393,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4519.7258,
-            "date": "2026-12-25"
+            "nav": 4520.6369,
+            "date": "2026-12-26"
           },
           {
             "code": "153035",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-25T22:56:04.059Z",
+      "lastTriedAt": "2026-12-26T09:03:25.667Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-25T22:56:04.059Z",
+      "lastTriedAt": "2026-12-26T09:03:25.667Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 45,
+      "failCount": 46,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-25T22:56:04.059Z",
-      "fetchedAt": "2026-12-25T22:56:04.059Z",
+      "lastTriedAt": "2026-12-26T09:03:25.667Z",
+      "fetchedAt": "2026-12-26T09:03:25.667Z",
       "data": {
         "date": "2026-12-24",
         "usdinr": 92.89
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-25T22:56:04.059Z",
-      "fetchedAt": "2026-12-25T22:56:04.059Z",
+      "lastTriedAt": "2026-12-26T09:03:25.667Z",
+      "fetchedAt": "2026-12-26T09:03:25.667Z",
       "data": {
         "drafts": [
           {
@@ -2520,10 +2520,76 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-25T22:56:04.059Z",
-      "fetchedAt": "2026-12-25T22:56:04.059Z",
+      "lastTriedAt": "2026-12-26T09:03:25.667Z",
+      "fetchedAt": "2026-12-26T09:03:25.667Z",
       "data": {
         "items": [
+          {
+            "title": "8th Pay Commission: Motilal Oswal estimates ₹2.8 lakh crore fiscal cost; Budget 2027 may offer clarity on pay revision",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-motilal-oswal-estimates-2-8-lakh-crore-fiscal-cost-budget-2027-may-offer-clarity-on-pay-revision-11798270513965.html",
+            "at": "2026-12-26T08:42:58.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Income tax case: ITAT Bangalore deletes ₹21.08 lakh expense addition for Bengaluru petrol pump owner after appeal",
+            "url": "https://www.livemint.com/money/personal-finance/income-tax-case-itat-bangalore-deletes-21-08-lakh-expense-addition-for-bengaluru-petrol-pump-owner-after-appeal-11798268613477.html",
+            "at": "2026-12-26T07:51:24.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold rate today Noida, Greater Noida, 26 December: 24 carat, 22 carat, 18 carat, 14 carat per 10 grams",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-noida-greater-noida-24-carat-22-carat-18-carat-14-carat-per-10-grams-11798264901648.html",
+            "at": "2026-12-26T06:17:00.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "BSNL, DoT pensioners: No DA arrears or shorter commutation period; check Centre's reply to 5 Lok Sabha questions",
+            "url": "https://www.livemint.com/money/personal-finance/bsnl-dot-pensioners-no-da-arrears-or-shorter-commutation-period-check-centres-reply-to-5-lok-sabha-questions-11798260522937.html",
+            "at": "2026-12-26T05:38:21.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold rate in Bengaluru today, 26 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-26-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798260221838.html",
+            "at": "2026-12-26T05:01:36.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "8th Pay Commission: DA merger vs separate payment? How two methods could change monthly salaries across pay levels 1-10",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-da-merger-vs-separate-payment-how-two-methods-could-change-monthly-salaries-across-pay-levels-110-11798254691994.html",
+            "at": "2026-12-26T04:18:15.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-banks-1-83-fitment-factor-could-raise-40-000-basic-pension-to-73-200-check-calculations-11798254886758.html",
+            "at": "2026-12-26T04:01:14.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "One Pensioner, One Portal: Centre's ₹83-crore plan to combine pension services — Features, rollout timeline and benefits",
+            "url": "https://www.livemint.com/money/personal-finance/one-pensioner-one-portal-centres-83-crore-plan-to-combine-pension-services-features-rollout-timeline-and-benefits-11798249341953.html",
+            "at": "2026-12-26T02:44:44.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "If I lend Rs 30 lakh to my daughter-in-law, will there be any income tax implications for either of us?",
+            "url": "https://economictimes.indiatimes.com/wealth/tax/if-i-lend-rs-30-lakh-to-my-daughter-in-law-will-there-be-any-income-tax-implications-for-either-of-us/articleshow/137015357.cms",
+            "at": "2026-12-26T02:40:00.000Z",
+            "src": "ET Wealth"
+          },
+          {
+            "title": "Gold, silver prices today, 26 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-26-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944523257.html",
+            "at": "2026-12-26T02:21:48.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule",
+            "url": "https://www.livemint.com/money/personal-finance/are-sbi-icici-and-hdfc-banks-open-or-closed-today-on-the-fourth-saturday-26-december-check-rbi-bank-holiday-schedule-11798245585104.html",
+            "at": "2026-12-26T01:31:28.000Z",
+            "src": "Mint Money"
+          },
           {
             "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
             "url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
@@ -2615,30 +2681,6 @@
             "src": "Mint Money"
           },
           {
-            "title": "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 25, Christmas: How much does 22k gold cost in your city?",
-            "url": "https://www.livemint.com/money/personal-finance/gold-rate-on-december-25-christmas-how-much-does-22k-gold-cost-at-tanishq-malabar-and-kalyan-jewellers-across-cities-11798174088916.html",
-            "at": "2026-12-25T05:29:32.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "How much ancestral gold jewellery can you legally own? Check income tax rules, LTCG rate in India and documents needed",
-            "url": "https://www.livemint.com/money/how-much-ancestral-gold-jewellery-can-you-legally-own-check-income-tax-rules-ltcg-rate-in-india-and-documents-needed-11798176109515.html",
-            "at": "2026-12-25T05:27:44.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "5 money things to do at right time: Buying gold, term insurance, health insurance, SIP investment, credit card shopping",
-            "url": "https://www.livemint.com/money/personal-finance/5-money-things-to-do-at-right-time-buying-gold-term-insurance-health-insurance-sip-investment-credit-card-shopping-11798174140525.html",
-            "at": "2026-12-25T05:09:43.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI's rules on refunds",
-            "url": "https://www.livemint.com/money/personal-finance/bank-of-india-cyber-incident-what-should-you-do-if-your-account-is-hit-by-cyberattack-know-rbis-rules-on-refunds-11798167636198.html",
-            "at": "2026-12-25T05:05:22.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
             "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece",
             "at": "2026-12-25T03:30:35.000Z",
@@ -2649,12 +2691,6 @@
             "url": "https://www.thehindubusinessline.com/markets/forex/rupee-may-trade-at-92-94-per-dollar-as-strong-dollar-year-end-demand-weigh-ubi/article71855490.ece",
             "at": "2026-12-25T03:07:44.000Z",
             "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-25-december-friday-24k-22k-gold-rates-999-silver-in-delhi-mumbai-kolkata-on-christmas-11798164813650.html",
-            "at": "2026-12-25T02:54:48.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Auction of State Government Securities",
@@ -2729,12 +2765,6 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
-            "url": "https://www.livemint.com/money/personal-finance/gold-prices-face-fresh-pressure-as-fed-rate-hike-bets-rise-should-indian-investors-buy-hold-or-wait-11798123336735.html",
-            "at": "2026-12-24T14:50:53.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "SEBI proposes wider automated trading curbs to prevent insider trading",
             "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-automated-trading-curbs-to-prevent-insider-trading/article71853473.ece",
             "at": "2026-12-24T14:34:58.000Z",
@@ -2781,18 +2811,6 @@
             "url": "https://www.thehindubusinessline.com/markets/nifty-sensex-fall-1-as-selling-hits-it-fmcg-before-christmas/article71852498.ece",
             "at": "2026-12-24T11:42:37.000Z",
             "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Markets tank on selling in IT, FMCG stocks; Sensex slumps 786 points",
-            "url": "https://www.thehindu.com/business/markets/markets-tank-on-selling-in-it-fmcg-stocks-sensex-slumps-786-points/article71852527.ece",
-            "at": "2026-12-24T11:32:25.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Rupee falls 21 paise to close at 93.00 against U.S. dollar",
-            "url": "https://www.thehindu.com/business/markets/rupee-falls-21-paise-to-close-at-9300-against-us-dollar/article71852443.ece",
-            "at": "2026-12-24T10:55:41.000Z",
-            "src": "The Hindu Business"
           },
           {
             "title": "Result of Underwriting Auction conducted on December 24, 2026",
@@ -2864,12 +2882,6 @@
             "title": "8th Pay Commission: Will your salary rise 10%, 20% or 33%? What Morgan Stanley and JP Morgan estimates mean",
             "url": "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-will-your-salary-rise-10-20-or-33-what-morgan-stanley-and-jp-morgan-estimates-mean/slideshow/136911855.cms",
             "at": "2026-12-21T05:47:51.000Z",
-            "src": "ET Wealth"
-          },
-          {
-            "title": "Can't repay your gold loan? 6 things you must know about bank auctions and your rights",
-            "url": "https://economictimes.indiatimes.com/wealth/borrow/cant-repay-your-gold-loan-6-things-you-must-know-about-bank-auctions-and-your-rights/slideshow/136910131.cms",
-            "at": "2026-12-21T04:13:24.000Z",
             "src": "ET Wealth"
           }
         ],
@@ -3353,13 +3365,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-25T22:56:04.059Z",
+    "at": "2026-12-26T09:03:25.667Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 45,
+        "runs": 46,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

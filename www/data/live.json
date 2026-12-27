@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T15:18:30.873Z",
+  "updatedAt": "2026-12-27T22:16:58.957Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-27T15:18:30.873Z",
+      "fetchedAt": "2026-12-27T22:16:58.957Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-27T15:18:30.873Z",
+      "lastTriedAt": "2026-12-27T22:16:58.957Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-27T15:18:30.873Z",
+      "fetchedAt": "2026-12-27T22:16:58.957Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 147826
         }
       },
-      "lastTriedAt": "2026-12-27T15:18:30.873Z",
+      "lastTriedAt": "2026-12-27T22:16:58.957Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-27T15:18:30.873Z",
+      "fetchedAt": "2026-12-27T22:16:58.957Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-27T15:18:30.873Z",
+      "lastTriedAt": "2026-12-27T22:16:58.957Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-27T15:18:30.873Z",
+      "lastTriedAt": "2026-12-27T22:16:58.957Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 50,
+      "failCount": 51,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-27T15:18:30.873Z",
-      "fetchedAt": "2026-12-27T15:18:30.873Z",
+      "lastTriedAt": "2026-12-27T22:16:58.957Z",
+      "fetchedAt": "2026-12-27T22:16:58.957Z",
       "data": {
         "date": "2026-12-24",
         "usdinr": 92.89
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-27T15:18:30.873Z",
-      "fetchedAt": "2026-12-27T15:18:30.873Z",
+      "lastTriedAt": "2026-12-27T22:16:58.957Z",
+      "fetchedAt": "2026-12-27T22:16:58.957Z",
       "data": {
         "drafts": [
           {
@@ -2520,15 +2520,51 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-27T15:18:30.873Z",
-      "fetchedAt": "2026-12-27T15:18:30.873Z",
+      "lastTriedAt": "2026-12-27T22:16:58.957Z",
+      "fetchedAt": "2026-12-27T22:16:58.957Z",
       "data": {
         "items": [
+          {
+            "title": "Equity, debt and gold: How should you divide your investment portfolio in 2027? Here's what investors need to know",
+            "url": "https://www.livemint.com/money/personal-finance/equity-debt-gold-how-should-you-divide-your-investment-portfolio-in-2027-a-guide-to-asset-allocation-for-invest-11798040443472.html",
+            "at": "2026-12-27T17:58:37.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Studying abroad? Hidden forex fees, ATM charges and rupee billing are draining Indian students’ budgets—how to beat them",
+            "url": "https://www.livemint.com/money/studying-abroad-hidden-forex-fees-atm-charges-and-rupee-billing-are-draining-indian-students-budgets-how-to-beat-them-11798389017205.html",
+            "at": "2026-12-27T17:32:15.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold falls 16%, silver drops 41% in 2026: What drove the sharp correction in metal prices and what investors should know",
+            "url": "https://www.livemint.com/money/personal-finance/gold-falls-16-silver-drops-41-in-2026-what-drove-the-sharp-correction-in-metal-prices-and-what-investors-should-know-11798390084235.html",
+            "at": "2026-12-27T16:52:42.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Terminated for poor performance, stripped of pension: Why 1999 sacking ended in major setback for United India Insurance",
+            "url": "https://www.livemint.com/money/terminated-for-poor-performance-stripped-of-pension-why-1999-sacking-ended-in-major-setback-for-united-india-insurance-11798386234515.html",
+            "at": "2026-12-27T16:40:51.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold vs copper in 2027: How should investors navigate commodities as US interest rates threaten precious metal prices?",
+            "url": "https://www.livemint.com/money/personal-finance/gold-vs-copper-in-2027-how-should-investors-navigate-commodities-as-us-interest-rates-threaten-precious-metal-prices-11798383033769.html",
+            "at": "2026-12-27T15:57:34.000Z",
+            "src": "Mint Money"
+          },
           {
             "title": "Gold or silver in 2027? Retail investors pick gold, but Wall Street sees silver prices gaining more next year",
             "url": "https://www.livemint.com/money/personal-finance/gold-or-silver-in-2027-retail-investors-pick-gold-but-wall-street-sees-silver-prices-gaining-more-next-year-11798379503774.html",
             "at": "2026-12-27T13:54:44.000Z",
             "src": "Mint Money"
+          },
+          {
+            "title": "Gold may rebound next year after sharp correction in 2026, say experts",
+            "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
+            "at": "2026-12-27T13:21:01.000Z",
+            "src": "BusinessLine Markets"
           },
           {
             "title": "Gold ETFs attract record ₹58,476 crore in 2026: How retail investors can buy, sell and choose a gold ETF in India?",
@@ -2573,12 +2609,6 @@
             "src": "Mint Money"
           },
           {
-            "title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
-            "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
-            "at": "2026-12-27T06:11:10.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "8th Pay Commission: Check projected basic salary across Levels 1-18 under 5 fitment factor scenarios for govt staff",
             "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-check-projected-basic-salary-across-levels-1-18-under-5-fitment-factor-scenarios-for-govt-staff-11798341965541.html",
             "at": "2026-12-27T03:53:08.000Z",
@@ -2589,30 +2619,6 @@
             "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
             "at": "2026-12-27T03:13:23.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Gold rate in Bengaluru today, 27 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
-            "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-27-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798334523268.html",
-            "at": "2026-12-27T02:21:50.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Gold, silver prices today, 27 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-27-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944516503.html",
-            "at": "2026-12-27T01:13:08.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Paid your loan but still getting recovery calls? RBI study flags five banking failures affecting customers",
-            "url": "https://www.livemint.com/money/paid-your-loan-but-still-getting-recovery-calls-rbi-study-flags-five-banking-failures-affecting-customers-11798298036163.html",
-            "at": "2026-12-26T15:38:59.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Extra time to repay gold loans? Lenders approach RBI for 2-year extension as falling prices trigger margin calls",
-            "url": "https://www.livemint.com/money/extra-time-to-repay-gold-loans-lenders-approach-rbi-for-2-year-extension-as-falling-prices-trigger-margin-calls-11798297007484.html",
-            "at": "2026-12-26T15:17:01.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Today’s Gold Rate in India: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
@@ -2727,12 +2733,6 @@
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
             "at": "2026-12-24T17:05:00.000Z",
             "src": "RBI"
-          },
-          {
-            "title": "Food inflation broadens as price pressures spread across states: RBI",
-            "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
-            "at": "2026-12-24T16:50:51.000Z",
-            "src": "The Hindu Business"
           },
           {
             "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
@@ -3305,13 +3305,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-27T15:18:30.873Z",
+    "at": "2026-12-27T22:16:58.957Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 50,
+        "runs": 51,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

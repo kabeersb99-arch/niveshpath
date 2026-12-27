@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T21:50:35.774Z",
+  "updatedAt": "2026-12-27T09:26:39.311Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-26T21:50:35.774Z",
+      "fetchedAt": "2026-12-27T09:26:39.311Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-26T21:50:35.774Z",
+      "lastTriedAt": "2026-12-27T09:26:39.311Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-26T21:50:35.774Z",
+      "fetchedAt": "2026-12-27T09:26:39.311Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 147826
         }
       },
-      "lastTriedAt": "2026-12-26T21:50:35.774Z",
+      "lastTriedAt": "2026-12-27T09:26:39.311Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-26T21:50:35.774Z",
+      "fetchedAt": "2026-12-27T09:26:39.311Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-26T21:50:35.774Z",
+      "lastTriedAt": "2026-12-27T09:26:39.311Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-26T21:50:35.774Z",
+      "lastTriedAt": "2026-12-27T09:26:39.311Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 48,
+      "failCount": 49,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-26T21:50:35.774Z",
-      "fetchedAt": "2026-12-26T21:50:35.774Z",
+      "lastTriedAt": "2026-12-27T09:26:39.311Z",
+      "fetchedAt": "2026-12-27T09:26:39.311Z",
       "data": {
         "date": "2026-12-24",
         "usdinr": 92.89
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-26T21:50:35.774Z",
-      "fetchedAt": "2026-12-26T21:50:35.774Z",
+      "lastTriedAt": "2026-12-27T09:26:39.311Z",
+      "fetchedAt": "2026-12-27T09:26:39.311Z",
       "data": {
         "drafts": [
           {
@@ -2520,10 +2520,52 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-26T21:50:35.774Z",
-      "fetchedAt": "2026-12-26T21:50:35.774Z",
+      "lastTriedAt": "2026-12-27T09:26:39.311Z",
+      "fetchedAt": "2026-12-27T09:26:39.311Z",
       "data": {
         "items": [
+          {
+            "title": "Today’s Gold Rate in India December 27: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru (Metro Cities)",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-27-2026/article71861541.ece",
+            "at": "2026-12-27T08:25:33.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "RBI study flags 5 major banking service failures as customers face problems even after loan repayment",
+            "url": "https://www.livemint.com/money/personal-finance/rbi-study-flags-5-major-banking-service-failures-as-customers-face-problems-even-after-loan-repayment-11798353112583.html",
+            "at": "2026-12-27T06:48:55.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+            "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
+            "at": "2026-12-27T06:11:10.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission: Check projected basic salary across Levels 1-18 under 5 fitment factor scenarios for govt staff",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-check-projected-basic-salary-across-levels-1-18-under-5-fitment-factor-scenarios-for-govt-staff-11798341965541.html",
+            "at": "2026-12-27T03:53:08.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+            "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+            "at": "2026-12-27T03:13:23.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "Gold rate in Bengaluru today, 27 December: Check 24K, 22K and 18K prices per 10 grams, plus weekly trend for gold buyers",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-27-december-check-24k-22k-and-18k-prices-per-10-grams-plus-weekly-trend-for-gold-buyers-11798334523268.html",
+            "at": "2026-12-27T02:21:50.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold, silver prices today, 27 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-27-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944516503.html",
+            "at": "2026-12-27T01:13:08.000Z",
+            "src": "Mint Money"
+          },
           {
             "title": "Paid your loan but still getting recovery calls? RBI study flags five banking failures affecting customers",
             "url": "https://www.livemint.com/money/paid-your-loan-but-still-getting-recovery-calls-rbi-study-flags-five-banking-failures-affecting-customers-11798298036163.html",
@@ -2579,46 +2621,16 @@
             "src": "Mint Money"
           },
           {
-            "title": "8th Pay Commission: DA merger vs separate payment? How two methods could change monthly salaries across pay levels 1-10",
-            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-da-merger-vs-separate-payment-how-two-methods-could-change-monthly-salaries-across-pay-levels-110-11798254691994.html",
-            "at": "2026-12-26T04:18:15.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "8th Pay Commission: Axis Bank's 1.83 fitment factor could raise ₹40,000 basic pension to ₹73,200; check calculations",
-            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-banks-1-83-fitment-factor-could-raise-40-000-basic-pension-to-73-200-check-calculations-11798254886758.html",
-            "at": "2026-12-26T04:01:14.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "One Pensioner, One Portal: Centre's ₹83-crore plan to combine pension services — Features, rollout timeline and benefits",
-            "url": "https://www.livemint.com/money/personal-finance/one-pensioner-one-portal-centres-83-crore-plan-to-combine-pension-services-features-rollout-timeline-and-benefits-11798249341953.html",
-            "at": "2026-12-26T02:44:44.000Z",
-            "src": "Mint Money"
+            "title": "How gold and silver performed in 2026 and what will shape demand in 2027",
+            "url": "https://www.thehindubusinessline.com/markets/gold/how-gold-and-silver-performed-in-2026-and-what-will-shape-demand-in-2027/article71857345.ece",
+            "at": "2026-12-26T04:29:40.000Z",
+            "src": "BusinessLine Markets"
           },
           {
             "title": "If I lend Rs 30 lakh to my daughter-in-law, will there be any income tax implications for either of us?",
             "url": "https://economictimes.indiatimes.com/wealth/tax/if-i-lend-rs-30-lakh-to-my-daughter-in-law-will-there-be-any-income-tax-implications-for-either-of-us/articleshow/137015357.cms",
             "at": "2026-12-26T02:40:00.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "Gold, silver prices today, 26 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-26-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797944523257.html",
-            "at": "2026-12-26T02:21:48.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Are SBI, ICICI and HDFC banks open or closed today on the fourth Saturday, 26 December? Check RBI bank holiday schedule",
-            "url": "https://www.livemint.com/money/personal-finance/are-sbi-icici-and-hdfc-banks-open-or-closed-today-on-the-fourth-saturday-26-december-check-rbi-bank-holiday-schedule-11798245585104.html",
-            "at": "2026-12-26T01:31:28.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
-            "url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
-            "at": "2026-12-25T17:17:53.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Markets snap second-day slide amid sharp fall in crude oil prices; Sensex up 134 points",
@@ -2723,40 +2735,16 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "RBI sells $23.8 billion net in spot forex market in October",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rbi-sells-238-billion-net-in-spot-forex-market-in-october/article71854138.ece",
-            "at": "2026-12-24T16:35:38.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-            "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
-            "at": "2026-12-24T16:27:19.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
             "at": "2026-12-24T16:25:00.000Z",
             "src": "RBI"
           },
           {
-            "title": "Metal company stocks outperform Nifty on better prospects",
-            "url": "https://www.thehindubusinessline.com/markets/metal-company-stocks-outperform-nifty-on-better-prospects/article71852433.ece",
-            "at": "2026-12-24T15:34:14.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "Government Stock - Full Auction Results",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
             "at": "2026-12-24T15:25:00.000Z",
             "src": "RBI"
-          },
-          {
-            "title": "ER&D firm Quest Global files papers for ₹10,766-crore IPO",
-            "url": "https://www.thehindubusinessline.com/markets/erd-firm-quest-global-files-papers-for-10766-crore-ipo/article71853593.ece",
-            "at": "2026-12-24T14:52:13.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "Government Stock - Auction Results: Cut-off",
@@ -3317,13 +3305,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-26T21:50:35.774Z",
+    "at": "2026-12-27T09:26:39.311Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 48,
+        "runs": 49,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

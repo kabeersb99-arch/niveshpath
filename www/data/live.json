@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-28T18:58:54.465Z",
+  "updatedAt": "2026-12-29T01:55:15.584Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-28T18:58:54.465Z",
+      "fetchedAt": "2026-12-29T01:55:15.584Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,20 +54,20 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-28T18:58:54.465Z",
+      "lastTriedAt": "2026-12-29T01:55:15.584Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-28T18:58:54.465Z",
+      "fetchedAt": "2026-12-29T01:55:15.584Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
       "url": "https://ibjarates.com/",
       "data": {
-        "date": "2026-12-29",
+        "date": "2026-12-28",
         "gold999": 124745,
         "gold995": 124246,
         "gold916": 114266,
@@ -78,21 +78,16 @@
         "am": {
           "gold999": 124728,
           "silver999": 146746
-        },
-        "prev": {
-          "date": "2026-12-24",
-          "gold999": 125452,
-          "silver999": 147800
         }
       },
-      "lastTriedAt": "2026-12-28T18:58:54.465Z",
+      "lastTriedAt": "2026-12-29T01:55:15.584Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-28T18:58:54.465Z",
+      "fetchedAt": "2026-12-29T01:55:15.584Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -498,8 +493,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.7272,
-            "date": "2026-12-24"
+            "nav": 7.6685,
+            "date": "2026-12-28"
           },
           {
             "code": "154209",
@@ -508,8 +503,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.6973,
-            "date": "2026-12-24"
+            "nav": 7.6384,
+            "date": "2026-12-28"
           },
           {
             "code": "152980",
@@ -1588,8 +1583,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 15.0246,
-            "date": "2026-12-24"
+            "nav": 15.09,
+            "date": "2026-12-28"
           },
           {
             "code": "118581",
@@ -2036,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-28T18:58:54.465Z",
+      "lastTriedAt": "2026-12-29T01:55:15.584Z",
       "failCount": 0
     },
     "yields": {
@@ -2047,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-28T18:58:54.465Z",
+      "lastTriedAt": "2026-12-29T01:55:15.584Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2229,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 53,
+      "failCount": 54,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2241,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-28T18:58:54.465Z",
-      "fetchedAt": "2026-12-28T18:58:54.465Z",
+      "lastTriedAt": "2026-12-29T01:55:15.584Z",
+      "fetchedAt": "2026-12-29T01:55:15.584Z",
       "data": {
         "date": "2026-12-28",
         "usdinr": 93.5
@@ -2257,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-28T18:58:54.465Z",
-      "fetchedAt": "2026-12-28T18:58:54.465Z",
+      "lastTriedAt": "2026-12-29T01:55:15.584Z",
+      "fetchedAt": "2026-12-29T01:55:15.584Z",
       "data": {
         "drafts": [
           {
@@ -2525,15 +2520,27 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-28T18:58:54.465Z",
-      "fetchedAt": "2026-12-28T18:58:54.465Z",
+      "lastTriedAt": "2026-12-29T01:55:15.584Z",
+      "fetchedAt": "2026-12-29T01:55:15.584Z",
       "data": {
         "items": [
+          {
+            "title": "Sensex today | Stock Market Live: Stock to buy today: Allied Blenders and Distillers (₹835.80)",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
+            "at": "2026-12-29T01:08:31.000Z",
+            "src": "BusinessLine Markets"
+          },
           {
             "title": "8th Pay Commission: Centre clarifies whether pensioners will get revised pension; here's what retirees should know",
             "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-centre-clarifies-whether-pensioners-will-get-revised-pension-heres-what-retirees-should-know-11798479512640.html",
             "at": "2026-12-28T18:10:20.000Z",
             "src": "Mint Money"
+          },
+          {
+            "title": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
+            "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
+            "at": "2026-12-28T18:01:56.000Z",
+            "src": "The Hindu Business"
           },
           {
             "title": "Auction of Government of India Dated Securities",
@@ -2755,12 +2762,6 @@
             "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
             "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71863945.ece",
             "at": "2026-12-28T04:42:29.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Gold drops as investors track impact of rising West Asia tensions",
-            "url": "https://www.thehindubusinessline.com/markets/gold/gold-drops-as-investors-track-impact-of-rising-west-asia-tensions/article71863884.ece",
-            "at": "2026-12-28T03:40:51.000Z",
             "src": "BusinessLine Markets"
           },
           {
@@ -3294,13 +3295,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-28T18:58:54.465Z",
+    "at": "2026-12-29T01:55:15.584Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 53,
+        "runs": 54,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

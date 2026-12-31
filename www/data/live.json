@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T23:38:29.114Z",
+  "updatedAt": "2026-12-31T09:51:03.288Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-30T23:38:29.114Z",
+      "fetchedAt": "2026-12-31T09:51:03.288Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,40 +54,45 @@
           }
         }
       ],
-      "lastTriedAt": "2026-12-30T23:38:29.114Z",
+      "lastTriedAt": "2026-12-31T09:51:03.288Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-30T23:38:29.114Z",
+      "fetchedAt": "2026-12-31T09:51:03.288Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
       "url": "https://ibjarates.com/",
       "data": {
-        "date": "2026-12-30",
-        "gold999": 122846,
-        "gold995": 122354,
-        "gold916": 112527,
-        "gold750": 92135,
-        "gold585": 71865,
-        "silver999": 144230,
-        "session": "PM",
+        "date": "2026-12-31",
+        "gold999": 123791,
+        "gold995": 123295,
+        "gold916": 113393,
+        "gold750": 92843,
+        "gold585": 72418,
+        "silver999": 147008,
+        "session": "AM",
         "am": {
-          "gold999": 123766,
-          "silver999": 145860
+          "gold999": 123791,
+          "silver999": 147008
+        },
+        "prev": {
+          "date": "2026-12-30",
+          "gold999": 122846,
+          "silver999": 144230
         }
       },
-      "lastTriedAt": "2026-12-30T23:38:29.114Z",
+      "lastTriedAt": "2026-12-31T09:51:03.288Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2026-12-30T23:38:29.114Z",
+      "fetchedAt": "2026-12-31T09:51:03.288Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -123,8 +128,8 @@
             "option": "",
             "amc": "Angel One Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 11.6082,
-            "date": "2026-12-29"
+            "nav": 11.4588,
+            "date": "2026-12-30"
           },
           {
             "code": "113434",
@@ -353,8 +358,8 @@
             "option": "",
             "amc": "Zerodha CASE Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 19.4967,
-            "date": "2026-12-29"
+            "nav": 19.2424,
+            "date": "2026-12-30"
           },
           {
             "code": "120546",
@@ -483,8 +488,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 53.8882,
-            "date": "2026-12-29"
+            "nav": 53.3744,
+            "date": "2026-12-30"
           },
           {
             "code": "154208",
@@ -573,8 +578,8 @@
             "option": "Growth",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.5712,
-            "date": "2026-12-29"
+            "nav": 8.4607,
+            "date": "2026-12-30"
           },
           {
             "code": "154297",
@@ -583,8 +588,8 @@
             "option": "IDCW",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.5712,
-            "date": "2026-12-29"
+            "nav": 8.4607,
+            "date": "2026-12-30"
           },
           {
             "code": "154298",
@@ -593,8 +598,8 @@
             "option": "Growth",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.5467,
-            "date": "2026-12-29"
+            "nav": 8.4364,
+            "date": "2026-12-30"
           },
           {
             "code": "154296",
@@ -603,8 +608,8 @@
             "option": "IDCW",
             "amc": "HSBC Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.5467,
-            "date": "2026-12-29"
+            "nav": 8.4364,
+            "date": "2026-12-30"
           },
           {
             "code": "120685",
@@ -803,8 +808,8 @@
             "option": "Growth",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.4533,
-            "date": "2026-12-29"
+            "nav": 8.3333,
+            "date": "2026-12-30"
           },
           {
             "code": "154726",
@@ -813,8 +818,8 @@
             "option": "IDCW",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.4533,
-            "date": "2026-12-29"
+            "nav": 8.3333,
+            "date": "2026-12-30"
           },
           {
             "code": "154724",
@@ -823,8 +828,8 @@
             "option": "Growth",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.4424,
-            "date": "2026-12-29"
+            "nav": 8.3224,
+            "date": "2026-12-30"
           },
           {
             "code": "154728",
@@ -833,8 +838,8 @@
             "option": "IDCW",
             "amc": "Shriram Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 8.4425,
-            "date": "2026-12-29"
+            "nav": 8.3225,
+            "date": "2026-12-30"
           },
           {
             "code": "152287",
@@ -1843,8 +1848,8 @@
             "option": "",
             "amc": "Angel One Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 5.7202,
-            "date": "2026-12-29"
+            "nav": 5.566,
+            "date": "2026-12-30"
           },
           {
             "code": "150610",
@@ -2013,8 +2018,8 @@
             "option": "",
             "amc": "Zerodha CASE Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 14.9473,
-            "date": "2026-12-29"
+            "nav": 14.5376,
+            "date": "2026-12-30"
           }
         ],
         "newSchemes": [
@@ -2031,7 +2036,7 @@
           }
         ]
       },
-      "lastTriedAt": "2026-12-30T23:38:29.114Z",
+      "lastTriedAt": "2026-12-31T09:51:03.288Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2047,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2026-12-30T23:38:29.114Z",
+      "lastTriedAt": "2026-12-31T09:51:03.288Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2229,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 60,
+      "failCount": 61,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2241,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-30T23:38:29.114Z",
-      "fetchedAt": "2026-12-30T23:38:29.114Z",
+      "lastTriedAt": "2026-12-31T09:51:03.288Z",
+      "fetchedAt": "2026-12-31T09:51:03.288Z",
       "data": {
         "date": "2026-12-30",
         "usdinr": 93.68
@@ -2252,8 +2257,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-30T23:38:29.114Z",
-      "fetchedAt": "2026-12-30T23:38:29.114Z",
+      "lastTriedAt": "2026-12-31T09:51:03.288Z",
+      "fetchedAt": "2026-12-31T09:51:03.288Z",
       "data": {
         "drafts": [
           {
@@ -2520,10 +2525,160 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2026-12-30T23:38:29.114Z",
-      "fetchedAt": "2026-12-30T23:38:29.114Z",
+      "lastTriedAt": "2026-12-31T09:51:03.288Z",
+      "fetchedAt": "2026-12-31T09:51:03.288Z",
       "data": {
         "items": [
+          {
+            "title": "Foreign Direct Investment – Digitisation and Retrieval of Old Records",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295",
+            "at": "2026-12-31T14:25:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+            "at": "2026-12-31T13:15:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
+            "at": "2026-12-31T11:25:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Underwriting Auction for sale of Government Securities for 36,000 crore on January 01, 2027",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64292",
+            "at": "2026-12-31T11:10:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Scheduled Banks’ Statement of Position in India as on December 15, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
+            "at": "2026-12-31T10:40:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
+            "at": "2026-12-31T10:20:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "Sensex today | Stock Market Live: Sensex up 400 points, Nifty near 25,200 on 2026's final trading day",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
+            "at": "2026-12-31T09:28:33.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Gold-silver passive FoF funds vs separate gold and silver ETFs: Where should you put money in 2027? Check returns, costs",
+            "url": "https://www.livemint.com/money/personal-finance/goldsilver-passive-fof-funds-vs-separate-gold-and-silver-etfs-where-should-you-put-money-in-2027-check-returns-costs-11798703267526.html",
+            "at": "2026-12-31T09:09:56.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Money Market Operations as on December 30, 2026",
+            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289",
+            "at": "2026-12-31T09:00:00.000Z",
+            "src": "RBI"
+          },
+          {
+            "title": "HSBC MF bets on earnings, bond income in 2027",
+            "url": "https://www.thehindubusinessline.com/markets/hsbc-mf-bets-on-earnings-bond-income-in-2027/article71875946.ece",
+            "at": "2026-12-31T08:45:29.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission: Is unions' demand for 3.833 fitment factor realistic? Here's what govt's fiscal headroom reveals",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-is-unions-demand-for-3-833-fitment-factor-realistic-heres-what-govts-fiscal-headroom-reveals-11798697956022.html",
+            "at": "2026-12-31T08:12:49.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Today’s Gold Rate in India December 31: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-31-2026/article71875872.ece",
+            "at": "2026-12-31T08:06:57.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Today’s Gold Rate in India December 31: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-31-2026/article71875871.ece",
+            "at": "2026-12-31T08:06:48.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Nifty tops 25,200, Sensex up 542 points",
+            "url": "https://www.thehindubusinessline.com/markets/nifty-tops-25200-sensex-up-542-points/article71875861.ece",
+            "at": "2026-12-31T08:02:37.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "RBI likely tapped $5 bn of FX swaps to ease cash crunch and hedging costs, bankers say",
+            "url": "https://www.thehindubusinessline.com/markets/forex/rbi-likely-tapped-5-bn-of-fx-swaps-to-ease-cash-crunch-and-hedging-costs-bankers-say/article71875403.ece",
+            "at": "2026-12-31T05:34:25.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission report delay likely: Mishra seeks January 2026 salary revision, 3.833 fitment factor and arrears",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-report-delay-likely-mishra-seeks-january-2026-salary-revision-3-833-fitment-factor-and-arrears-11798657015108.html",
+            "at": "2026-12-31T05:18:12.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Bank holidays in 2027: Check RBI holiday calendar from January to December, with dates, festivals and regional closures",
+            "url": "https://www.livemint.com/money/personal-finance/bank-holidays-in-2027-check-rbi-holiday-calendar-from-january-to-december-with-dates-festivals-and-regional-closures-11798690101750.html",
+            "at": "2026-12-31T05:13:53.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-14-paise-to-9385-against-us-dollar-in-early-trade/article71875292.ece",
+            "at": "2026-12-31T04:24:46.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Rupee falls 14 paise to 93.85 against U.S. dollar",
+            "url": "https://www.thehindu.com/business/markets/rupee-falls-14-paise-to-9385-against-us-dollar/article71875291.ece",
+            "at": "2026-12-31T04:20:01.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "Sensex, Nifty open higher; Hindalco jumps nearly 4%",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece",
+            "at": "2026-12-31T04:10:16.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Gold, silver prices today, 31 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+            "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-31-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11798590552662.html",
+            "at": "2026-12-31T03:52:42.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold loan vs personal loan in 2026: Which saved you more money on a ₹1 lakh loan?",
+            "url": "https://economictimes.indiatimes.com/wealth/borrow/gold-loan-vs-personal-loan-cost-comparison-2026/slideshow/137187102.cms",
+            "at": "2026-12-31T03:27:33.000Z",
+            "src": "ET Wealth"
+          },
+          {
+            "title": "Gold rate today Tanishq vs Malabar vs Kalyan vs Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city",
+            "url": "https://www.livemint.com/money/personal-finance/gold-rate-today-tanishq-vs-malabar-vs-kalyan-vs-joyalukkas-december-31-new-years-eve-check-22k-gold-cost-in-your-city-11798684846537.html",
+            "at": "2026-12-31T03:17:15.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "India’s household debt climbs to 45.9% of GDP; RBI warns of multiple loans and pressure on borrowers’ repayment capacity",
+            "url": "https://www.livemint.com/money/personal-finance/indias-household-debt-climbs-to-45-9-of-gdp-rbi-warns-of-multiple-loans-and-pressure-on-borrowers-repayment-capacity-11798684613160.html",
+            "at": "2026-12-31T02:52:40.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Gold set for worst year since 2013 as war and rate hikes bite",
+            "url": "https://www.thehindubusinessline.com/markets/gold/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/article71875108.ece",
+            "at": "2026-12-31T02:16:28.000Z",
+            "src": "BusinessLine Markets"
+          },
           {
             "title": "Taking a gold loan? 5 things to check before pledging family jewellery, from loan interest rates to repayment rules",
             "url": "https://www.livemint.com/money/personal-finance/taking-a-gold-loan-5-things-to-check-before-pledging-family-jewellery-from-loan-interest-rates-to-repayment-rules-11798650326111.html",
@@ -2535,6 +2690,18 @@
             "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-level-10-employees-may-get-35-000-hra-check-fitment-factor-calculations-and-rates-11798649398260.html",
             "at": "2026-12-30T16:54:16.000Z",
             "src": "Mint Money"
+          },
+          {
+            "title": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece",
+            "at": "2026-12-30T16:45:51.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI",
+            "url": "https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece",
+            "at": "2026-12-30T16:40:53.000Z",
+            "src": "BusinessLine Markets"
           },
           {
             "title": "2026: SEBI loosens the reins for easier business",
@@ -2567,22 +2734,10 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI",
-            "url": "https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece",
-            "at": "2026-12-30T15:31:54.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "Treasury Bills: Full Auction Result",
             "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64287",
             "at": "2026-12-30T14:45:00.000Z",
             "src": "RBI"
-          },
-          {
-            "title": "SEBI tightens norms for employees’ property transactions",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-tightens-norms-for-employees-property-transactions/article71872929.ece",
-            "at": "2026-12-30T14:42:06.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "Income tax alert! Govt decides to extend last date for filing declarations under FAST-DS 2026 - check new deadline",
@@ -2609,94 +2764,10 @@
             "src": "The Hindu Business"
           },
           {
-            "title": "GIFT City’s treasury business surges 131% in a year; Bosch, AdaniConneX, NMDC among fresh entrants",
-            "url": "https://www.thehindubusinessline.com/markets/gift-citys-treasury-business-surges-131-in-a-year-bosch-adaniconnex-nmdc-among-fresh-entrants/article71871282.ece",
-            "at": "2026-12-30T12:31:56.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece",
-            "at": "2026-12-30T11:57:31.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
             "url": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece",
             "at": "2026-12-30T11:22:36.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-30th-december-2026/article71869139.ece",
-            "at": "2026-12-30T10:59:15.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Rupee falls 5 paise to close at 93.68 against US dollar",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872415.ece",
-            "at": "2026-12-30T10:48:28.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "IPO listing highlights: Supreet Chemicals, Sagar Defence, Krishna Buildspace shares end listing day at mixed levels",
-            "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-sagar-defence-engineering-krishna-buildspace-ipo-listing-and-share-live-updates-dec-30/article71871333.ece",
-            "at": "2026-12-30T10:46:08.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
-            "at": "2026-12-30T10:20:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Sensex falls 277 points, Nifty slips below 25,200 as markets reverse morning gains",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-falls-277-points-nifty-slips-below-25200-as-markets-reverse-morning-gains/article71871841.ece",
-            "at": "2026-12-30T10:01:04.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "SEBI's big mutual fund changes in 2026: New rules on costs, schemes and investor protection; what could change in 2027?",
-            "url": "https://www.livemint.com/money/personal-finance/sebis-big-mutual-fund-changes-in-2026-new-rules-on-costs-schemes-and-investor-protection-what-could-change-in-2027-11798620033149.html",
-            "at": "2026-12-30T09:57:24.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "SEBI tightens rules on employees’ property transactions",
-            "url": "https://www.thehindubusinessline.com/markets/sebi-tightens-rules-on-employees-property-transactions/article71872021.ece",
-            "at": "2026-12-30T09:47:33.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Gold could rally 20% or tumble 15% in 2027: World Gold Council",
-            "url": "https://www.thehindubusinessline.com/markets/gold/gold-could-rally-20-or-tumble-15-in-2027-world-gold-council/article71871867.ece",
-            "at": "2026-12-30T09:17:32.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Silver outlook for 2027: Why do analysts expect volatility?",
-            "url": "https://www.thehindubusinessline.com/markets/gold/silver-outlook-for-2027-why-do-analysts-expect-volatility/article71871896.ece",
-            "at": "2026-12-30T09:14:10.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Money Market Operations as on December 29, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
-            "at": "2026-12-30T09:00:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "Small savings scheme interest rates Jan-Mar 2027: Will Finance Ministry announce PPF, SCSS, NSC rates by 31 December?",
-            "url": "https://www.livemint.com/money/personal-finance/small-savings-scheme-interest-rates-jan-mar-2027-will-finance-ministry-announce-ppf-scss-nsc-rates-by-31-december-11798611932498.html",
-            "at": "2026-12-30T07:23:31.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Is ₹1 crore enough for retirement in India? IIT Madras professor explains how inflation can push your needs to ₹4 crore",
-            "url": "https://www.livemint.com/money/personal-finance/is-1-crore-enough-for-retirement-in-india-iit-madras-professor-explains-how-inflation-can-push-your-needs-to-4-crore-11798612600291.html",
-            "at": "2026-12-30T07:01:29.000Z",
-            "src": "Mint Money"
           },
           {
             "title": "Income tax changes in 2026: 5 major updates taxpayers should know",
@@ -2721,36 +2792,6 @@
             "url": "https://economictimes.indiatimes.com/wealth/borrow/rbi-gold-loan-rules-2026-valuation-loan-limits-repayment/slideshow/137157840.cms",
             "at": "2026-12-30T03:58:29.000Z",
             "src": "ET Wealth"
-          },
-          {
-            "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-            "at": "2026-12-29T19:10:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
-            "at": "2026-12-29T19:05:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "RBI imposes monetary penalty on Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
-            "at": "2026-12-29T19:00:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "RBI imposes monetary penalty on Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
-            "at": "2026-12-29T18:55:00.000Z",
-            "src": "RBI"
-          },
-          {
-            "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
-            "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
-            "at": "2026-12-29T18:50:00.000Z",
-            "src": "RBI"
           },
           {
             "title": "RBI issues issues amended directions to curb digital frauds",
@@ -3271,13 +3312,13 @@
     }
   ],
   "health": {
-    "at": "2026-12-30T23:38:29.114Z",
+    "at": "2026-12-31T09:51:03.288Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 60,
+        "runs": 61,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

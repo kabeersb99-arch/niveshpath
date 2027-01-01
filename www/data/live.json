@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T10:13:00.404Z",
+  "updatedAt": "2027-01-01T16:39:08.990Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2027-01-01T10:13:00.404Z",
+      "fetchedAt": "2027-01-01T16:39:08.990Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,27 +54,27 @@
           }
         }
       ],
-      "lastTriedAt": "2027-01-01T10:13:00.404Z",
+      "lastTriedAt": "2027-01-01T16:39:08.990Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2027-01-01T10:13:00.404Z",
+      "fetchedAt": "2027-01-01T16:39:08.990Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
       "url": "https://ibjarates.com/",
       "data": {
         "date": "2027-01-01",
-        "gold999": 123675,
-        "gold995": 123180,
-        "gold916": 113286,
-        "gold750": 92756,
-        "gold585": 72350,
-        "silver999": 147850,
-        "session": "AM",
+        "gold999": 123841,
+        "gold995": 123345,
+        "gold916": 113438,
+        "gold750": 92881,
+        "gold585": 72447,
+        "silver999": 147825,
+        "session": "PM",
         "am": {
           "gold999": 123675,
           "silver999": 147850
@@ -85,20 +85,20 @@
           "silver999": 146462
         }
       },
-      "lastTriedAt": "2027-01-01T10:13:00.404Z",
+      "lastTriedAt": "2027-01-01T16:39:08.990Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2027-01-01T10:13:00.404Z",
+      "fetchedAt": "2027-01-01T16:39:08.990Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
       "url": "https://portal.amfiindia.com/spages/NAVAll.txt",
       "data": {
-        "asOf": "2026-12-31",
+        "asOf": "2027-01-01",
         "count": 192,
         "funds": [
           {
@@ -108,8 +108,8 @@
             "option": "GROWTH Option",
             "amc": "360 ONE Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 119.8459,
-            "date": "2026-12-31"
+            "nav": 120.53,
+            "date": "2027-01-01"
           },
           {
             "code": "115127",
@@ -168,8 +168,8 @@
             "option": "Growth",
             "amc": "Choice Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 121.6683,
-            "date": "2026-12-31"
+            "nav": 122.3724,
+            "date": "2027-01-01"
           },
           {
             "code": "151737",
@@ -178,8 +178,8 @@
             "option": "",
             "amc": "DSP Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 11.9105,
-            "date": "2026-12-31"
+            "nav": 11.9792,
+            "date": "2027-01-01"
           },
           {
             "code": "152193",
@@ -258,8 +258,8 @@
             "option": "",
             "amc": "LIC Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 110.4147,
-            "date": "2026-12-31"
+            "nav": 111.0539,
+            "date": "2027-01-01"
           },
           {
             "code": "151416",
@@ -298,8 +298,8 @@
             "option": "",
             "amc": "Quantum Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 101.3333,
-            "date": "2026-12-31"
+            "nav": 101.9234,
+            "date": "2027-01-01"
           },
           {
             "code": "111954",
@@ -328,8 +328,8 @@
             "option": "Growth",
             "amc": "The Wealth Company Mutual Fund",
             "cat": "Gold ETF",
-            "nav": 122.2806,
-            "date": "2026-12-31"
+            "nav": 122.9806,
+            "date": "2027-01-01"
           },
           {
             "code": "153337",
@@ -378,8 +378,8 @@
             "option": "Growth",
             "amc": "Angel One Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 11.1433,
-            "date": "2026-12-31"
+            "nav": 11.1624,
+            "date": "2027-01-01"
           },
           {
             "code": "153827",
@@ -388,8 +388,8 @@
             "option": "Growth",
             "amc": "Angel One Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 11.2164,
-            "date": "2026-12-31"
+            "nav": 11.2357,
+            "date": "2027-01-01"
           },
           {
             "code": "120473",
@@ -448,8 +448,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.3712,
-            "date": "2026-12-31"
+            "nav": 19.371,
+            "date": "2027-01-01"
           },
           {
             "code": "152184",
@@ -458,8 +458,8 @@
             "option": "IDCW",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.3712,
-            "date": "2026-12-31"
+            "nav": 19.371,
+            "date": "2027-01-01"
           },
           {
             "code": "152182",
@@ -468,8 +468,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.1484,
-            "date": "2026-12-31"
+            "nav": 19.1481,
+            "date": "2027-01-01"
           },
           {
             "code": "152181",
@@ -478,8 +478,8 @@
             "option": "IDCW",
             "amc": "DSP Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 19.1484,
-            "date": "2026-12-31"
+            "nav": 19.1481,
+            "date": "2027-01-01"
           },
           {
             "code": "119277",
@@ -778,8 +778,8 @@
             "option": "Growth Option",
             "amc": "Quantum Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 46.9813,
-            "date": "2026-12-31"
+            "nav": 47.0738,
+            "date": "2027-01-01"
           },
           {
             "code": "141064",
@@ -788,8 +788,8 @@
             "option": "Growth Option",
             "amc": "Quantum Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 46.1667,
-            "date": "2026-12-31"
+            "nav": 46.2575,
+            "date": "2027-01-01"
           },
           {
             "code": "119788",
@@ -908,8 +908,8 @@
             "option": "Growth",
             "amc": "The Wealth Company Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.84,
-            "date": "2026-12-31"
+            "nav": 7.862,
+            "date": "2027-01-01"
           },
           {
             "code": "154132",
@@ -918,8 +918,8 @@
             "option": "IDCW",
             "amc": "The Wealth Company Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.8398,
-            "date": "2026-12-31"
+            "nav": 7.8619,
+            "date": "2027-01-01"
           },
           {
             "code": "154133",
@@ -928,8 +928,8 @@
             "option": "Growth",
             "amc": "The Wealth Company Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.8084,
-            "date": "2026-12-31"
+            "nav": 7.8302,
+            "date": "2027-01-01"
           },
           {
             "code": "154134",
@@ -938,8 +938,8 @@
             "option": "IDCW",
             "amc": "The Wealth Company Mutual Fund",
             "cat": "Gold fund of funds",
-            "nav": 7.8082,
-            "date": "2026-12-31"
+            "nav": 7.8301,
+            "date": "2027-01-01"
           },
           {
             "code": "153340",
@@ -1018,8 +1018,8 @@
             "option": "GROWTH Option",
             "amc": "360 ONE Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2214.6127,
-            "date": "2026-12-31"
+            "nav": 2215.4883,
+            "date": "2027-01-01"
           },
           {
             "code": "154051",
@@ -1088,8 +1088,8 @@
             "option": "Growth",
             "amc": "Bank of India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3336.7357,
-            "date": "2026-12-31"
+            "nav": 3338.2603,
+            "date": "2027-01-01"
           },
           {
             "code": "119415",
@@ -1108,8 +1108,8 @@
             "option": "GROWTH OPTION",
             "amc": "Canara Robeco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3471.2289,
-            "date": "2026-12-31"
+            "nav": 3472.9197,
+            "date": "2027-01-01"
           },
           {
             "code": "154011",
@@ -1138,8 +1138,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4143.498,
-            "date": "2026-12-31"
+            "nav": 4145.3023,
+            "date": "2027-01-01"
           },
           {
             "code": "140196",
@@ -1318,8 +1318,8 @@
             "option": "Growth",
             "amc": "Mahindra Manulife Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1887.2292,
-            "date": "2026-12-31"
+            "nav": 1888.0497,
+            "date": "2027-01-01"
           },
           {
             "code": "118859",
@@ -1388,8 +1388,8 @@
             "option": "Growth Option",
             "amc": "Quantum Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 38.4178,
-            "date": "2026-12-31"
+            "nav": 38.4333,
+            "date": "2027-01-01"
           },
           {
             "code": "119800",
@@ -1438,8 +1438,8 @@
             "option": "Growth",
             "amc": "The Wealth Company Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1081.5375,
-            "date": "2026-12-31"
+            "nav": 1082.0423,
+            "date": "2027-01-01"
           },
           {
             "code": "148841",
@@ -1498,8 +1498,8 @@
             "option": "GROWTH Option",
             "amc": "360 ONE Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 14.3929,
-            "date": "2026-12-31"
+            "nav": 14.3733,
+            "date": "2027-01-01"
           },
           {
             "code": "119648",
@@ -1518,8 +1518,8 @@
             "option": "Growth",
             "amc": "Angel One Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 10.4335,
-            "date": "2026-12-31"
+            "nav": 10.4193,
+            "date": "2027-01-01"
           },
           {
             "code": "149373",
@@ -1568,8 +1568,8 @@
             "option": "Growth",
             "amc": "Choice Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 10.9577,
-            "date": "2026-12-31"
+            "nav": 10.9428,
+            "date": "2027-01-01"
           },
           {
             "code": "146376",
@@ -1578,8 +1578,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 25.0196,
-            "date": "2026-12-31"
+            "nav": 24.9855,
+            "date": "2027-01-01"
           },
           {
             "code": "149250",
@@ -1708,8 +1708,8 @@
             "option": "Growth",
             "amc": "Taurus Mutual Fund",
             "cat": "Nifty 50 index fund",
-            "nav": 51.3709,
-            "date": "2026-12-31"
+            "nav": 51.3009,
+            "date": "2027-01-01"
           },
           {
             "code": "120716",
@@ -1828,8 +1828,8 @@
             "option": "GROWTH Option",
             "amc": "360 ONE Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 144.0285,
-            "date": "2026-12-31"
+            "nav": 144.9644,
+            "date": "2027-01-01"
           },
           {
             "code": "149779",
@@ -1878,8 +1878,8 @@
             "option": "",
             "amc": "DSP Mutual Fund",
             "cat": "Silver ETF",
-            "nav": 14.0415,
-            "date": "2026-12-31"
+            "nav": 14.1344,
+            "date": "2027-01-01"
           },
           {
             "code": "152212",
@@ -2036,7 +2036,7 @@
           }
         ]
       },
-      "lastTriedAt": "2027-01-01T10:13:00.404Z",
+      "lastTriedAt": "2027-01-01T16:39:08.990Z",
       "failCount": 0
     },
     "yields": {
@@ -2047,7 +2047,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2027-01-01T10:13:00.404Z",
+      "lastTriedAt": "2027-01-01T16:39:08.990Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2229,7 +2229,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 64,
+      "failCount": 65,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2241,8 +2241,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2027-01-01T10:13:00.404Z",
-      "fetchedAt": "2027-01-01T10:13:00.404Z",
+      "lastTriedAt": "2027-01-01T16:39:08.990Z",
+      "fetchedAt": "2027-01-01T16:39:08.990Z",
       "data": {
         "date": "2026-12-31",
         "usdinr": 93.53
@@ -2257,10 +2257,20 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2027-01-01T10:13:00.404Z",
-      "fetchedAt": "2027-01-01T10:13:00.404Z",
+      "lastTriedAt": "2027-01-01T16:39:08.990Z",
+      "fetchedAt": "2027-01-01T16:39:08.990Z",
       "data": {
         "drafts": [
+          {
+            "date": "2027-01-01",
+            "title": "Aggcon Equipments Limited- Draft Abridged Prospectus",
+            "url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/aggcon-equipments-limited-drhp_106613.html"
+          },
+          {
+            "date": "2027-01-01",
+            "title": "Zepto Limited- Addendum to UDRHP-I",
+            "url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/zepto-limited-addendum-to-udrhp-i_106611.html"
+          },
           {
             "date": "2026-12-30",
             "title": "Straive Limited- Draft Abridged Prospectus",
@@ -2375,16 +2385,6 @@
             "date": "2026-11-23",
             "title": "Pride Hotels Limited - Addendum to the DRHP",
             "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/pride-hotels-limited-addendum-to-the-drhp_105935.html"
-          },
-          {
-            "date": "2026-11-19",
-            "title": "Chartered Speed Limited_Addendum to the DRHP",
-            "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/chartered-speed-limited-addendum-to-the-drhp_105815.html"
-          },
-          {
-            "date": "2026-11-19",
-            "title": "Eldorado Agritech Limited - Addendum to the DRHP",
-            "url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html"
           }
         ],
         "rhp": [
@@ -2525,14 +2525,116 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2027-01-01T10:13:00.404Z",
-      "fetchedAt": "2027-01-01T10:13:00.404Z",
+      "lastTriedAt": "2027-01-01T16:39:08.990Z",
+      "fetchedAt": "2027-01-01T16:39:08.990Z",
       "data": {
         "items": [
           {
-            "title": "Sensex today | Stock Market Live Updates: Sensex, Nifty erase early losses as auto stocks gain",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
-            "at": "2027-01-01T09:34:43.000Z",
+            "title": "New year starts on lacklustre note for Sensex, Nifty",
+            "url": "https://www.thehindubusinessline.com/markets/new-year-starts-on-lacklustre-note-for-sensex-nifty/article71880060.ece",
+            "at": "2027-01-01T15:47:37.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+            "url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+            "at": "2027-01-01T15:30:20.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "SEBI scraps additional disclosure norms for FPIs with immediate effect",
+            "url": "https://www.thehindubusinessline.com/markets/sebi-scraps-additional-disclosure-norms-for-fpis-with-immediate-effect/article71880584.ece",
+            "at": "2027-01-01T15:16:45.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Sovereign Gold Bonds early redemption in January 2027: Is your bond on the list? Check dates and deadlines",
+            "url": "https://www.livemint.com/money/personal-finance/sovereign-gold-bonds-early-redemption-in-january-2027-is-your-bond-on-the-list-check-dates-and-deadlines-sgb-11798811590075.html",
+            "at": "2027-01-01T14:39:24.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "QSF pays ₹27.63 lakh to settle FPI disclosure case with SEBI",
+            "url": "https://www.thehindubusinessline.com/markets/qsf-pays-2763-lakh-to-settle-fpi-disclosure-case-with-sebi/article71880547.ece",
+            "at": "2027-01-01T14:30:40.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Post Office FD interest rate 2027: 7.5% for 5 years with tax benefit; should you invest now? Check details",
+            "url": "https://www.livemint.com/money/personal-finance/post-office-fd-interest-rate-2027-7-5-for-5-years-with-tax-benefit-should-you-invest-now-check-details-11798806763704.html",
+            "at": "2027-01-01T13:32:49.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "SEBI removes additional disclosure framework for FPIs and ODI subscribers with immediate effect",
+            "url": "https://www.thehindubusinessline.com/markets/sebi-removes-additional-disclosure-framework-for-fpis-and-odi-subscribers-with-immediate-effect/article71880327.ece",
+            "at": "2027-01-01T13:32:20.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Chartered Speed files for ₹600-crore IPO",
+            "url": "https://www.thehindubusinessline.com/markets/stock-markets/chartered-speed-files-for-600-crore-ipo/article71880082.ece",
+            "at": "2027-01-01T13:32:19.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Rupee starts 2027 on the defensive, slips to ₹93.55/$ on oil and dollar worries",
+            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece",
+            "at": "2027-01-01T13:16:24.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "RBI receives $166.88 billion under concessional foreign-exchange swap facility",
+            "url": "https://www.thehindubusinessline.com/markets/forex/rbi-receives-16688-billion-under-concessional-foreign-exchange-swap-facility/article71880046.ece",
+            "at": "2027-01-01T13:08:38.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "BSE tops global IPO listings again",
+            "url": "https://www.thehindubusinessline.com/markets/bse-tops-global-ipo-listings-again/article71880108.ece",
+            "at": "2027-01-01T13:06:31.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "Best dividend yield mutual funds for 2027: 5 funds, highest 3-yr returns - Check expense ratio, exit load, other details",
+            "url": "https://www.livemint.com/money/personal-finance/best-dividend-yield-mutual-funds-for-2027-6-funds-highest-3-yr-returns-check-expense-ratio-exit-load-other-details-11798800118487.html",
+            "at": "2027-01-01T12:44:20.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "New RBI rules from January 1, 2027: What changes for bank customers on cyber fraud, SMS alerts and insurance sales",
+            "url": "https://www.livemint.com/money/new-rbi-rules-from-january-1-2027-what-changes-for-bank-customers-on-cyber-fraud-sms-alerts-and-insurance-sales-11798800626884.html",
+            "at": "2027-01-01T11:44:15.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+            "url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece",
+            "at": "2027-01-01T11:35:13.000Z",
+            "src": "The Hindu Business"
+          },
+          {
+            "title": "Zepto raises ₹444 crore in pre-IPO placement ahead of IPO",
+            "url": "https://www.thehindubusinessline.com/markets/stock-markets/zepto-raises-444-crore-in-pre-ipo-placement-ahead-of-ipo/article71879952.ece",
+            "at": "2027-01-01T11:04:59.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "New RBI Kisan Credit Card (KCC) rules from January 1, 2027: 6 year loan tenure, ₹2 lakh collateral-free credit & more",
+            "url": "https://www.livemint.com/money/personal-finance/new-rbi-kisan-credit-card-kcc-rules-from-january-1-2027-6-year-loan-tenure-rs-2-lakh-collateral-free-credit-mo-11798799739545.html",
+            "at": "2027-01-01T10:47:43.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "New RBI online banking, SMS alert rules from January 1, 2027: Key changes for bank customers, UPI users, fraud victims",
+            "url": "https://www.livemint.com/money/personal-finance/new-rbi-online-banking-sms-alerts-rules-from-january-1-2027-key-changes-for-bank-customers-upi-users-fraud-victims-11798796908094.html",
+            "at": "2027-01-01T10:38:51.000Z",
+            "src": "Mint Money"
+          },
+          {
+            "title": "Sensex today | Stock Market Highlights: Markets end first trading session of 2027 on bearish note",
+            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-1st-january-2027/article71877680.ece",
+            "at": "2027-01-01T10:29:35.000Z",
             "src": "BusinessLine Markets"
           },
           {
@@ -2680,63 +2782,9 @@
             "src": "Mint Money"
           },
           {
-            "title": "BSNL pensioners seek 15% fitment benefit under 3rd PRC: What is the demand and when could pension revision take effect?",
-            "url": "https://www.livemint.com/money/personal-finance/bsnl-pensioners-seek-15-fitment-benefit-under-3rd-prc-what-is-the-demand-and-when-could-pension-revision-take-effect-11798735163473.html",
-            "at": "2026-12-31T16:47:00.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "Sensex, Nifty snap 10-year winning run",
-            "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-snap-10-year-winning-run/article71876374.ece",
-            "at": "2026-12-31T16:37:45.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "SEBI’s 2027 reforms to lower investment thresholds, tighten scrutiny of IPO funds",
-            "url": "https://www.thehindubusinessline.com/markets/sebis-2027-reforms-to-lower-investment-thresholds-tighten-scrutiny-of-ipo-funds/article71876786.ece",
-            "at": "2026-12-31T16:22:17.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "Rupee ends 2026 down 4% against dollar after volatile year, recovers from record low",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-2026-down-4-against-dollar-after-volatile-year-recovers-from-record-low/article71876300.ece",
-            "at": "2026-12-31T15:52:20.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
-            "title": "8th Pay Commission in 2027: What central government employees and pensioners can expect on salary, pension and arrears",
-            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-in-2027-what-central-government-employees-and-pensioners-can-expect-on-salary-pension-and-arrears-11798721313207.html",
-            "at": "2026-12-31T15:52:04.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
-            "url": "https://www.livemint.com/money/personal-finance/rbi-financial-stability-report-flags-inflation-risks-will-interest-rates-rise-further-in-2027-expert-weighs-in-11798731270751.html",
-            "at": "2026-12-31T15:43:26.000Z",
-            "src": "Mint Money"
-          },
-          {
-            "title": "8th Pay Commission: Will Budget 2027 announce salary and pension hikes for central govt employees? What we know so far",
-            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-budget-2027-announce-salary-and-pension-hikes-for-central-govt-employees-what-we-know-so-far-11798727391970.html",
-            "at": "2026-12-31T14:34:12.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Nifty snaps 10-year winning run, ends 2026 down 3%",
             "url": "https://www.thehindu.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually/article71876382.ece",
             "at": "2026-12-31T13:01:12.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Rupee ends 2026 at 93.45/U.S. dollar; registers ninth annual drop",
-            "url": "https://www.thehindu.com/business/markets/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop/article71876355.ece",
-            "at": "2026-12-31T11:05:16.000Z",
-            "src": "The Hindu Business"
-          },
-          {
-            "title": "Rupee falls 14 paise to 93.85 against U.S. dollar",
-            "url": "https://www.thehindu.com/business/markets/rupee-falls-14-paise-to-9385-against-us-dollar/article71875291.ece",
-            "at": "2026-12-31T04:20:01.000Z",
             "src": "The Hindu Business"
           },
           {
@@ -3272,13 +3320,13 @@
     }
   ],
   "health": {
-    "at": "2027-01-01T10:13:00.404Z",
+    "at": "2027-01-01T16:39:08.990Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 64,
+        "runs": 65,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]

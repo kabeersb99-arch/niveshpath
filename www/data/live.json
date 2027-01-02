@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-02T09:35:34.760Z",
+  "updatedAt": "2027-01-02T15:18:02.573Z",
   "feeds": {
     "smallSavings": {
       "label": "Small savings rates",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2027-01-02T09:35:34.760Z",
+      "fetchedAt": "2027-01-02T15:18:02.573Z",
       "expectedHours": 36,
       "kind": "official periodic",
       "source": "India Post, Saving Schemes page (2- and 3-year TD carried from the last notification)",
@@ -54,14 +54,14 @@
           }
         }
       ],
-      "lastTriedAt": "2027-01-02T09:35:34.760Z",
+      "lastTriedAt": "2027-01-02T15:18:02.573Z",
       "failCount": 0
     },
     "metals": {
       "label": "IBJA gold and silver",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2027-01-02T09:35:34.760Z",
+      "fetchedAt": "2027-01-02T15:18:02.573Z",
       "expectedHours": 30,
       "kind": "official, twice daily",
       "source": "India Bullion and Jewellers Association, ibjarates.com (excludes 3% GST and making charges)",
@@ -80,14 +80,14 @@
           "silver999": 147850
         }
       },
-      "lastTriedAt": "2027-01-02T09:35:34.760Z",
+      "lastTriedAt": "2027-01-02T15:18:02.573Z",
       "failCount": 0
     },
     "nav": {
       "label": "AMFI mutual fund NAVs",
       "mode": "auto",
       "ok": true,
-      "fetchedAt": "2027-01-02T09:35:34.760Z",
+      "fetchedAt": "2027-01-02T15:18:02.573Z",
       "expectedHours": 30,
       "kind": "official, end of day",
       "source": "AMFI daily NAV file",
@@ -1023,8 +1023,8 @@
             "option": "Growth",
             "amc": "Abakkus Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 106.4761,
-            "date": "2027-01-02"
+            "nav": 106.4962,
+            "date": "2027-01-03"
           },
           {
             "code": "119568",
@@ -1033,8 +1033,8 @@
             "option": "GROWTH",
             "amc": "Aditya Birla Sun Life Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 468.415,
-            "date": "2027-01-01"
+            "nav": 468.6018,
+            "date": "2027-01-03"
           },
           {
             "code": "154589",
@@ -1053,8 +1053,8 @@
             "option": "Growth Option",
             "amc": "Axis Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3225.3537,
-            "date": "2027-01-01"
+            "nav": 3226.6041,
+            "date": "2027-01-03"
           },
           {
             "code": "151833",
@@ -1063,8 +1063,8 @@
             "option": "Growth",
             "amc": "Bajaj Finserv Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1265.0826,
-            "date": "2027-01-01"
+            "nav": 1265.575,
+            "date": "2027-01-03"
           },
           {
             "code": "118364",
@@ -1073,8 +1073,8 @@
             "option": "Growth",
             "amc": "Bandhan Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3498.5153,
-            "date": "2027-01-01"
+            "nav": 3499.1962,
+            "date": "2027-01-02"
           },
           {
             "code": "119369",
@@ -1093,8 +1093,8 @@
             "option": "Growth Option",
             "amc": "Baroda BNP Paribas Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3339.2463,
-            "date": "2027-01-01"
+            "nav": 3340.5277,
+            "date": "2027-01-03"
           },
           {
             "code": "118305",
@@ -1103,8 +1103,8 @@
             "option": "GROWTH OPTION",
             "amc": "Canara Robeco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3472.9197,
-            "date": "2027-01-01"
+            "nav": 3474.288,
+            "date": "2027-01-03"
           },
           {
             "code": "154011",
@@ -1123,8 +1123,8 @@
             "option": "Growth",
             "amc": "Carnelian Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1011.488,
-            "date": "2027-01-02"
+            "nav": 1011.6429,
+            "date": "2027-01-03"
           },
           {
             "code": "119125",
@@ -1133,8 +1133,8 @@
             "option": "Growth",
             "amc": "DSP Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4145.3023,
-            "date": "2027-01-01"
+            "nav": 4146.8939,
+            "date": "2027-01-03"
           },
           {
             "code": "140196",
@@ -1143,8 +1143,8 @@
             "option": "Growth",
             "amc": "Edelweiss Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3748.0116,
-            "date": "2027-01-02"
+            "nav": 3748.7414,
+            "date": "2027-01-03"
           },
           {
             "code": "118577",
@@ -1153,8 +1153,8 @@
             "option": "Super Institutional Growth",
             "amc": "Franklin Templeton Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4359.1119,
-            "date": "2027-01-01"
+            "nav": 4360.7937,
+            "date": "2027-01-03"
           },
           {
             "code": "119135",
@@ -1163,8 +1163,8 @@
             "option": "Growth",
             "amc": "Groww Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2809.8076,
-            "date": "2027-01-01"
+            "nav": 2810.8791,
+            "date": "2027-01-03"
           },
           {
             "code": "119091",
@@ -1173,8 +1173,8 @@
             "option": "Growth Option",
             "amc": "HDFC Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 5688.8762,
-            "date": "2027-01-01"
+            "nav": 5691.0811,
+            "date": "2027-01-03"
           },
           {
             "code": "120197",
@@ -1183,8 +1183,8 @@
             "option": "Growth",
             "amc": "ICICI Prudential Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 428.7181,
-            "date": "2027-01-01"
+            "nav": 428.8842,
+            "date": "2027-01-03"
           },
           {
             "code": "120537",
@@ -1193,8 +1193,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3977.487,
-            "date": "2027-01-01"
+            "nav": 3979.0523,
+            "date": "2027-01-03"
           },
           {
             "code": "139390",
@@ -1204,7 +1204,7 @@
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
             "nav": 1000,
-            "date": "2027-01-01"
+            "date": "2027-01-03"
           },
           {
             "code": "139389",
@@ -1213,8 +1213,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1885.2468,
-            "date": "2027-01-01"
+            "nav": 1885.9887,
+            "date": "2027-01-03"
           },
           {
             "code": "139388",
@@ -1224,7 +1224,7 @@
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
             "nav": 1000,
-            "date": "2027-01-01"
+            "date": "2027-01-03"
           },
           {
             "code": "139387",
@@ -1233,8 +1233,8 @@
             "option": "Growth",
             "amc": "Invesco Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1884.8225,
-            "date": "2027-01-01"
+            "nav": 1885.5643,
+            "date": "2027-01-03"
           },
           {
             "code": "147157",
@@ -1243,8 +1243,8 @@
             "option": "Growth Option",
             "amc": "ITI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1501.6496,
-            "date": "2027-01-01"
+            "nav": 1502.2094,
+            "date": "2027-01-03"
           },
           {
             "code": "153651",
@@ -1253,8 +1253,8 @@
             "option": "Growth Option",
             "amc": "Jio BlackRock Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1099.4327,
-            "date": "2027-01-01"
+            "nav": 1099.8613,
+            "date": "2027-01-03"
           },
           {
             "code": "120406",
@@ -1293,8 +1293,8 @@
             "option": "Growth",
             "amc": "Kotak Mahindra Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 5855.9639,
-            "date": "2027-01-02"
+            "nav": 5857.123,
+            "date": "2027-01-03"
           },
           {
             "code": "120249",
@@ -1323,8 +1323,8 @@
             "option": "Growth",
             "amc": "Mirae Asset Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 3058.6898,
-            "date": "2027-01-01"
+            "nav": 3059.8827,
+            "date": "2027-01-03"
           },
           {
             "code": "118701",
@@ -1333,8 +1333,8 @@
             "option": "Growth Option",
             "amc": "Nippon India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 7096.6751,
-            "date": "2027-01-01"
+            "nav": 7099.4104,
+            "date": "2027-01-03"
           },
           {
             "code": "143269",
@@ -1353,8 +1353,8 @@
             "option": "Direct Growth",
             "amc": "PGIM India Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 378.3013,
-            "date": "2027-01-02"
+            "nav": 378.3745,
+            "date": "2027-01-03"
           },
           {
             "code": "120837",
@@ -1363,8 +1363,8 @@
             "option": "Growth Option",
             "amc": "quant Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 46.3427,
-            "date": "2027-01-01"
+            "nav": 46.3596,
+            "date": "2027-01-03"
           },
           {
             "code": "148512",
@@ -1393,8 +1393,8 @@
             "option": "Growth",
             "amc": "SBI Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 4529.0488,
-            "date": "2027-01-01"
+            "nav": 4530.7674,
+            "date": "2027-01-03"
           },
           {
             "code": "153035",
@@ -1403,8 +1403,8 @@
             "option": "Growth",
             "amc": "Shriram Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1143.949,
-            "date": "2027-01-02"
+            "nav": 1144.1666,
+            "date": "2027-01-03"
           },
           {
             "code": "149664",
@@ -1413,8 +1413,8 @@
             "option": "GROWTH",
             "amc": "Sundaram Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2562.5258,
-            "date": "2027-01-01"
+            "nav": 2563.5479,
+            "date": "2027-01-03"
           },
           {
             "code": "119861",
@@ -1433,8 +1433,8 @@
             "option": "Growth",
             "amc": "The Wealth Company Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1082.0423,
-            "date": "2027-01-01"
+            "nav": 1082.4696,
+            "date": "2027-01-03"
           },
           {
             "code": "148841",
@@ -1453,8 +1453,8 @@
             "option": "GROWTH",
             "amc": "Unifi Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 1093.0815,
-            "date": "2027-01-01"
+            "nav": 1093.4178,
+            "date": "2027-01-03"
           },
           {
             "code": "119303",
@@ -1463,8 +1463,8 @@
             "option": "Growth Option",
             "amc": "Union Mutual Fund",
             "cat": "Liquid fund",
-            "nav": 2795.9125,
-            "date": "2027-01-02"
+            "nav": 2796.4471,
+            "date": "2027-01-03"
           },
           {
             "code": "120304",
@@ -2031,7 +2031,7 @@
           }
         ]
       },
-      "lastTriedAt": "2027-01-02T09:35:34.760Z",
+      "lastTriedAt": "2027-01-02T15:18:02.573Z",
       "failCount": 0
     },
     "yields": {
@@ -2042,7 +2042,7 @@
       "expectedHours": 80,
       "ok": false,
       "mode": "auto",
-      "lastTriedAt": "2027-01-02T09:35:34.760Z",
+      "lastTriedAt": "2027-01-02T15:18:02.573Z",
       "fetchedAt": "2026-12-11T09:14:59.309Z",
       "data": {
         "date": "2026-12-10",
@@ -2224,7 +2224,7 @@
           "tbill91": 6.1449
         }
       ],
-      "failCount": 67,
+      "failCount": 68,
       "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403",
       "lastGoodAt": "2026-12-11T09:14:59.309Z"
     },
@@ -2236,8 +2236,8 @@
       "expectedHours": 80,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2027-01-02T09:35:34.760Z",
-      "fetchedAt": "2027-01-02T09:35:34.760Z",
+      "lastTriedAt": "2027-01-02T15:18:02.573Z",
+      "fetchedAt": "2027-01-02T15:18:02.573Z",
       "data": {
         "date": "2026-12-31",
         "usdinr": 93.53
@@ -2252,8 +2252,8 @@
       "expectedHours": 30,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2027-01-02T09:35:34.760Z",
-      "fetchedAt": "2027-01-02T09:35:34.760Z",
+      "lastTriedAt": "2027-01-02T15:18:02.573Z",
+      "fetchedAt": "2027-01-02T15:18:02.573Z",
       "data": {
         "drafts": [
           {
@@ -2520,10 +2520,22 @@
       "expectedHours": 12,
       "ok": true,
       "mode": "auto",
-      "lastTriedAt": "2027-01-02T09:35:34.760Z",
-      "fetchedAt": "2027-01-02T09:35:34.760Z",
+      "lastTriedAt": "2027-01-02T15:18:02.573Z",
+      "fetchedAt": "2027-01-02T15:18:02.573Z",
       "data": {
         "items": [
+          {
+            "title": "India’s startup IPO pipeline: 18-20 new-age companies may go public in 2027",
+            "url": "https://www.thehindubusinessline.com/markets/indias-startup-ipo-pipeline-18-20-new-age-companies-may-go-public-in-2027/article71884105.ece",
+            "at": "2027-01-02T14:46:17.000Z",
+            "src": "BusinessLine Markets"
+          },
+          {
+            "title": "8th Pay Commission: Beyond basic pay, these 4 allowances could impact central government employees' take-home salary",
+            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-beyond-basic-pay-these-4-allowances-could-impact-central-government-employees-take-home-salary-11798879456598.html",
+            "at": "2027-01-02T09:35:28.000Z",
+            "src": "Mint Money"
+          },
           {
             "title": "Income Tax Act, 2025: CBDT chief says first ITR filing season will test tax compliance simplification",
             "url": "https://www.livemint.com/money/personal-finance/income-tax-act-2025-cbdt-chief-says-first-itr-filing-season-will-test-tax-compliance-simplification-11798880939775.html",
@@ -2729,12 +2741,6 @@
             "src": "Mint Money"
           },
           {
-            "title": "8th Pay Commission 2027: From fitment factor to salary hike and arrears, here's what employees and pensioners can expect",
-            "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-2027-from-fitment-factor-to-salary-hike-and-arrears-heres-what-employees-and-pensioners-can-expect-11798790543286.html",
-            "at": "2027-01-01T08:32:16.000Z",
-            "src": "Mint Money"
-          },
-          {
             "title": "Sensex, Nifty erase early losses as auto stocks gain",
             "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-losses-as-auto-stocks-gain/article71879534.ece",
             "at": "2027-01-01T08:13:26.000Z",
@@ -2747,22 +2753,10 @@
             "src": "BusinessLine Markets"
           },
           {
-            "title": "Today’s Gold Rate in India January 1: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
-            "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-january-1-2027/article71879522.ece",
-            "at": "2027-01-01T08:03:36.000Z",
-            "src": "BusinessLine Markets"
-          },
-          {
             "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
             "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
             "at": "2027-01-01T07:33:47.000Z",
             "src": "The Hindu Business"
-          },
-          {
-            "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-drifts-lower-in-muted-trading-oil-prices-and-surging-dollar-in-focus/article71879281.ece",
-            "at": "2027-01-01T06:24:28.000Z",
-            "src": "BusinessLine Markets"
           },
           {
             "title": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
@@ -3303,13 +3297,13 @@
     }
   ],
   "health": {
-    "at": "2027-01-02T09:35:34.760Z",
+    "at": "2027-01-02T15:18:02.573Z",
     "ok": 6,
     "failing": [
       {
         "feed": "yields",
         "since": "2026-12-11T09:14:59.309Z",
-        "runs": 67,
+        "runs": 68,
         "error": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields: HTTP 403"
       }
     ]
